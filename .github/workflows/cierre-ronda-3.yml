@@ -1,0 +1,121 @@
+name: Cierre de la ronda 3
+
+# One-off form to close round 3 from the phone: one dropdown per game still unplayed on Sunday night (mesa 5 and
+# mesa 13 on the site), and optionally open round 4 in the same run. Syncs chess.com first; a game synced from
+# chess.com keeps its real result even if a manual one is chosen here (IF_PENDING). Refuses to run unless the
+# tournament is still in round 3, so it can never close a later round by mistake. Delete it once round 4 is open.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mesa_5:
+        description: 'Mesa 5: Ángel Tena - Héctor Rodríguez Vegue'
+        required: true
+        type: choice
+        default: 'Jugada en chess.com'
+        options:
+          - 'Jugada en chess.com'
+          - 'Gana Ángel Tena'
+          - 'Gana Héctor Rodríguez Vegue'
+          - 'No se jugó: pierden los dos'
+      mesa_13:
+        description: 'Mesa 13: Erik Nogués - Víctor Espada'
+        required: true
+        type: choice
+        default: 'Jugada en chess.com'
+        options:
+          - 'Jugada en chess.com'
+          - 'Gana Erik Nogués'
+          - 'Gana Víctor Espada'
+          - 'No se jugó: pierden los dos'
+      abrir_ronda_4:
+        description: 'Después, cerrar la ronda 3 y abrir la ronda 4'
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  actions: write # to dispatch deploy-pages.yml
+
+concurrency:
+  group: tournament-data
+  cancel-in-progress: false
+
+jobs:
+  close-round:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: '.nvmrc'
+          cache: npm
+          cache-dependency-path: scripts/package-lock.json
+
+      - name: Install dependencies
+        working-directory: scripts
+        run: npm ci
+
+      - name: Configure git identity
+        run: |
+          git config user.name "frog-chess-bot"
+          git config user.email "actions@users.noreply.github.com"
+
+      - name: Remember current commit
+        id: head
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Check that round 3 is the current round
+        run: |
+          round=$(node -p "require('./data/tournament.json').currentRound")
+          if [ "$round" != "3" ]; then
+            echo "::error::El torneo está en la ronda $round, no en la 3: este formulario ya no sirve."
+            exit 1
+          fi
+
+      - name: Sync results from chess.com first
+        working-directory: scripts
+        run: node sync-results.mjs
+
+      - name: Enter the results chosen
+        working-directory: scripts
+        env:
+          MESA_5: ${{ inputs.mesa_5 }}
+          MESA_13: ${{ inputs.mesa_13 }}
+        run: |
+          set -e
+          result() { ACTION=manual-result IF_PENDING=true RESULT="$1" PLAYER_A="$2" PLAYER_B="$3" REASON="$4" node advance-tournament.mjs; }
+          case "$MESA_5" in
+            'Gana Ángel Tena') result gana-jugador-1 angeltena26 Vegue82 'partida no jugada' ;;
+            'Gana Héctor Rodríguez Vegue') result gana-jugador-1 Vegue82 angeltena26 'partida no jugada' ;;
+            'No se jugó: pierden los dos') result pierden-los-dos angeltena26 Vegue82 'partida no jugada' ;;
+            *) echo "Mesa 5: se deja el resultado de chess.com." ;;
+          esac
+          case "$MESA_13" in
+            'Gana Erik Nogués') result gana-jugador-1 E-Kasiparov vittichenko 'partida no jugada' ;;
+            'Gana Víctor Espada') result gana-jugador-1 vittichenko E-Kasiparov 'partida no jugada' ;;
+            'No se jugó: pierden los dos') result pierden-los-dos E-Kasiparov vittichenko 'partida no jugada' ;;
+            *) echo "Mesa 13: se deja el resultado de chess.com." ;;
+          esac
+
+      # next-round refuses, changing nothing, if a game is still without a result.
+      - name: Close round 3 and open round 4
+        if: inputs.abrir_ronda_4
+        working-directory: scripts
+        env:
+          ACTION: next-round
+        run: node advance-tournament.mjs
+
+      # Pushes made with the workflow's GITHUB_TOKEN don't trigger other workflows, so the site has to be
+      # redeployed explicitly whenever this run committed new data.
+      - name: Redeploy the site if the bot committed
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ steps.head.outputs.sha }}
+        run: |
+          if [ "$(git rev-parse HEAD)" != "$BEFORE" ]; then
+            gh workflow run deploy-pages.yml --ref "${{ github.event.repository.default_branch || 'main' }}"
+          fi
