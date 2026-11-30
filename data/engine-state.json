@@ -2585,12 +2585,35 @@
       "round": 4
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "200f526e-7e31-4e41-8872-308a2b029a7a",
       "loss": false,
       "match": 13,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-11-30T14:58:38.000Z",
+            "material": {
+              "black": 14,
+              "white": 14
+            },
+            "moves": 45,
+            "p1Color": "black",
+            "result": "p1",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 482,
+              "white": 431
+            },
+            "url": "https://www.chess.com/game/live/188377443004"
+          }
+        ],
+        "games": [
+          "p1"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -2599,12 +2622,12 @@
         "draw": 0,
         "id": "p_alejandro-garcia-castillo-58ed7d",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "player2": {
         "draw": 0,
         "id": "p_daniel-alocen-pinillos-a8390a",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 4
@@ -3041,7 +3064,7 @@
           "bye": false,
           "draw": 0,
           "id": "200f526e-7e31-4e41-8872-308a2b029a7a",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_alejandro-garcia-castillo-58ed7d",
           "pairUpDown": false,
           "seating": null,
@@ -3149,7 +3172,7 @@
           "opponent": "p_daniel-alocen-pinillos-a8390a",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-30T10:23:56.450Z",
+  "updatedAt": "2026-11-30T14:59:35.992Z",
   "phase": "stage-one",
-  "gamesAnalyzed": 43,
+  "gamesAnalyzed": 44,
   "minMovesForRecords": 5,
   "fastestByMoves": [
     {
@@ -22,7 +22,7 @@
         "id": "p_alejandro-garcia-castillo-58ed7d",
         "name": "Alejandro García Castillo",
         "chesscomUsername": "AGarcia98",
-        "seed": 6
+        "seed": 5
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -35,7 +35,7 @@
         "id": "p_alejandro-garcia-castillo-58ed7d",
         "name": "Alejandro García Castillo",
         "chesscomUsername": "AGarcia98",
-        "seed": 6
+        "seed": 5
       },
       "round": 1,
       "roundLabel": "Ronda 1",
@@ -48,7 +48,7 @@
         "id": "p_alvaro-castro-sampedro-2685b6",
         "name": "Álvaro Castro Sampedro",
         "chesscomUsername": "alvastro0055",
-        "seed": 23
+        "seed": 24
       },
       "round": 3,
       "roundLabel": "Ronda 3",
@@ -76,7 +76,7 @@
         "id": "p_alejandro-garcia-castillo-58ed7d",
         "name": "Alejandro García Castillo",
         "chesscomUsername": "AGarcia98",
-        "seed": 6
+        "seed": 5
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -89,7 +89,7 @@
         "id": "p_daniel-alocen-pinillos-a8390a",
         "name": "Daniel Alocen Pinillos",
         "chesscomUsername": "PerfectRiver",
-        "seed": 8
+        "seed": 7
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -228,7 +228,7 @@
         "id": "p_lucas-llobet-cusi-354632",
         "name": "Lucas Llobet Cusi",
         "chesscomUsername": "Lucasllobet",
-        "seed": 7
+        "seed": 8
       },
       "checkmates": 2
     },
