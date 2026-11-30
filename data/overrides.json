@@ -39,6 +39,15 @@
       "outcome": "double_forfeit",
       "reason": "partida no jugada",
       "applied": true
+    },
+    {
+      "players": [
+        "E-Kasiparov",
+        "vittichenko"
+      ],
+      "outcome": "double_forfeit",
+      "reason": "partida no jugada",
+      "applied": true
     }
   ]
 }

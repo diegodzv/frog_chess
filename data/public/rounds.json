@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:10:26.712Z",
+  "updatedAt": "2026-11-30T08:10:28.211Z",
   "phase": "stage-one",
   "currentRound": 3,
   "rounds": [
@@ -114,7 +114,7 @@
             "seed": 32,
             "record": {
               "win": 0,
-              "loss": 2
+              "loss": 3
             },
             "recordAtPairing": {
               "win": 0,
@@ -356,7 +356,7 @@
             "seed": 33,
             "record": {
               "win": 0,
-              "loss": 2
+              "loss": 3
             },
             "recordAtPairing": {
               "win": 0,
@@ -1298,7 +1298,7 @@
             "seed": 32,
             "record": {
               "win": 0,
-              "loss": 2
+              "loss": 3
             },
             "recordAtPairing": {
               "win": 0,
@@ -1436,7 +1436,7 @@
             "seed": 33,
             "record": {
               "win": 0,
-              "loss": 2
+              "loss": 3
             },
             "recordAtPairing": {
               "win": 0,
@@ -2114,7 +2114,7 @@
             "seed": 33,
             "record": {
               "win": 0,
-              "loss": 2
+              "loss": 3
             },
             "recordAtPairing": {
               "win": 0,
@@ -2128,7 +2128,7 @@
             "seed": 32,
             "record": {
               "win": 0,
-              "loss": 2
+              "loss": 3
             },
             "recordAtPairing": {
               "win": 0,
@@ -2137,11 +2137,15 @@
           },
           "bye": false,
           "assigned": null,
-          "status": "pending",
-          "score": null,
+          "status": "complete",
+          "score": {
+            "p1": 0,
+            "p2": 0,
+            "draws": 0
+          },
           "winner": null,
           "games": null,
-          "manual": null,
+          "manual": "double",
           "coinToss": false
         },
         {
