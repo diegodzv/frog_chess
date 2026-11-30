@@ -24,7 +24,7 @@
     "opponent opponent match win percentage"
   ],
   "phase": "stage-one",
-  "currentRound": 3,
+  "currentRound": 4,
   "rounds": [
     {
       "number": 1,
@@ -51,10 +51,18 @@
       "label": "Ronda 3",
       "bestOf": 1,
       "startedAt": "2026-11-23T08:37:01.458Z",
-      "endedAt": null,
+      "endedAt": "2026-11-30T08:10:29.542Z",
       "extraTimeControls": [
         "420+5"
       ]
+    },
+    {
+      "number": 4,
+      "phase": "stage-one",
+      "label": "Ronda 4",
+      "bestOf": 1,
+      "startedAt": "2026-11-30T08:10:29.542Z",
+      "endedAt": null
     }
   ],
   "configured": {
