@@ -2610,12 +2610,35 @@
       "round": 4
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "5be4eace-6c21-4401-9cb9-cf7bc435814f",
       "loss": false,
       "match": 14,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-11-30T10:22:25.000Z",
+            "material": {
+              "black": 22,
+              "white": 22
+            },
+            "moves": 21,
+            "p1Color": "black",
+            "result": "p1",
+            "termination": "resigned",
+            "timeUsed": {
+              "black": 430,
+              "white": 398
+            },
+            "url": "https://www.chess.com/game/live/188359687814"
+          }
+        ],
+        "games": [
+          "p1"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -2624,12 +2647,12 @@
         "draw": 0,
         "id": "p_alberto-ruiz-rancano-41fb08",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "player2": {
         "draw": 0,
         "id": "p_hector-rodriguez-vegue-bd3889",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 4
@@ -2762,7 +2785,7 @@
           "opponent": "p_hector-rodriguez-vegue-bd3889",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -3798,7 +3821,7 @@
           "bye": false,
           "draw": 0,
           "id": "5be4eace-6c21-4401-9cb9-cf7bc435814f",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_alberto-ruiz-rancano-41fb08",
           "pairUpDown": false,
           "seating": null,
