@@ -1576,12 +1576,17 @@
       "round": 3
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "e032a529-cf21-4a5b-995a-fa7596b495e0",
       "loss": false,
       "match": 2,
-      "meta": {},
+      "meta": {
+        "forfeit": "double",
+        "outcome": "double_forfeit",
+        "reason": "partida no jugada",
+        "source": "override"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -1589,13 +1594,13 @@
       "player1": {
         "draw": 0,
         "id": "p_angel-tena-jimenez-b2ec4e",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_hector-rodriguez-vegue-bd3889",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 3
@@ -2901,7 +2906,7 @@
           "bye": false,
           "draw": 0,
           "id": "e032a529-cf21-4a5b-995a-fa7596b495e0",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_hector-rodriguez-vegue-bd3889",
           "pairUpDown": true,
           "seating": null,
@@ -3153,7 +3158,7 @@
           "bye": false,
           "draw": 0,
           "id": "e032a529-cf21-4a5b-995a-fa7596b495e0",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_angel-tena-jimenez-b2ec4e",
           "pairUpDown": true,
           "seating": null,
