@@ -2483,12 +2483,35 @@
       "round": 4
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "a426ed0f-d943-4a48-9ca5-71e16a49b46a",
       "loss": false,
       "match": 8,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-01T11:45:56.000Z",
+            "material": {
+              "black": 19,
+              "white": 20
+            },
+            "moves": 32,
+            "p1Color": "white",
+            "result": "p1",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 472,
+              "white": 414
+            },
+            "url": "https://www.chess.com/game/live/188444509580"
+          }
+        ],
+        "games": [
+          "p1"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -2497,12 +2520,12 @@
         "draw": 0,
         "id": "p_angel-tena-jimenez-b2ec4e",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "player2": {
         "draw": 0,
         "id": "p_diego-diaz-vidal-4f1507",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 4
@@ -2929,7 +2952,7 @@
           "bye": false,
           "draw": 0,
           "id": "a426ed0f-d943-4a48-9ca5-71e16a49b46a",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_angel-tena-jimenez-b2ec4e",
           "pairUpDown": false,
           "seating": null,
@@ -3609,7 +3632,7 @@
           "opponent": "p_diego-diaz-vidal-4f1507",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
