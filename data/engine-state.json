@@ -2510,12 +2510,35 @@
       "round": 4
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "d0d75d3a-a35a-478d-93c4-3f6bb47b4fc4",
       "loss": false,
       "match": 10,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-11-30T16:18:41.000Z",
+            "material": {
+              "black": 14,
+              "white": 18
+            },
+            "moves": 31,
+            "p1Color": "white",
+            "result": "p1",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 422,
+              "white": 466
+            },
+            "url": "https://www.chess.com/game/live/188383408902"
+          }
+        ],
+        "games": [
+          "p1"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -2524,12 +2547,12 @@
         "draw": 0,
         "id": "p_sergio-bernardez-molina-7de06b",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "player2": {
         "draw": 0,
         "id": "p_pedro-atares-rodriguez-44b837",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 4
@@ -2565,7 +2588,11 @@
       "id": "b115d588-b703-43ca-98bc-aaef5038cd8a",
       "loss": false,
       "match": 12,
-      "meta": {},
+      "meta": {
+        "games": [
+          "draw"
+        ]
+      },
       "path": {
         "loss": null,
         "win": null
@@ -2681,12 +2708,35 @@
       "round": 4
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "71be68cf-1cb0-4eb6-8acb-1b95e21de737",
       "loss": false,
       "match": 15,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-11-30T17:54:51.000Z",
+            "material": {
+              "black": 19,
+              "white": 16
+            },
+            "moves": 31,
+            "p1Color": "white",
+            "result": "p2",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 452,
+              "white": 476
+            },
+            "url": "https://www.chess.com/game/live/188390662272"
+          }
+        ],
+        "games": [
+          "p2"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -2694,14 +2744,14 @@
       "player1": {
         "draw": 0,
         "id": "p_miguel-mateo-garcia-dd90a3",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_david-del-blanco-taranilla-dc5ea2",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "round": 4
     },
@@ -3328,7 +3378,7 @@
           "opponent": "p_pedro-atares-rodriguez-44b837",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -4000,7 +4050,7 @@
           "bye": false,
           "draw": 0,
           "id": "d0d75d3a-a35a-478d-93c4-3f6bb47b4fc4",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_sergio-bernardez-molina-7de06b",
           "pairUpDown": false,
           "seating": null,
@@ -4160,7 +4210,7 @@
           "opponent": "p_miguel-mateo-garcia-dd90a3",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -4416,7 +4466,7 @@
           "bye": false,
           "draw": 0,
           "id": "71be68cf-1cb0-4eb6-8acb-1b95e21de737",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_david-del-blanco-taranilla-dc5ea2",
           "pairUpDown": false,
           "seating": null,
