@@ -2335,12 +2335,35 @@
       "round": 4
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "4c88baf3-cad6-45e2-b08e-75b7a872a1fe",
       "loss": false,
       "match": 3,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-01T09:43:58.000Z",
+            "material": {
+              "black": 16,
+              "white": 28
+            },
+            "moves": 29,
+            "p1Color": "white",
+            "result": "p1",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 314,
+              "white": 315
+            },
+            "url": "https://www.chess.com/game/live/188437692646"
+          }
+        ],
+        "games": [
+          "p1"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -2349,12 +2372,12 @@
         "draw": 0,
         "id": "p_jose-luis-gomez-anton-3f5575",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "player2": {
         "draw": 0,
         "id": "p_oscar-marin-flores-a2cc66",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 4
@@ -3530,7 +3553,7 @@
           "bye": false,
           "draw": 0,
           "id": "4c88baf3-cad6-45e2-b08e-75b7a872a1fe",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_jose-luis-gomez-anton-3f5575",
           "pairUpDown": true,
           "seating": null,
@@ -3690,7 +3713,7 @@
           "opponent": "p_oscar-marin-flores-a2cc66",
           "pairUpDown": true,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {

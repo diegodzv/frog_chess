@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T05:42:28.447Z",
+  "updatedAt": "2026-12-01T10:50:40.906Z",
   "phase": "stage-one",
-  "gamesAnalyzed": 46,
+  "gamesAnalyzed": 47,
   "minMovesForRecords": 5,
   "fastestByMoves": [
     {
@@ -48,7 +48,7 @@
         "id": "p_alvaro-castro-sampedro-2685b6",
         "name": "Álvaro Castro Sampedro",
         "chesscomUsername": "alvastro0055",
-        "seed": 23
+        "seed": 24
       },
       "round": 3,
       "roundLabel": "Ronda 3",
@@ -89,7 +89,7 @@
         "id": "p_daniel-alocen-pinillos-a8390a",
         "name": "Daniel Alocen Pinillos",
         "chesscomUsername": "PerfectRiver",
-        "seed": 8
+        "seed": 7
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -128,7 +128,7 @@
         "id": "p_diego-morante-parra-32c467",
         "name": "Diego Morante Parra",
         "chesscomUsername": "diegommmmmmm",
-        "seed": 16
+        "seed": 17
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -143,7 +143,7 @@
         "id": "p_angel-tena-jimenez-b2ec4e",
         "name": "Ángel Tena Jiménez",
         "chesscomUsername": "angeltena26",
-        "seed": 17
+        "seed": 18
       },
       "round": 1,
       "roundLabel": "Ronda 1",
