@@ -2604,12 +2604,35 @@
       "round": 4
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "57472a22-5059-4286-9fbb-0cc4a7666cbd",
       "loss": false,
       "match": 11,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-01T13:13:41.000Z",
+            "material": {
+              "black": 21,
+              "white": 6
+            },
+            "moves": 40,
+            "p1Color": "white",
+            "result": "p2",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 236,
+              "white": 334
+            },
+            "url": "https://www.chess.com/game/live/188450655880"
+          }
+        ],
+        "games": [
+          "p2"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -2617,43 +2640,79 @@
       "player1": {
         "draw": 0,
         "id": "p_antonio-manuel-martin-garcia-c24f9d",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_josep-oriol-elias-albajes-31219d",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "round": 4
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "b115d588-b703-43ca-98bc-aaef5038cd8a",
       "loss": false,
       "match": 12,
       "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-11-30T16:27:15.000Z",
+            "material": {
+              "black": 0,
+              "white": 9
+            },
+            "moves": 71,
+            "p1Color": "white",
+            "result": "draw",
+            "termination": "timevsinsufficient",
+            "timeUsed": {
+              "black": 556,
+              "white": 600
+            },
+            "url": "https://www.chess.com/game/live/188383707252"
+          },
+          {
+            "endTime": "2026-12-01T16:35:51.000Z",
+            "material": {
+              "black": 7,
+              "white": 2
+            },
+            "moves": 45,
+            "p1Color": "white",
+            "result": "p2",
+            "termination": "resigned",
+            "timeUsed": {
+              "black": 426,
+              "white": 494
+            },
+            "url": "https://www.chess.com/game/live/188465400250"
+          }
+        ],
         "games": [
-          "draw"
-        ]
+          "draw",
+          "p2"
+        ],
+        "source": "chesscom"
       },
       "path": {
         "loss": null,
         "win": null
       },
       "player1": {
-        "draw": 0,
+        "draw": 1,
         "id": "p_luis-gontan-moreno-651b3b",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
-        "draw": 0,
+        "draw": 1,
         "id": "p_diego-morante-parra-32c467",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "round": 4
     },
@@ -3314,13 +3373,13 @@
         },
         {
           "bye": false,
-          "draw": 0,
+          "draw": 1,
           "id": "b115d588-b703-43ca-98bc-aaef5038cd8a",
           "loss": 0,
           "opponent": "p_luis-gontan-moreno-651b3b",
           "pairUpDown": true,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -3470,9 +3529,9 @@
         },
         {
           "bye": false,
-          "draw": 0,
+          "draw": 1,
           "id": "b115d588-b703-43ca-98bc-aaef5038cd8a",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_diego-morante-parra-32c467",
           "pairUpDown": true,
           "seating": null,
@@ -3836,7 +3895,7 @@
           "bye": false,
           "draw": 0,
           "id": "57472a22-5059-4286-9fbb-0cc4a7666cbd",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_josep-oriol-elias-albajes-31219d",
           "pairUpDown": false,
           "seating": null,
@@ -4152,7 +4211,7 @@
           "opponent": "p_antonio-manuel-martin-garcia-c24f9d",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {

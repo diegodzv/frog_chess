@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T11:48:10.841Z",
+  "updatedAt": "2026-12-02T01:36:05.999Z",
   "phase": "stage-one",
-  "gamesAnalyzed": 48,
+  "gamesAnalyzed": 50,
   "minMovesForRecords": 5,
   "fastestByMoves": [
     {
@@ -61,7 +61,7 @@
         "id": "p_albert-sanchez-fernandez-47fe38",
         "name": "Albert Sánchez Fernández",
         "chesscomUsername": "murakaii",
-        "seed": 14
+        "seed": 15
       },
       "round": 3,
       "roundLabel": "Ronda 3",
@@ -89,7 +89,7 @@
         "id": "p_daniel-alocen-pinillos-a8390a",
         "name": "Daniel Alocen Pinillos",
         "chesscomUsername": "PerfectRiver",
-        "seed": 7
+        "seed": 9
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -128,7 +128,7 @@
         "id": "p_diego-morante-parra-32c467",
         "name": "Diego Morante Parra",
         "chesscomUsername": "diegommmmmmm",
-        "seed": 18
+        "seed": 10
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -143,7 +143,7 @@
         "id": "p_angel-tena-jimenez-b2ec4e",
         "name": "Ángel Tena Jiménez",
         "chesscomUsername": "angeltena26",
-        "seed": 9
+        "seed": 11
       },
       "round": 1,
       "roundLabel": "Ronda 1",
@@ -195,7 +195,7 @@
         "id": "p_albert-sanchez-fernandez-47fe38",
         "name": "Albert Sánchez Fernández",
         "chesscomUsername": "murakaii",
-        "seed": 14
+        "seed": 15
       },
       "round": 3,
       "roundLabel": "Ronda 3",
@@ -213,6 +213,15 @@
         "seed": 2
       },
       "checkmates": 4
+    },
+    {
+      "player": {
+        "id": "p_josep-oriol-elias-albajes-31219d",
+        "name": "Josep Oriol Elias Albajes",
+        "chesscomUsername": "iLostTheGame420",
+        "seed": 7
+      },
+      "checkmates": 3
     },
     {
       "player": {
@@ -237,16 +246,7 @@
         "id": "p_lucas-llobet-cusi-354632",
         "name": "Lucas Llobet Cusi",
         "chesscomUsername": "Lucasllobet",
-        "seed": 10
-      },
-      "checkmates": 2
-    },
-    {
-      "player": {
-        "id": "p_hector-rodriguez-vegue-bd3889",
-        "name": "Héctor Rodríguez Vegue",
-        "chesscomUsername": "Vegue82",
-        "seed": 15
+        "seed": 13
       },
       "checkmates": 2
     }
