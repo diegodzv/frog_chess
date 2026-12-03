@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-02T01:36:05.999Z",
+  "updatedAt": "2026-12-03T00:00:54.017Z",
   "phase": "stage-one",
-  "gamesAnalyzed": 50,
+  "gamesAnalyzed": 52,
   "minMovesForRecords": 5,
   "fastestByMoves": [
     {
@@ -32,6 +32,19 @@
     },
     {
       "player": {
+        "id": "p_andres-chica-linares-885e0c",
+        "name": "Andrés Chica Linares",
+        "chesscomUsername": "sensuao",
+        "seed": 19
+      },
+      "round": 4,
+      "roundLabel": "Ronda 4",
+      "moves": 16,
+      "timeSec": 171,
+      "material": 35
+    },
+    {
+      "player": {
         "id": "p_alejandro-garcia-castillo-58ed7d",
         "name": "Alejandro García Castillo",
         "chesscomUsername": "AGarcia98",
@@ -48,26 +61,13 @@
         "id": "p_alvaro-castro-sampedro-2685b6",
         "name": "Álvaro Castro Sampedro",
         "chesscomUsername": "alvastro0055",
-        "seed": 24
+        "seed": 25
       },
       "round": 3,
       "roundLabel": "Ronda 3",
       "moves": 20,
       "timeSec": 379,
       "material": 25
-    },
-    {
-      "player": {
-        "id": "p_albert-sanchez-fernandez-47fe38",
-        "name": "Albert Sánchez Fernández",
-        "chesscomUsername": "murakaii",
-        "seed": 15
-      },
-      "round": 3,
-      "roundLabel": "Ronda 3",
-      "moves": 21,
-      "timeSec": 226,
-      "material": 31
     }
   ],
   "fastestByTime": [
@@ -89,7 +89,7 @@
         "id": "p_daniel-alocen-pinillos-a8390a",
         "name": "Daniel Alocen Pinillos",
         "chesscomUsername": "PerfectRiver",
-        "seed": 9
+        "seed": 10
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -128,7 +128,7 @@
         "id": "p_diego-morante-parra-32c467",
         "name": "Diego Morante Parra",
         "chesscomUsername": "diegommmmmmm",
-        "seed": 10
+        "seed": 11
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -143,13 +143,26 @@
         "id": "p_angel-tena-jimenez-b2ec4e",
         "name": "Ángel Tena Jiménez",
         "chesscomUsername": "angeltena26",
-        "seed": 11
+        "seed": 13
       },
       "round": 1,
       "roundLabel": "Ronda 1",
       "moves": 34,
       "timeSec": 253,
       "material": 38
+    },
+    {
+      "player": {
+        "id": "p_andres-chica-linares-885e0c",
+        "name": "Andrés Chica Linares",
+        "chesscomUsername": "sensuao",
+        "seed": 19
+      },
+      "round": 4,
+      "roundLabel": "Ronda 4",
+      "moves": 16,
+      "timeSec": 171,
+      "material": 35
     },
     {
       "player": {
@@ -188,19 +201,6 @@
       "roundLabel": "Ronda 1",
       "moves": 21,
       "timeSec": 256,
-      "material": 31
-    },
-    {
-      "player": {
-        "id": "p_albert-sanchez-fernandez-47fe38",
-        "name": "Albert Sánchez Fernández",
-        "chesscomUsername": "murakaii",
-        "seed": 15
-      },
-      "round": 3,
-      "roundLabel": "Ronda 3",
-      "moves": 21,
-      "timeSec": 226,
       "material": 31
     }
   ],
@@ -243,10 +243,10 @@
     },
     {
       "player": {
-        "id": "p_lucas-llobet-cusi-354632",
-        "name": "Lucas Llobet Cusi",
-        "chesscomUsername": "Lucasllobet",
-        "seed": 13
+        "id": "p_andres-chica-linares-885e0c",
+        "name": "Andrés Chica Linares",
+        "chesscomUsername": "sensuao",
+        "seed": 19
       },
       "checkmates": 2
     }

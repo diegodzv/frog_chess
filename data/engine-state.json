@@ -2383,12 +2383,35 @@
       "round": 4
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "66a865e4-ba82-41d7-9edb-d3d8fe97efe8",
       "loss": false,
       "match": 4,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-02T19:21:00.000Z",
+            "material": {
+              "black": 35,
+              "white": 35
+            },
+            "moves": 16,
+            "p1Color": "white",
+            "result": "p2",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 171,
+              "white": 150
+            },
+            "url": "https://www.chess.com/game/live/188562292722"
+          }
+        ],
+        "games": [
+          "p2"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -2396,24 +2419,47 @@
       "player1": {
         "draw": 0,
         "id": "p_raul-morchon-fuentes-3193bc",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_andres-chica-linares-885e0c",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "round": 4
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "ceca396c-7ba4-4008-8b02-dfc544688072",
       "loss": false,
       "match": 5,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-02T16:23:44.000Z",
+            "material": {
+              "black": 29,
+              "white": 5
+            },
+            "moves": 23,
+            "p1Color": "black",
+            "result": "p1",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 357,
+              "white": 233
+            },
+            "url": "https://www.chess.com/game/live/188548180832"
+          }
+        ],
+        "games": [
+          "p1"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -2422,12 +2468,12 @@
         "draw": 0,
         "id": "p_lucia-valles-escudero-f202a0",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "player2": {
         "draw": 0,
         "id": "p_isabel-garcia-bergers-d56cf3",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 4
@@ -3063,7 +3109,7 @@
           "bye": false,
           "draw": 0,
           "id": "66a865e4-ba82-41d7-9edb-d3d8fe97efe8",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_andres-chica-linares-885e0c",
           "pairUpDown": false,
           "seating": null,
@@ -3743,7 +3789,7 @@
           "opponent": "p_raul-morchon-fuentes-3193bc",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -4363,7 +4409,7 @@
           "bye": false,
           "draw": 0,
           "id": "ceca396c-7ba4-4008-8b02-dfc544688072",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_lucia-valles-escudero-f202a0",
           "pairUpDown": false,
           "seating": null,
@@ -4471,7 +4517,7 @@
           "opponent": "p_isabel-garcia-bergers-d56cf3",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
