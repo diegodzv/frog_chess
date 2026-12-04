@@ -2285,12 +2285,35 @@
       "round": 3
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "ec00fedc-b0f2-4919-9da5-b3f722079a6b",
       "loss": false,
       "match": 1,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-04T12:43:45.000Z",
+            "material": {
+              "black": 36,
+              "white": 31
+            },
+            "moves": 12,
+            "p1Color": "white",
+            "result": "p1",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 181,
+              "white": 168
+            },
+            "url": "https://www.chess.com/game/live/188699799286"
+          }
+        ],
+        "games": [
+          "p1"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -2299,12 +2322,12 @@
         "draw": 0,
         "id": "p_lara-visuna-perez-a74dc8",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "player2": {
         "draw": 0,
         "id": "p_alvaro-castro-sampedro-2685b6",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 4
@@ -4120,7 +4143,7 @@
           "bye": false,
           "draw": 0,
           "id": "ec00fedc-b0f2-4919-9da5-b3f722079a6b",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_lara-visuna-perez-a74dc8",
           "pairUpDown": false,
           "seating": null,
@@ -4592,7 +4615,7 @@
           "opponent": "p_alvaro-castro-sampedro-2685b6",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
