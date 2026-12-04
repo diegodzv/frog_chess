@@ -2907,12 +2907,35 @@
       "round": 4
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "32689404-976b-4e24-b935-888b9f1526e6",
       "loss": false,
       "match": 16,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-03T16:12:49.000Z",
+            "material": {
+              "black": 20,
+              "white": 33
+            },
+            "moves": 15,
+            "p1Color": "black",
+            "result": "p2",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 211,
+              "white": 219
+            },
+            "url": "https://www.chess.com/game/live/188631048252"
+          }
+        ],
+        "games": [
+          "p2"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -2920,14 +2943,14 @@
       "player1": {
         "draw": 0,
         "id": "p_david-prats-vargas-ee9dca",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_johan-stevens-bautista-parra-cd3247",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "round": 4
     },
@@ -3629,7 +3652,7 @@
           "bye": false,
           "draw": 0,
           "id": "32689404-976b-4e24-b935-888b9f1526e6",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_johan-stevens-bautista-parra-cd3247",
           "pairUpDown": false,
           "seating": null,
@@ -3893,7 +3916,7 @@
           "opponent": "p_david-prats-vargas-ee9dca",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {

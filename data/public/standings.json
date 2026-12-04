@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T00:00:54.017Z",
+  "updatedAt": "2026-12-04T01:49:34.620Z",
   "phase": "stage-one",
   "round": 4,
   "cutoff": 16,
@@ -65,7 +65,7 @@
       },
       "byes": 0,
       "resistance": 0.625,
-      "opponentsResistance": 0.5365,
+      "opponentsResistance": 0.5469,
       "qualified": true,
       "dropped": false,
       "outcome": null
@@ -197,7 +197,7 @@
       },
       "byes": 0,
       "resistance": 0.5,
-      "opponentsResistance": 0.5,
+      "opponentsResistance": 0.5417,
       "qualified": true,
       "dropped": false,
       "outcome": null
@@ -219,7 +219,7 @@
       },
       "byes": 0,
       "resistance": 0.4444,
-      "opponentsResistance": 0.5046,
+      "opponentsResistance": 0.4977,
       "qualified": true,
       "dropped": false,
       "outcome": null
@@ -241,7 +241,7 @@
       },
       "byes": 0,
       "resistance": 0.3333,
-      "opponentsResistance": 0.5069,
+      "opponentsResistance": 0.5,
       "qualified": true,
       "dropped": false,
       "outcome": null
@@ -285,13 +285,35 @@
       },
       "byes": 0,
       "resistance": 0.5417,
-      "opponentsResistance": 0.5226,
+      "opponentsResistance": 0.5365,
       "qualified": true,
       "dropped": false,
       "outcome": null
     },
     {
       "rank": 14,
+      "playerId": "p_lucia-valles-escudero-f202a0",
+      "name": "Lucía Valles Escudero",
+      "chesscomUsername": "lvallese",
+      "points": 2,
+      "record": {
+        "win": 2,
+        "loss": 2
+      },
+      "games": {
+        "win": 2,
+        "loss": 2,
+        "draw": 0
+      },
+      "byes": 0,
+      "resistance": 0.5417,
+      "opponentsResistance": 0.4688,
+      "qualified": true,
+      "dropped": false,
+      "outcome": null
+    },
+    {
+      "rank": 15,
       "playerId": "p_angel-tena-jimenez-b2ec4e",
       "name": "Ángel Tena Jiménez",
       "chesscomUsername": "angeltena26",
@@ -307,13 +329,13 @@
       },
       "byes": 0,
       "resistance": 0.5,
-      "opponentsResistance": 0.526,
+      "opponentsResistance": 0.5313,
       "qualified": true,
       "dropped": false,
       "outcome": null
     },
     {
-      "rank": 15,
+      "rank": 16,
       "playerId": "p_antonio-manuel-martin-garcia-c24f9d",
       "name": "Antonio Manuel Martín García",
       "chesscomUsername": "PangWM",
@@ -329,29 +351,7 @@
       },
       "byes": 0,
       "resistance": 0.5,
-      "opponentsResistance": 0.4913,
-      "qualified": true,
-      "dropped": false,
-      "outcome": null
-    },
-    {
-      "rank": 16,
-      "playerId": "p_lucia-valles-escudero-f202a0",
-      "name": "Lucía Valles Escudero",
-      "chesscomUsername": "lvallese",
-      "points": 2,
-      "record": {
-        "win": 2,
-        "loss": 2
-      },
-      "games": {
-        "win": 2,
-        "loss": 2,
-        "draw": 0
-      },
-      "byes": 0,
-      "resistance": 0.5,
-      "opponentsResistance": 0.4583,
+      "opponentsResistance": 0.5156,
       "qualified": true,
       "dropped": false,
       "outcome": null
@@ -395,7 +395,7 @@
       },
       "byes": 0,
       "resistance": 0.4375,
-      "opponentsResistance": 0.4444,
+      "opponentsResistance": 0.4375,
       "qualified": false,
       "dropped": false,
       "outcome": null
@@ -424,6 +424,28 @@
     },
     {
       "rank": 20,
+      "playerId": "p_johan-stevens-bautista-parra-cd3247",
+      "name": "Johan Stevens Bautista Parra",
+      "chesscomUsername": "mrtewe",
+      "points": 2,
+      "record": {
+        "win": 2,
+        "loss": 2
+      },
+      "games": {
+        "win": 2,
+        "loss": 2,
+        "draw": 0
+      },
+      "byes": 0,
+      "resistance": 0.25,
+      "opponentsResistance": 0.4479,
+      "qualified": false,
+      "dropped": false,
+      "outcome": null
+    },
+    {
+      "rank": 21,
       "playerId": "p_jose-luis-gomez-anton-3f5575",
       "name": "José Luis Gómez Antón",
       "chesscomUsername": "ToteBoss",
@@ -445,7 +467,7 @@
       "outcome": null
     },
     {
-      "rank": 21,
+      "rank": 22,
       "playerId": "p_lara-visuna-perez-a74dc8",
       "name": "Lara Visuña Pérez",
       "chesscomUsername": "Laradona2",
@@ -467,7 +489,7 @@
       "outcome": null
     },
     {
-      "rank": 22,
+      "rank": 23,
       "playerId": "p_alvaro-castro-sampedro-2685b6",
       "name": "Álvaro Castro Sampedro",
       "chesscomUsername": "alvastro0055",
@@ -489,51 +511,7 @@
       "outcome": null
     },
     {
-      "rank": 23,
-      "playerId": "p_johan-stevens-bautista-parra-cd3247",
-      "name": "Johan Stevens Bautista Parra",
-      "chesscomUsername": "mrtewe",
-      "points": 1,
-      "record": {
-        "win": 1,
-        "loss": 2
-      },
-      "games": {
-        "win": 1,
-        "loss": 2,
-        "draw": 0
-      },
-      "byes": 0,
-      "resistance": 0.25,
-      "opponentsResistance": 0.4676,
-      "qualified": false,
-      "dropped": false,
-      "outcome": null
-    },
-    {
       "rank": 24,
-      "playerId": "p_david-prats-vargas-ee9dca",
-      "name": "David Prats Vargas",
-      "chesscomUsername": "Devittot",
-      "points": 1,
-      "record": {
-        "win": 1,
-        "loss": 2
-      },
-      "games": {
-        "win": 0,
-        "loss": 2,
-        "draw": 0
-      },
-      "byes": 1,
-      "resistance": 0.125,
-      "opponentsResistance": 0.4514,
-      "qualified": false,
-      "dropped": false,
-      "outcome": null
-    },
-    {
-      "rank": 25,
       "playerId": "p_diego-diaz-vidal-4f1507",
       "name": "Diego Díaz Vidal",
       "chesscomUsername": "diegodzv",
@@ -548,14 +526,14 @@
         "draw": 0
       },
       "byes": 0,
-      "resistance": 0.5417,
-      "opponentsResistance": 0.3507,
+      "resistance": 0.5208,
+      "opponentsResistance": 0.3819,
       "qualified": false,
       "dropped": false,
       "outcome": null
     },
     {
-      "rank": 26,
+      "rank": 25,
       "playerId": "p_raul-morchon-fuentes-3193bc",
       "name": "Raúl Morchón Fuentes",
       "chesscomUsername": "ichraxx",
@@ -577,7 +555,7 @@
       "outcome": null
     },
     {
-      "rank": 27,
+      "rank": 26,
       "playerId": "p_isabel-garcia-bergers-d56cf3",
       "name": "Isabel García Bergers",
       "chesscomUsername": "igarciab11",
@@ -592,14 +570,14 @@
         "draw": 0
       },
       "byes": 0,
-      "resistance": 0.4583,
-      "opponentsResistance": 0.4375,
+      "resistance": 0.5,
+      "opponentsResistance": 0.4479,
       "qualified": false,
       "dropped": false,
       "outcome": null
     },
     {
-      "rank": 28,
+      "rank": 27,
       "playerId": "p_victor-manuel-espada-rodriguez-dc0280",
       "name": "Víctor Manuel Espada Rodríguez",
       "chesscomUsername": "vittichenko",
@@ -615,7 +593,29 @@
       },
       "byes": 1,
       "resistance": 0.3889,
-      "opponentsResistance": 0.4398,
+      "opponentsResistance": 0.4306,
+      "qualified": false,
+      "dropped": false,
+      "outcome": null
+    },
+    {
+      "rank": 28,
+      "playerId": "p_david-prats-vargas-ee9dca",
+      "name": "David Prats Vargas",
+      "chesscomUsername": "Devittot",
+      "points": 1,
+      "record": {
+        "win": 1,
+        "loss": 3
+      },
+      "games": {
+        "win": 0,
+        "loss": 3,
+        "draw": 0
+      },
+      "byes": 1,
+      "resistance": 0.25,
+      "opponentsResistance": 0.3681,
       "qualified": false,
       "dropped": false,
       "outcome": null
@@ -680,7 +680,7 @@
         "draw": 0
       },
       "byes": 0,
-      "resistance": 0.4444,
+      "resistance": 0.5,
       "opponentsResistance": 0.4306,
       "qualified": false,
       "dropped": false,
@@ -702,8 +702,8 @@
         "draw": 0
       },
       "byes": 0,
-      "resistance": 0.3611,
-      "opponentsResistance": 0.3171,
+      "resistance": 0.3333,
+      "opponentsResistance": 0.3588,
       "qualified": false,
       "dropped": false,
       "outcome": null

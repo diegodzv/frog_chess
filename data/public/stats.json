@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T00:00:54.017Z",
+  "updatedAt": "2026-12-04T01:49:34.620Z",
   "phase": "stage-one",
-  "gamesAnalyzed": 52,
+  "gamesAnalyzed": 53,
   "minMovesForRecords": 5,
   "fastestByMoves": [
     {
@@ -15,6 +15,19 @@
       "roundLabel": "Ronda 2",
       "moves": 14,
       "timeSec": 165,
+      "material": 33
+    },
+    {
+      "player": {
+        "id": "p_johan-stevens-bautista-parra-cd3247",
+        "name": "Johan Stevens Bautista Parra",
+        "chesscomUsername": "mrtewe",
+        "seed": 20
+      },
+      "round": 4,
+      "roundLabel": "Ronda 4",
+      "moves": 15,
+      "timeSec": 219,
       "material": 33
     },
     {
@@ -55,19 +68,6 @@
       "moves": 20,
       "timeSec": 205,
       "material": 30
-    },
-    {
-      "player": {
-        "id": "p_alvaro-castro-sampedro-2685b6",
-        "name": "Álvaro Castro Sampedro",
-        "chesscomUsername": "alvastro0055",
-        "seed": 25
-      },
-      "round": 3,
-      "roundLabel": "Ronda 3",
-      "moves": 20,
-      "timeSec": 379,
-      "material": 25
     }
   ],
   "fastestByTime": [
@@ -143,7 +143,7 @@
         "id": "p_angel-tena-jimenez-b2ec4e",
         "name": "Ángel Tena Jiménez",
         "chesscomUsername": "angeltena26",
-        "seed": 13
+        "seed": 14
       },
       "round": 1,
       "roundLabel": "Ronda 1",
@@ -192,16 +192,16 @@
     },
     {
       "player": {
-        "id": "p_miguel-mateo-garcia-dd90a3",
-        "name": "Miguel Mateo García",
-        "chesscomUsername": "ISacMyQueen",
-        "seed": 3
+        "id": "p_johan-stevens-bautista-parra-cd3247",
+        "name": "Johan Stevens Bautista Parra",
+        "chesscomUsername": "mrtewe",
+        "seed": 20
       },
-      "round": 1,
-      "roundLabel": "Ronda 1",
-      "moves": 21,
-      "timeSec": 256,
-      "material": 31
+      "round": 4,
+      "roundLabel": "Ronda 4",
+      "moves": 15,
+      "timeSec": 219,
+      "material": 33
     }
   ],
   "mostCheckmates": [
