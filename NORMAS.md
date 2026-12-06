@@ -47,7 +47,7 @@ Cada ronda suiza dura una semana: los emparejamientos se publican el lunes a las
 4. **Desconexiones.** Se aplica la regla de chess.com y su resultado es el que cuenta. Si pierdes la conexión, tienes 1 minuto para volver; ese minuto empieza a contar cuando te toca mover y, mientras, tu reloj sigue corriendo. Si tu posición está claramente perdida, solo tienes 15 segundos. Si no vuelves a tiempo, pierdes la partida por abandono. Si os desconectáis los dos y ninguno vuelve en 15 segundos, la partida acaba en tablas.
 5. **Partida no jugada.** Si una partida no se juega antes del domingo a las 23:59, la perdéis los dos. Si tenéis algún problema para acordar el día y la hora, escribid a los organizadores.
 6. **Ronda cerrada.** Cuando se cierra una ronda, sus resultados son definitivos: ya no se puede jugar una partida pendiente ni cambiar ningún resultado, sea cual sea el motivo. Si prevés que no vas a poder jugar a tiempo, organízate con tu rival para jugar antes.
-7. **Descanso (bye).** Si el número de jugadores es impar, cada ronda una persona no tiene rival y se le cuenta como victoria. Descansa alguien elegido al azar entre quienes tienen menos victorias y aún no han descansado. Nadie descansa dos veces.
+7. **Descanso (bye).** Si el número de jugadores es impar, cada ronda una persona no tiene rival y se le cuenta como victoria. Descansa alguien elegido al azar entre quienes tienen menos victorias, aún no han descansado y todavía pueden clasificarse (llegar al menos a 3 victorias). Nadie descansa dos veces.
 
 ## Abandonos
 
