@@ -135,7 +135,7 @@ test('verifyTournament flags a level swiss pairing', () => {
   assert.ok(issues.some((i) => /sin ganador/.test(i)), issues.join(', '));
 });
 
-test('bye rule (Play! Pokémon): random in round 1, then the worst record without a previous bye; nobody gets two', () => {
+test('bye rule: random in round 1, then the worst record without a previous bye among those who can still qualify; nobody gets two', () => {
   for (const n of [9, 21, 29]) {
     for (let seed = 1; seed <= 40; seed++) {
       const { issues } = run(n, { seed, noShowRate: 0.05 });

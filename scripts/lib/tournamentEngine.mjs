@@ -392,6 +392,56 @@ export function dropPlayer(tournament, id, { meta } = {}) {
   player.set({ meta: { ...player.getMeta(), dropped: { round } } });
 }
 
+/** Wins so far, as the library's swiss pairing counts them: a finished match won, or a bye. */
+function swissWins(player) {
+  return player.getMatches().filter((m) => m.bye || m.win > m.loss).length;
+}
+
+/**
+ * The player who should get the bye of the swiss round about to be paired, or null to leave it to the library.
+ * Same rule as the library (fewest wins among those without a previous bye, at random within that group), but only
+ * among players who can still qualify: with the cut at about half the field the cut line falls at half the swiss
+ * rounds won, so whoever can no longer reach that many wins is left out. If nobody qualifies for it, null.
+ */
+export function pickBye(tournament, random = Math.random) {
+  const active = tournament.getActivePlayers();
+  if (active.length % 2 === 0) return null;
+  const lastSwiss = getLastSwissRound(tournament);
+  const toPlay = lastSwiss - tournament.getRoundNumber();
+  const needed = Math.ceil(lastSwiss / 2);
+  const candidates = active.filter((p) => !p.getMatches().some((m) => m.bye) && swissWins(p) + toPlay >= needed);
+  if (candidates.length === 0) return null;
+  const fewest = Math.min(...candidates.map(swissWins));
+  const group = candidates.filter((p) => swissWins(p) === fewest);
+  return group[Math.floor(random() * group.length)];
+}
+
+/**
+ * Pairs the next swiss round. With an odd number of players the bye is chosen by pickBye: that player sits out the
+ * library's pairing (marked inactive for the call) and gets a bye match built as the library builds its own.
+ */
+function nextSwissRound(tournament) {
+  const byePlayer = pickBye(tournament);
+  if (!byePlayer) {
+    tournament.nextRound();
+    return;
+  }
+  byePlayer.set({ active: false });
+  try {
+    tournament.nextRound();
+  } finally {
+    byePlayer.set({ active: true });
+  }
+  const round = tournament.getRoundNumber();
+  const MatchClass = tournament.getMatches()[0].constructor;
+  const table = Math.max(0, ...tournament.getMatches().filter((m) => m.round === round).map((m) => m.match)) + 1;
+  const win = winsNeeded(getRoundInfo(tournament, round).bestOf);
+  const match = new MatchClass(crypto.randomUUID(), round, table);
+  match.set({ active: false, bye: true, player1: { id: byePlayer.getId(), win } });
+  tournament.set({ matches: [match] });
+  byePlayer.addMatch({ id: match.id, opponent: null, bye: true, win });
+}
+
 /**
  * The library cuts the top `advance.value` places of the standings, dropped players included, so a dropped
  * player would take a bracket place and leave it one short. Widen the cut just enough to take `cutoff` active
@@ -399,7 +449,11 @@ export function dropPlayer(tournament, id, { meta } = {}) {
  */
 function nextRoundSkippingDropped(tournament) {
   const { advance } = tournament.getStageTwo();
-  if (tournament.getRoundNumber() !== getLastSwissRound(tournament) || advance.method !== 'rank') {
+  if (tournament.getRoundNumber() < getLastSwissRound(tournament)) {
+    nextSwissRound(tournament);
+    return;
+  }
+  if (advance.method !== 'rank') {
     tournament.nextRound();
     return;
   }

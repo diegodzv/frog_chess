@@ -312,12 +312,16 @@ export function verifyTournament({ engine, tournament, roster, ratings, config, 
       }
       if (m.bye) {
         byeMatches++;
-        // Play! Pokémon rule: from round 2 on the bye goes to the worst record among players who haven't had one.
+        // From round 2 on the bye goes to the worst record among players who haven't had one and can still reach
+        // half the swiss rounds won (pickBye); if nobody is left in that group, among all without a bye.
         if (r > 1) {
-          const worst = Math.min(...roster.players.filter((p) => !byes.has(p.id)).map((p) => pointsBefore.get(p.id)));
+          const noBye = roster.players.filter((p) => !byes.has(p.id));
+          const canQualify = noBye.filter((p) => pointsBefore.get(p.id) + (lastSwiss - r + 1) >= Math.ceil(lastSwiss / 2));
+          const pool = canQualify.length > 0 ? canQualify : noBye;
+          const worst = Math.min(...pool.map((p) => pointsBefore.get(p.id)));
           check(
-            !byes.has(m.player1.id) && pointsBefore.get(m.player1.id) === worst,
-            `ronda ${r}: el bye fue a alguien con ${pointsBefore.get(m.player1.id)} puntos, pero el peor récord sin bye tenía ${worst}`
+            pool.some((p) => p.id === m.player1.id) && pointsBefore.get(m.player1.id) === worst,
+            `ronda ${r}: el bye fue a alguien con ${pointsBefore.get(m.player1.id)} puntos, pero el peor récord sin bye que aún podía clasificarse tenía ${worst}`
           );
         }
         byes.set(m.player1.id, (byes.get(m.player1.id) ?? 0) + 1);
