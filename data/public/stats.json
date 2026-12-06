@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T13:39:40.505Z",
+  "updatedAt": "2026-12-06T09:17:01.236Z",
   "phase": "stage-one",
-  "gamesAnalyzed": 54,
+  "gamesAnalyzed": 55,
   "minMovesForRecords": 5,
   "fastestByMoves": [
     {
@@ -48,7 +48,7 @@
         "id": "p_alejandro-garcia-castillo-58ed7d",
         "name": "Alejandro García Castillo",
         "chesscomUsername": "AGarcia98",
-        "seed": 5
+        "seed": 6
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -76,7 +76,7 @@
         "id": "p_alejandro-garcia-castillo-58ed7d",
         "name": "Alejandro García Castillo",
         "chesscomUsername": "AGarcia98",
-        "seed": 5
+        "seed": 6
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -89,7 +89,7 @@
         "id": "p_daniel-alocen-pinillos-a8390a",
         "name": "Daniel Alocen Pinillos",
         "chesscomUsername": "PerfectRiver",
-        "seed": 10
+        "seed": 11
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -128,7 +128,7 @@
         "id": "p_diego-morante-parra-32c467",
         "name": "Diego Morante Parra",
         "chesscomUsername": "diegommmmmmm",
-        "seed": 11
+        "seed": 10
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -219,7 +219,16 @@
         "id": "p_josep-oriol-elias-albajes-31219d",
         "name": "Josep Oriol Elias Albajes",
         "chesscomUsername": "iLostTheGame420",
-        "seed": 7
+        "seed": 8
+      },
+      "checkmates": 3
+    },
+    {
+      "player": {
+        "id": "p_miguel-aragon-lazcano-29de38",
+        "name": "Miguel Aragón Lazcano",
+        "chesscomUsername": "MlllKlll",
+        "seed": 5
       },
       "checkmates": 3
     },
@@ -240,15 +249,6 @@
         "seed": 3
       },
       "checkmates": 3
-    },
-    {
-      "player": {
-        "id": "p_andres-chica-linares-885e0c",
-        "name": "Andrés Chica Linares",
-        "chesscomUsername": "sensuao",
-        "seed": 19
-      },
-      "checkmates": 2
     }
   ]
 }
