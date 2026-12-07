@@ -2525,12 +2525,17 @@
       "round": 4
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "5fb42d28-f68f-4519-8c6f-18b1e7faefdf",
       "loss": false,
       "match": 6,
-      "meta": {},
+      "meta": {
+        "forfeit": "double",
+        "outcome": "double_forfeit",
+        "reason": "partida no jugada",
+        "source": "override"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -2538,13 +2543,13 @@
       "player1": {
         "draw": 0,
         "id": "p_emilio-garcia-quintana-935a82",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_tania-duran-vicente-cc6c24",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 4
@@ -3547,7 +3552,7 @@
           "bye": false,
           "draw": 0,
           "id": "5fb42d28-f68f-4519-8c6f-18b1e7faefdf",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_tania-duran-vicente-cc6c24",
           "pairUpDown": false,
           "seating": null,
@@ -4535,7 +4540,7 @@
           "bye": false,
           "draw": 0,
           "id": "5fb42d28-f68f-4519-8c6f-18b1e7faefdf",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_emilio-garcia-quintana-935a82",
           "pairUpDown": false,
           "seating": null,

@@ -57,6 +57,15 @@
       "outcome": "double_forfeit",
       "reason": "partida no jugada",
       "applied": true
+    },
+    {
+      "players": [
+        "emiliogq",
+        "eskimogrrrl77"
+      ],
+      "outcome": "double_forfeit",
+      "reason": "partida no jugada",
+      "applied": true
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:20:16.946Z",
+  "updatedAt": "2026-12-07T08:20:20.096Z",
   "phase": "stage-one",
   "currentRound": 4,
   "rounds": [
@@ -82,7 +82,7 @@
             "seed": 32,
             "record": {
               "win": 0,
-              "loss": 3
+              "loss": 4
             },
             "recordAtPairing": {
               "win": 0,
@@ -494,7 +494,7 @@
             "seed": 29,
             "record": {
               "win": 0,
-              "loss": 3
+              "loss": 4
             },
             "recordAtPairing": {
               "win": 0,
@@ -1254,7 +1254,7 @@
             "seed": 32,
             "record": {
               "win": 0,
-              "loss": 3
+              "loss": 4
             },
             "recordAtPairing": {
               "win": 0,
@@ -1358,7 +1358,7 @@
             "seed": 29,
             "record": {
               "win": 0,
-              "loss": 3
+              "loss": 4
             },
             "recordAtPairing": {
               "win": 0,
@@ -2158,7 +2158,7 @@
             "seed": 29,
             "record": {
               "win": 0,
-              "loss": 3
+              "loss": 4
             },
             "recordAtPairing": {
               "win": 0,
@@ -2250,7 +2250,7 @@
             "seed": 32,
             "record": {
               "win": 0,
-              "loss": 3
+              "loss": 4
             },
             "recordAtPairing": {
               "win": 0,
@@ -2977,7 +2977,7 @@
             "seed": 29,
             "record": {
               "win": 0,
-              "loss": 3
+              "loss": 4
             },
             "recordAtPairing": {
               "win": 0,
@@ -2991,7 +2991,7 @@
             "seed": 32,
             "record": {
               "win": 0,
-              "loss": 3
+              "loss": 4
             },
             "recordAtPairing": {
               "win": 0,
@@ -3000,11 +3000,15 @@
           },
           "bye": false,
           "assigned": null,
-          "status": "pending",
-          "score": null,
+          "status": "complete",
+          "score": {
+            "p1": 0,
+            "p2": 0,
+            "draws": 0
+          },
           "winner": null,
           "games": null,
-          "manual": null,
+          "manual": "double",
           "coinToss": false
         },
         {
