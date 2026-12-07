@@ -3116,12 +3116,35 @@
       "round": 5
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "56ba595d-9dc2-453a-9dbd-7662c676e81c",
       "loss": false,
       "match": 4,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-07T11:36:28.000Z",
+            "material": {
+              "black": 12,
+              "white": 17
+            },
+            "moves": 37,
+            "p1Color": "black",
+            "result": "p2",
+            "termination": "timeout",
+            "timeUsed": {
+              "black": 583,
+              "white": 408
+            },
+            "url": "https://www.chess.com/game/live/188948928326"
+          }
+        ],
+        "games": [
+          "p2"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3129,14 +3152,14 @@
       "player1": {
         "draw": 0,
         "id": "p_hector-rodriguez-vegue-bd3889",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_diego-morante-parra-32c467",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "round": 5
     },
@@ -4024,7 +4047,7 @@
           "opponent": "p_hector-rodriguez-vegue-bd3889",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -4764,7 +4787,7 @@
           "bye": false,
           "draw": 0,
           "id": "56ba595d-9dc2-453a-9dbd-7662c676e81c",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_diego-morante-parra-32c467",
           "pairUpDown": false,
           "seating": null,
