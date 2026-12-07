@@ -2550,12 +2550,17 @@
       "round": 4
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "f03394f5-0bbb-4c94-9e1f-e21bc0ac418e",
       "loss": false,
       "match": 7,
-      "meta": {},
+      "meta": {
+        "forfeit": "double",
+        "outcome": "double_forfeit",
+        "reason": "partida no jugada",
+        "source": "override"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -2563,13 +2568,13 @@
       "player1": {
         "draw": 0,
         "id": "p_jorge-carlos-manzanares-martinez-b73b45",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_albert-sanchez-fernandez-47fe38",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 4
@@ -4218,7 +4223,7 @@
           "bye": false,
           "draw": 0,
           "id": "f03394f5-0bbb-4c94-9e1f-e21bc0ac418e",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_jorge-carlos-manzanares-martinez-b73b45",
           "pairUpDown": false,
           "seating": null,
@@ -4738,7 +4743,7 @@
           "bye": false,
           "draw": 0,
           "id": "f03394f5-0bbb-4c94-9e1f-e21bc0ac418e",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_albert-sanchez-fernandez-47fe38",
           "pairUpDown": false,
           "seating": null,
