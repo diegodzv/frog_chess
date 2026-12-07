@@ -2633,12 +2633,17 @@
       "round": 4
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "b2dddb29-b0ee-4572-b79c-61554a987d5c",
       "loss": false,
       "match": 9,
-      "meta": {},
+      "meta": {
+        "forfeit": "double",
+        "outcome": "double_forfeit",
+        "reason": "partida no jugada",
+        "source": "override"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -2646,13 +2651,13 @@
       "player1": {
         "draw": 0,
         "id": "p_erik-nogues-lavin-8b1828",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_adrian-alamo-castro-b9b27d",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 4
@@ -4072,7 +4077,7 @@
           "bye": false,
           "draw": 0,
           "id": "b2dddb29-b0ee-4572-b79c-61554a987d5c",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_erik-nogues-lavin-8b1828",
           "pairUpDown": false,
           "seating": null,
@@ -4384,7 +4389,7 @@
           "bye": false,
           "draw": 0,
           "id": "b2dddb29-b0ee-4572-b79c-61554a987d5c",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_adrian-alamo-castro-b9b27d",
           "pairUpDown": false,
           "seating": null,
