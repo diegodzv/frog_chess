@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T14:49:52.776Z",
+  "updatedAt": "2026-12-10T06:36:14.787Z",
   "phase": "stage-one",
-  "gamesAnalyzed": 56,
+  "gamesAnalyzed": 57,
   "minMovesForRecords": 5,
   "fastestByMoves": [
     {
@@ -9,7 +9,7 @@
         "id": "p_lara-visuna-perez-a74dc8",
         "name": "Lara Visuña Pérez",
         "chesscomUsername": "Laradona2",
-        "seed": 21
+        "seed": 22
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -22,7 +22,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 17
+        "seed": 18
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -35,7 +35,7 @@
         "id": "p_johan-stevens-bautista-parra-cd3247",
         "name": "Johan Stevens Bautista Parra",
         "chesscomUsername": "mrtewe",
-        "seed": 22
+        "seed": 23
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -61,7 +61,7 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
-        "seed": 19
+        "seed": 20
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -89,7 +89,7 @@
         "id": "p_daniel-alocen-pinillos-a8390a",
         "name": "Daniel Alocen Pinillos",
         "chesscomUsername": "PerfectRiver",
-        "seed": 10
+        "seed": 11
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -115,7 +115,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 17
+        "seed": 18
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -143,7 +143,7 @@
         "id": "p_angel-tena-jimenez-b2ec4e",
         "name": "Ángel Tena Jiménez",
         "chesscomUsername": "angeltena26",
-        "seed": 16
+        "seed": 17
       },
       "round": 1,
       "roundLabel": "Ronda 1",
@@ -156,7 +156,7 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
-        "seed": 19
+        "seed": 20
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -182,7 +182,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 17
+        "seed": 18
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -195,7 +195,7 @@
         "id": "p_johan-stevens-bautista-parra-cd3247",
         "name": "Johan Stevens Bautista Parra",
         "chesscomUsername": "mrtewe",
-        "seed": 22
+        "seed": 23
       },
       "round": 4,
       "roundLabel": "Ronda 4",

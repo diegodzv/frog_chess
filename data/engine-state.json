@@ -3339,12 +3339,35 @@
       "round": 5
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "5c9ffc82-ba7b-4091-9f91-ff0939c72696",
       "loss": false,
       "match": 12,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-09T16:18:47.000Z",
+            "material": {
+              "black": 26,
+              "white": 6
+            },
+            "moves": 33,
+            "p1Color": "black",
+            "result": "p1",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 232,
+              "white": 496
+            },
+            "url": "https://www.chess.com/game/live/189152182604"
+          }
+        ],
+        "games": [
+          "p1"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3353,12 +3376,12 @@
         "draw": 0,
         "id": "p_jose-luis-gomez-anton-3f5575",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "player2": {
         "draw": 0,
         "id": "p_johan-stevens-bautista-parra-cd3247",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 5
@@ -4543,7 +4566,7 @@
           "opponent": "p_johan-stevens-bautista-parra-cd3247",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -4601,7 +4624,7 @@
           "bye": false,
           "draw": 0,
           "id": "5c9ffc82-ba7b-4091-9f91-ff0939c72696",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_jose-luis-gomez-anton-3f5575",
           "pairUpDown": false,
           "seating": null,
