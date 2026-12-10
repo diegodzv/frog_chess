@@ -3485,12 +3485,35 @@
       "round": 5
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "05256468-e2a9-486b-afe7-00a030c1c1f6",
       "loss": false,
       "match": 16,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-10T12:30:01.000Z",
+            "material": {
+              "black": 28,
+              "white": 1
+            },
+            "moves": 61,
+            "p1Color": "white",
+            "result": "p2",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 550,
+              "white": 524
+            },
+            "url": "https://www.chess.com/game/live/189225438818"
+          }
+        ],
+        "games": [
+          "p2"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3498,14 +3521,14 @@
       "player1": {
         "draw": 0,
         "id": "p_miguel-aragon-lazcano-29de38",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_alberto-ruiz-rancano-41fb08",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "round": 5
     },
@@ -3597,7 +3620,7 @@
           "opponent": "p_miguel-aragon-lazcano-29de38",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -3965,7 +3988,7 @@
           "bye": false,
           "draw": 0,
           "id": "05256468-e2a9-486b-afe7-00a030c1c1f6",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_alberto-ruiz-rancano-41fb08",
           "pairUpDown": false,
           "seating": null,
