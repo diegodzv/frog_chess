@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T12:54:21.657Z",
+  "updatedAt": "2026-12-10T15:22:20.221Z",
   "phase": "stage-one",
-  "gamesAnalyzed": 59,
+  "gamesAnalyzed": 60,
   "minMovesForRecords": 5,
   "fastestByMoves": [
     {
@@ -22,7 +22,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 17
+        "seed": 16
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -48,7 +48,7 @@
         "id": "p_alejandro-garcia-castillo-58ed7d",
         "name": "Alejandro García Castillo",
         "chesscomUsername": "AGarcia98",
-        "seed": 7
+        "seed": 3
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -76,7 +76,7 @@
         "id": "p_alejandro-garcia-castillo-58ed7d",
         "name": "Alejandro García Castillo",
         "chesscomUsername": "AGarcia98",
-        "seed": 7
+        "seed": 3
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -115,7 +115,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 17
+        "seed": 16
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -143,7 +143,7 @@
         "id": "p_angel-tena-jimenez-b2ec4e",
         "name": "Ángel Tena Jiménez",
         "chesscomUsername": "angeltena26",
-        "seed": 15
+        "seed": 14
       },
       "round": 1,
       "roundLabel": "Ronda 1",
@@ -169,7 +169,7 @@
         "id": "p_miguel-mateo-garcia-dd90a3",
         "name": "Miguel Mateo García",
         "chesscomUsername": "ISacMyQueen",
-        "seed": 4
+        "seed": 5
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -182,7 +182,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 17
+        "seed": 16
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -234,19 +234,19 @@
     },
     {
       "player": {
-        "id": "p_miguel-aragon-lazcano-29de38",
-        "name": "Miguel Aragón Lazcano",
-        "chesscomUsername": "MlllKlll",
-        "seed": 6
+        "id": "p_alejandro-garcia-castillo-58ed7d",
+        "name": "Alejandro García Castillo",
+        "chesscomUsername": "AGarcia98",
+        "seed": 3
       },
       "checkmates": 3
     },
     {
       "player": {
-        "id": "p_david-del-blanco-taranilla-dc5ea2",
-        "name": "David Del Blanco Taranilla",
-        "chesscomUsername": "kronista",
-        "seed": 2
+        "id": "p_miguel-aragon-lazcano-29de38",
+        "name": "Miguel Aragón Lazcano",
+        "chesscomUsername": "MlllKlll",
+        "seed": 7
       },
       "checkmates": 3
     }
