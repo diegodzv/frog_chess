@@ -3166,12 +3166,35 @@
       "round": 5
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "b0c8e769-6eee-42ed-bc3e-f62c3d90cc63",
       "loss": false,
       "match": 5,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-11T11:33:47.000Z",
+            "material": {
+              "black": 0,
+              "white": 12
+            },
+            "moves": 59,
+            "p1Color": "white",
+            "result": "p1",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 492,
+              "white": 579
+            },
+            "url": "https://www.chess.com/game/live/189317009552"
+          }
+        ],
+        "games": [
+          "p1"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3180,12 +3203,12 @@
         "draw": 0,
         "id": "p_david-del-blanco-taranilla-dc5ea2",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "player2": {
         "draw": 0,
         "id": "p_sergio-bernardez-molina-7de06b",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 5
@@ -3289,12 +3312,35 @@
       "round": 5
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "c95be30c-320b-404e-bcfe-2116d3afe96d",
       "loss": false,
       "match": 9,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-11T10:58:10.000Z",
+            "material": {
+              "black": 0,
+              "white": 18
+            },
+            "moves": 68,
+            "p1Color": "white",
+            "result": "p1",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 477,
+              "white": 521
+            },
+            "url": "https://www.chess.com/game/live/189314633580"
+          }
+        ],
+        "games": [
+          "p1"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3303,12 +3349,12 @@
         "draw": 0,
         "id": "p_alvaro-castro-sampedro-2685b6",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "player2": {
         "draw": 0,
         "id": "p_david-prats-vargas-ee9dca",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 5
@@ -4290,7 +4336,7 @@
           "bye": false,
           "draw": 0,
           "id": "b0c8e769-6eee-42ed-bc3e-f62c3d90cc63",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_david-del-blanco-taranilla-dc5ea2",
           "pairUpDown": false,
           "seating": null,
@@ -4414,7 +4460,7 @@
           "bye": false,
           "draw": 0,
           "id": "c95be30c-320b-404e-bcfe-2116d3afe96d",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_alvaro-castro-sampedro-2685b6",
           "pairUpDown": false,
           "seating": null,
@@ -4976,7 +5022,7 @@
           "opponent": "p_david-prats-vargas-ee9dca",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -5286,7 +5332,7 @@
           "opponent": "p_sergio-bernardez-molina-7de06b",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
