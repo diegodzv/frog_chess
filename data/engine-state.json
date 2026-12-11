@@ -3066,13 +3066,35 @@
       "round": 5
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "36318eeb-4aa2-49c3-a378-383c0f29ae61",
       "loss": false,
       "match": 2,
       "meta": {
-        "reorganized": true
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-11T11:54:15.000Z",
+            "material": {
+              "black": 12,
+              "white": 0
+            },
+            "moves": 70,
+            "p1Color": "black",
+            "result": "p1",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 342,
+              "white": 531
+            },
+            "url": "https://www.chess.com/game/live/189318688034"
+          }
+        ],
+        "games": [
+          "p1"
+        ],
+        "reorganized": true,
+        "source": "chesscom"
       },
       "path": {
         "loss": null,
@@ -3082,12 +3104,12 @@
         "draw": 0,
         "id": "p_daniel-alocen-pinillos-a8390a",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "player2": {
         "draw": 0,
         "id": "p_miguel-mateo-garcia-dd90a3",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 5
@@ -4034,7 +4056,7 @@
           "opponent": "p_miguel-mateo-garcia-dd90a3",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -5642,7 +5664,7 @@
           "bye": false,
           "draw": 0,
           "id": "36318eeb-4aa2-49c3-a378-383c0f29ae61",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_daniel-alocen-pinillos-a8390a",
           "pairUpDown": false,
           "seating": null,
