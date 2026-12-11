@@ -75,6 +75,15 @@
       "outcome": "double_forfeit",
       "reason": "partida no jugada",
       "applied": true
+    },
+    {
+      "players": [
+        "CharlesDegoulash",
+        "lvallese"
+      ],
+      "outcome": "double_forfeit",
+      "reason": "rivales de vacaciones",
+      "applied": true
     }
   ]
 }

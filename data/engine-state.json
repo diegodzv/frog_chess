@@ -3508,13 +3508,17 @@
       "round": 5
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "d45ace25-d7d4-41fc-bee4-653d64d35bbb",
       "loss": false,
       "match": 15,
       "meta": {
-        "reorganized": true
+        "forfeit": "double",
+        "outcome": "double_forfeit",
+        "reason": "rivales de vacaciones",
+        "reorganized": true,
+        "source": "override"
       },
       "path": {
         "loss": null,
@@ -3523,13 +3527,13 @@
       "player1": {
         "draw": 0,
         "id": "p_pedro-atares-rodriguez-44b837",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_lucia-valles-escudero-f202a0",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 5
@@ -5092,7 +5096,7 @@
           "bye": false,
           "draw": 0,
           "id": "d45ace25-d7d4-41fc-bee4-653d64d35bbb",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_lucia-valles-escudero-f202a0",
           "pairUpDown": false,
           "seating": null,
@@ -5464,7 +5468,7 @@
           "bye": false,
           "draw": 0,
           "id": "d45ace25-d7d4-41fc-bee4-653d64d35bbb",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_pedro-atares-rodriguez-44b837",
           "pairUpDown": false,
           "seating": null,
