@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:53:39.120Z",
+  "updatedAt": "2026-12-11T11:36:12.682Z",
   "phase": "stage-one",
   "gamesAnalyzed": 61,
   "minMovesForRecords": 5,
@@ -169,7 +169,7 @@
         "id": "p_miguel-mateo-garcia-dd90a3",
         "name": "Miguel Mateo García",
         "chesscomUsername": "ISacMyQueen",
-        "seed": 5
+        "seed": 6
       },
       "round": 2,
       "roundLabel": "Ronda 2",

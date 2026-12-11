@@ -3071,20 +3071,22 @@
       "id": "36318eeb-4aa2-49c3-a378-383c0f29ae61",
       "loss": false,
       "match": 2,
-      "meta": {},
+      "meta": {
+        "reorganized": true
+      },
       "path": {
         "loss": null,
         "win": null
       },
       "player1": {
         "draw": 0,
-        "id": "p_lucia-valles-escudero-f202a0",
+        "id": "p_daniel-alocen-pinillos-a8390a",
         "loss": 0,
         "win": 0
       },
       "player2": {
         "draw": 0,
-        "id": "p_daniel-alocen-pinillos-a8390a",
+        "id": "p_miguel-mateo-garcia-dd90a3",
         "loss": 0,
         "win": 0
       },
@@ -3511,7 +3513,9 @@
       "id": "d45ace25-d7d4-41fc-bee4-653d64d35bbb",
       "loss": false,
       "match": 15,
-      "meta": {},
+      "meta": {
+        "reorganized": true
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3524,7 +3528,7 @@
       },
       "player2": {
         "draw": 0,
-        "id": "p_miguel-mateo-garcia-dd90a3",
+        "id": "p_lucia-valles-escudero-f202a0",
         "loss": 0,
         "win": 0
       },
@@ -3973,7 +3977,7 @@
           "draw": 0,
           "id": "36318eeb-4aa2-49c3-a378-383c0f29ae61",
           "loss": 0,
-          "opponent": "p_lucia-valles-escudero-f202a0",
+          "opponent": "p_miguel-mateo-garcia-dd90a3",
           "pairUpDown": false,
           "seating": null,
           "win": 0
@@ -5089,7 +5093,7 @@
           "draw": 0,
           "id": "d45ace25-d7d4-41fc-bee4-653d64d35bbb",
           "loss": 0,
-          "opponent": "p_miguel-mateo-garcia-dd90a3",
+          "opponent": "p_lucia-valles-escudero-f202a0",
           "pairUpDown": false,
           "seating": null,
           "win": 0
@@ -5459,9 +5463,9 @@
         {
           "bye": false,
           "draw": 0,
-          "id": "36318eeb-4aa2-49c3-a378-383c0f29ae61",
+          "id": "d45ace25-d7d4-41fc-bee4-653d64d35bbb",
           "loss": 0,
-          "opponent": "p_daniel-alocen-pinillos-a8390a",
+          "opponent": "p_pedro-atares-rodriguez-44b837",
           "pairUpDown": false,
           "seating": null,
           "win": 0
@@ -5583,9 +5587,9 @@
         {
           "bye": false,
           "draw": 0,
-          "id": "d45ace25-d7d4-41fc-bee4-653d64d35bbb",
+          "id": "36318eeb-4aa2-49c3-a378-383c0f29ae61",
           "loss": 0,
-          "opponent": "p_pedro-atares-rodriguez-44b837",
+          "opponent": "p_daniel-alocen-pinillos-a8390a",
           "pairUpDown": false,
           "seating": null,
           "win": 0

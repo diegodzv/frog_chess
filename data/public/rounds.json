@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:53:39.120Z",
+  "updatedAt": "2026-12-11T11:36:12.682Z",
   "phase": "stage-one",
   "currentRound": 5,
   "rounds": [
@@ -56,7 +56,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "0e5c78fa-2e7b-4ad2-b73c-6771a9e156ba",
@@ -102,7 +103,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "20d2ff52-26c8-4b87-b5c1-08b7c1550f51",
@@ -148,7 +150,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "016804e9-3440-4e33-b4e5-9a080b97b7f1",
@@ -192,7 +195,8 @@
           "winner": "p1",
           "games": null,
           "manual": "player1_win",
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "05544c00-398f-4b72-b614-213f5ed9644d",
@@ -238,7 +242,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "c9d9039d-e22e-45e9-9b9e-bfb37c1268ce",
@@ -247,7 +252,7 @@
             "id": "p_pedro-atares-rodriguez-44b837",
             "name": "Pedro Atarés Rodríguez",
             "chesscomUsername": "CharlesDegoulash",
-            "seed": 6,
+            "seed": 5,
             "record": {
               "win": 3,
               "loss": 1
@@ -284,7 +289,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "e995829b-f749-4305-a6ba-76a6a1a16460",
@@ -330,7 +336,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "08920baf-34d5-4a5d-a874-8feb0ccaffd8",
@@ -339,7 +346,7 @@
             "id": "p_hector-rodriguez-vegue-bd3889",
             "name": "Héctor Rodríguez Vegue",
             "chesscomUsername": "Vegue82",
-            "seed": 19,
+            "seed": 18,
             "record": {
               "win": 2,
               "loss": 3
@@ -376,7 +383,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "c3db9446-821b-4169-bde0-210f6d6a79a3",
@@ -422,7 +430,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "b0b99d4b-189a-49b1-96c5-e0b7906391ec",
@@ -468,7 +477,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "b8919838-4587-40bd-92cd-2ba05483c8fc",
@@ -514,7 +524,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "da2d0204-e078-4971-bdae-54fe4cc8e0af",
@@ -560,7 +571,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "c1d14d8d-f575-487f-9e2a-0e6d912ae29c",
@@ -583,7 +595,7 @@
             "id": "p_lucia-valles-escudero-f202a0",
             "name": "Lucía Valles Escudero",
             "chesscomUsername": "lvallese",
-            "seed": 18,
+            "seed": 19,
             "record": {
               "win": 2,
               "loss": 2
@@ -606,7 +618,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "68ba3d54-f77a-4165-aa41-eccb2be30994",
@@ -652,7 +665,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "f3c01cbe-ad4c-4758-bd22-c0ce54c7f846",
@@ -698,7 +712,8 @@
             "draw"
           ],
           "manual": "player2_win",
-          "coinToss": true
+          "coinToss": true,
+          "reorganized": false
         },
         {
           "matchId": "dedc3b67-0d41-4e70-bee3-1c9d8de75534",
@@ -721,7 +736,7 @@
             "id": "p_miguel-mateo-garcia-dd90a3",
             "name": "Miguel Mateo García",
             "chesscomUsername": "ISacMyQueen",
-            "seed": 5,
+            "seed": 6,
             "record": {
               "win": 3,
               "loss": 1
@@ -744,7 +759,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "466ff752-1f52-4275-85d4-650b5c2ad290",
@@ -771,7 +787,8 @@
           "winner": "p1",
           "games": null,
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         }
       ]
     },
@@ -805,7 +822,7 @@
             "id": "p_hector-rodriguez-vegue-bd3889",
             "name": "Héctor Rodríguez Vegue",
             "chesscomUsername": "Vegue82",
-            "seed": 19,
+            "seed": 18,
             "record": {
               "win": 2,
               "loss": 3
@@ -828,7 +845,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "daeb803a-9e74-40f1-894b-59ac8470eca5",
@@ -874,7 +892,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "19ba177d-0ec1-4d3d-ac9e-0c5d589518df",
@@ -920,7 +939,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "15a8d5b7-c895-4586-b478-390353352032",
@@ -966,7 +986,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "e5f46c09-1c2a-40a5-a461-7083a57097e6",
@@ -1012,7 +1033,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "2e24eb3d-5789-4a8f-9ff4-eb3d49ab58ed",
@@ -1021,7 +1043,7 @@
             "id": "p_pedro-atares-rodriguez-44b837",
             "name": "Pedro Atarés Rodríguez",
             "chesscomUsername": "CharlesDegoulash",
-            "seed": 6,
+            "seed": 5,
             "record": {
               "win": 3,
               "loss": 1
@@ -1035,7 +1057,7 @@
             "id": "p_lucia-valles-escudero-f202a0",
             "name": "Lucía Valles Escudero",
             "chesscomUsername": "lvallese",
-            "seed": 18,
+            "seed": 19,
             "record": {
               "win": 2,
               "loss": 2
@@ -1058,7 +1080,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "14f67ec5-adcd-4065-986e-6eb41a37382b",
@@ -1104,7 +1127,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "d09c5eb2-9a36-4acc-8511-3cd41e04bce2",
@@ -1150,7 +1174,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "e75a4ce6-4680-43de-9109-3b093f97c69b",
@@ -1173,7 +1198,7 @@
             "id": "p_miguel-mateo-garcia-dd90a3",
             "name": "Miguel Mateo García",
             "chesscomUsername": "ISacMyQueen",
-            "seed": 5,
+            "seed": 6,
             "record": {
               "win": 3,
               "loss": 1
@@ -1196,7 +1221,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "8cccb8a9-aa52-493e-b9c9-0b273f9d3217",
@@ -1242,7 +1268,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "e379a9eb-4d16-43bc-8f95-488cbf34080f",
@@ -1286,7 +1313,8 @@
           "winner": null,
           "games": null,
           "manual": "double",
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "76723a26-ed5a-406f-9e23-dbfd3a05dc0e",
@@ -1332,7 +1360,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "3b5dd499-b883-4e7a-9384-efc49408594d",
@@ -1378,7 +1407,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "715cc0dd-d46e-45ce-a114-ba90929d8912",
@@ -1424,7 +1454,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "df8f897f-477b-4950-91b5-b5813382584b",
@@ -1468,7 +1499,8 @@
           "winner": null,
           "games": null,
           "manual": "double",
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "c92b3642-f89a-4f85-b1ec-d51a6a7256e7",
@@ -1514,7 +1546,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "b0872380-b8ec-4242-a84e-ff29945fafbb",
@@ -1541,7 +1574,8 @@
           "winner": null,
           "games": null,
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         }
       ]
     },
@@ -1598,7 +1632,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "2e8c93b0-5dce-4ed8-a61d-ee7491330951",
@@ -1621,7 +1656,7 @@
             "id": "p_miguel-mateo-garcia-dd90a3",
             "name": "Miguel Mateo García",
             "chesscomUsername": "ISacMyQueen",
-            "seed": 5,
+            "seed": 6,
             "record": {
               "win": 3,
               "loss": 1
@@ -1644,7 +1679,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "bc453e34-4320-4b99-9d9d-f1d5244c2016",
@@ -1690,7 +1726,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "3ac3e0d6-2029-4c76-9c4e-da2a4f1522a4",
@@ -1713,7 +1750,7 @@
             "id": "p_pedro-atares-rodriguez-44b837",
             "name": "Pedro Atarés Rodríguez",
             "chesscomUsername": "CharlesDegoulash",
-            "seed": 6,
+            "seed": 5,
             "record": {
               "win": 3,
               "loss": 1
@@ -1736,7 +1773,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "e032a529-cf21-4a5b-995a-fa7596b495e0",
@@ -1759,7 +1797,7 @@
             "id": "p_hector-rodriguez-vegue-bd3889",
             "name": "Héctor Rodríguez Vegue",
             "chesscomUsername": "Vegue82",
-            "seed": 19,
+            "seed": 18,
             "record": {
               "win": 2,
               "loss": 3
@@ -1780,7 +1818,8 @@
           "winner": null,
           "games": null,
           "manual": "double",
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "6efc6caf-ec15-4bfb-bf41-8b6ea294ece9",
@@ -1826,7 +1865,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "2b43e207-bfc0-4f21-a743-ac7f231ca272",
@@ -1872,7 +1912,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "6b270424-38eb-46e6-82ad-518327e3a52b",
@@ -1918,7 +1959,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "728c4abb-6d1f-4d95-abc9-ab84c70c6c5d",
@@ -1964,7 +2006,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "fb5074a3-82fc-4402-b8a2-1bf12aa3833f",
@@ -1987,7 +2030,7 @@
             "id": "p_lucia-valles-escudero-f202a0",
             "name": "Lucía Valles Escudero",
             "chesscomUsername": "lvallese",
-            "seed": 18,
+            "seed": 19,
             "record": {
               "win": 2,
               "loss": 2
@@ -2010,7 +2053,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "10d29be4-1e3b-4517-81f9-083a5378eeb9",
@@ -2056,7 +2100,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "58c08b81-ac23-40f7-a722-08f65ae5aab7",
@@ -2102,7 +2147,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "f2aca03f-71b9-4d23-9817-4615c6f96be4",
@@ -2146,7 +2192,8 @@
           "winner": null,
           "games": null,
           "manual": "double",
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "4ad2e830-ac86-4665-bcf5-4f5aaf50e81c",
@@ -2192,7 +2239,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "ff68c8ed-d94d-43e5-a343-8ceb55269a18",
@@ -2238,7 +2286,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "22d4f041-05d3-4f46-af29-739c89636b0e",
@@ -2284,7 +2333,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "9fa6414b-5d1f-4c05-8914-66d458c76985",
@@ -2311,7 +2361,8 @@
           "winner": "p1",
           "games": null,
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         }
       ]
     },
@@ -2345,7 +2396,7 @@
             "id": "p_pedro-atares-rodriguez-44b837",
             "name": "Pedro Atarés Rodríguez",
             "chesscomUsername": "CharlesDegoulash",
-            "seed": 6,
+            "seed": 5,
             "record": {
               "win": 3,
               "loss": 1
@@ -2368,7 +2419,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "71be68cf-1cb0-4eb6-8acb-1b95e21de737",
@@ -2377,7 +2429,7 @@
             "id": "p_miguel-mateo-garcia-dd90a3",
             "name": "Miguel Mateo García",
             "chesscomUsername": "ISacMyQueen",
-            "seed": 5,
+            "seed": 6,
             "record": {
               "win": 3,
               "loss": 1
@@ -2414,7 +2466,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "2b91e69b-cf65-45a7-ac62-86d22a46686b",
@@ -2460,7 +2513,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "f03394f5-0bbb-4c94-9e1f-e21bc0ac418e",
@@ -2504,7 +2558,8 @@
           "winner": null,
           "games": null,
           "manual": "double",
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "57472a22-5059-4286-9fbb-0cc4a7666cbd",
@@ -2550,7 +2605,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "200f526e-7e31-4e41-8872-308a2b029a7a",
@@ -2596,7 +2652,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "5be4eace-6c21-4401-9cb9-cf7bc435814f",
@@ -2619,7 +2676,7 @@
             "id": "p_hector-rodriguez-vegue-bd3889",
             "name": "Héctor Rodríguez Vegue",
             "chesscomUsername": "Vegue82",
-            "seed": 19,
+            "seed": 18,
             "record": {
               "win": 2,
               "loss": 3
@@ -2642,7 +2699,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "b115d588-b703-43ca-98bc-aaef5038cd8a",
@@ -2689,7 +2747,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "ec00fedc-b0f2-4919-9da5-b3f722079a6b",
@@ -2735,7 +2794,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "66a865e4-ba82-41d7-9edb-d3d8fe97efe8",
@@ -2781,7 +2841,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "ceca396c-7ba4-4008-8b02-dfc544688072",
@@ -2790,7 +2851,7 @@
             "id": "p_lucia-valles-escudero-f202a0",
             "name": "Lucía Valles Escudero",
             "chesscomUsername": "lvallese",
-            "seed": 18,
+            "seed": 19,
             "record": {
               "win": 2,
               "loss": 2
@@ -2827,7 +2888,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "a426ed0f-d943-4a48-9ca5-71e16a49b46a",
@@ -2873,7 +2935,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "32689404-976b-4e24-b935-888b9f1526e6",
@@ -2919,7 +2982,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "4c88baf3-cad6-45e2-b08e-75b7a872a1fe",
@@ -2965,7 +3029,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "5fb42d28-f68f-4519-8c6f-18b1e7faefdf",
@@ -3009,7 +3074,8 @@
           "winner": null,
           "games": null,
           "manual": "double",
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "b2dddb29-b0ee-4572-b79c-61554a987d5c",
@@ -3053,7 +3119,8 @@
           "winner": null,
           "games": null,
           "manual": "double",
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "75321cb9-f049-4216-b44f-1cc7a42d1116",
@@ -3080,7 +3147,8 @@
           "winner": "p1",
           "games": null,
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         }
       ]
     },
@@ -3131,7 +3199,8 @@
           "winner": null,
           "games": null,
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "fc024937-5e9c-44a1-9efb-a95a55a8ee8f",
@@ -3177,51 +3246,12 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
-        },
-        {
-          "matchId": "d45ace25-d7d4-41fc-bee4-653d64d35bbb",
-          "table": 3,
-          "player1": {
-            "id": "p_pedro-atares-rodriguez-44b837",
-            "name": "Pedro Atarés Rodríguez",
-            "chesscomUsername": "CharlesDegoulash",
-            "seed": 6,
-            "record": {
-              "win": 3,
-              "loss": 1
-            },
-            "recordAtPairing": {
-              "win": 3,
-              "loss": 1
-            }
-          },
-          "player2": {
-            "id": "p_miguel-mateo-garcia-dd90a3",
-            "name": "Miguel Mateo García",
-            "chesscomUsername": "ISacMyQueen",
-            "seed": 5,
-            "record": {
-              "win": 3,
-              "loss": 1
-            },
-            "recordAtPairing": {
-              "win": 3,
-              "loss": 1
-            }
-          },
-          "bye": false,
-          "assigned": null,
-          "status": "pending",
-          "score": null,
-          "winner": null,
-          "games": null,
-          "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "05256468-e2a9-486b-afe7-00a030c1c1f6",
-          "table": 4,
+          "table": 3,
           "player1": {
             "id": "p_miguel-aragon-lazcano-29de38",
             "name": "Miguel Aragón Lazcano",
@@ -3263,16 +3293,17 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "36318eeb-4aa2-49c3-a378-383c0f29ae61",
-          "table": 5,
+          "table": 4,
           "player1": {
-            "id": "p_lucia-valles-escudero-f202a0",
-            "name": "Lucía Valles Escudero",
-            "chesscomUsername": "lvallese",
-            "seed": 18,
+            "id": "p_daniel-alocen-pinillos-a8390a",
+            "name": "Daniel Alocen Pinillos",
+            "chesscomUsername": "PerfectRiver",
+            "seed": 12,
             "record": {
               "win": 2,
               "loss": 2
@@ -3283,10 +3314,51 @@
             }
           },
           "player2": {
-            "id": "p_daniel-alocen-pinillos-a8390a",
-            "name": "Daniel Alocen Pinillos",
-            "chesscomUsername": "PerfectRiver",
-            "seed": 12,
+            "id": "p_miguel-mateo-garcia-dd90a3",
+            "name": "Miguel Mateo García",
+            "chesscomUsername": "ISacMyQueen",
+            "seed": 6,
+            "record": {
+              "win": 3,
+              "loss": 1
+            },
+            "recordAtPairing": {
+              "win": 3,
+              "loss": 1
+            }
+          },
+          "bye": false,
+          "assigned": null,
+          "status": "pending",
+          "score": null,
+          "winner": null,
+          "games": null,
+          "manual": null,
+          "coinToss": false,
+          "reorganized": true
+        },
+        {
+          "matchId": "d45ace25-d7d4-41fc-bee4-653d64d35bbb",
+          "table": 5,
+          "player1": {
+            "id": "p_pedro-atares-rodriguez-44b837",
+            "name": "Pedro Atarés Rodríguez",
+            "chesscomUsername": "CharlesDegoulash",
+            "seed": 5,
+            "record": {
+              "win": 3,
+              "loss": 1
+            },
+            "recordAtPairing": {
+              "win": 3,
+              "loss": 1
+            }
+          },
+          "player2": {
+            "id": "p_lucia-valles-escudero-f202a0",
+            "name": "Lucía Valles Escudero",
+            "chesscomUsername": "lvallese",
+            "seed": 19,
             "record": {
               "win": 2,
               "loss": 2
@@ -3303,7 +3375,8 @@
           "winner": null,
           "games": null,
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": true
         },
         {
           "matchId": "9178ab70-40ac-420e-a7b6-1136280b2a10",
@@ -3343,7 +3416,8 @@
           "winner": null,
           "games": null,
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "56ba595d-9dc2-453a-9dbd-7662c676e81c",
@@ -3352,7 +3426,7 @@
             "id": "p_hector-rodriguez-vegue-bd3889",
             "name": "Héctor Rodríguez Vegue",
             "chesscomUsername": "Vegue82",
-            "seed": 19,
+            "seed": 18,
             "record": {
               "win": 2,
               "loss": 3
@@ -3389,7 +3463,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "91bd1c87-2c1e-4817-b75c-4cd56bb580b5",
@@ -3429,7 +3504,8 @@
           "winner": null,
           "games": null,
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "f5f39f2c-0323-4c80-b9bf-b79fba616730",
@@ -3469,7 +3545,8 @@
           "winner": null,
           "games": null,
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "5c9ffc82-ba7b-4091-9f91-ff0939c72696",
@@ -3515,7 +3592,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "9bc5b3db-ea4d-4577-8752-4c5f71b472fe",
@@ -3561,7 +3639,8 @@
             "p1"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "c95be30c-320b-404e-bcfe-2116d3afe96d",
@@ -3601,7 +3680,8 @@
           "winner": null,
           "games": null,
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "570f0c44-7827-4504-97f8-f8a3805d9f45",
@@ -3647,7 +3727,8 @@
             "p2"
           ],
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "45292278-1a84-4119-81bb-d67c187625d1",
@@ -3687,7 +3768,8 @@
           "winner": null,
           "games": null,
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "a44f72fe-452f-4738-b68d-8c2bac82121d",
@@ -3727,7 +3809,8 @@
           "winner": null,
           "games": null,
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "83ca86d3-7b38-4f3d-b956-e2eb0608364f",
@@ -3767,7 +3850,8 @@
           "winner": null,
           "games": null,
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         },
         {
           "matchId": "33ba7630-4878-44a7-a831-e00b4ac7e2d0",
@@ -3794,7 +3878,8 @@
           "winner": "p1",
           "games": null,
           "manual": null,
-          "coinToss": false
+          "coinToss": false,
+          "reorganized": false
         }
       ]
     }
