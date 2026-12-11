@@ -3458,12 +3458,35 @@
       "round": 5
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "570f0c44-7827-4504-97f8-f8a3805d9f45",
       "loss": false,
       "match": 14,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-11T09:52:00.000Z",
+            "material": {
+              "black": 15,
+              "white": 8
+            },
+            "moves": 38,
+            "p1Color": "white",
+            "result": "p2",
+            "termination": "timeout",
+            "timeUsed": {
+              "black": 557,
+              "white": 586
+            },
+            "url": "https://www.chess.com/game/live/189310115802"
+          }
+        ],
+        "games": [
+          "p2"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3471,14 +3494,14 @@
       "player1": {
         "draw": 0,
         "id": "p_victor-manuel-espada-rodriguez-dc0280",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_diego-diaz-vidal-4f1507",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "round": 5
     },
@@ -3705,7 +3728,7 @@
           "opponent": "p_victor-manuel-espada-rodriguez-dc0280",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -3887,7 +3910,7 @@
           "bye": false,
           "draw": 0,
           "id": "570f0c44-7827-4504-97f8-f8a3805d9f45",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_diego-diaz-vidal-4f1507",
           "pairUpDown": false,
           "seating": null,

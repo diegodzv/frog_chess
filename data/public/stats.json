@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T15:22:20.221Z",
+  "updatedAt": "2026-12-11T09:53:39.120Z",
   "phase": "stage-one",
-  "gamesAnalyzed": 60,
+  "gamesAnalyzed": 61,
   "minMovesForRecords": 5,
   "fastestByMoves": [
     {
@@ -22,7 +22,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 16
+        "seed": 17
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -35,7 +35,7 @@
         "id": "p_johan-stevens-bautista-parra-cd3247",
         "name": "Johan Stevens Bautista Parra",
         "chesscomUsername": "mrtewe",
-        "seed": 23
+        "seed": 24
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -115,7 +115,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 16
+        "seed": 17
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -143,7 +143,7 @@
         "id": "p_angel-tena-jimenez-b2ec4e",
         "name": "Ángel Tena Jiménez",
         "chesscomUsername": "angeltena26",
-        "seed": 14
+        "seed": 13
       },
       "round": 1,
       "roundLabel": "Ronda 1",
@@ -182,7 +182,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 16
+        "seed": 17
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -195,7 +195,7 @@
         "id": "p_johan-stevens-bautista-parra-cd3247",
         "name": "Johan Stevens Bautista Parra",
         "chesscomUsername": "mrtewe",
-        "seed": 23
+        "seed": 24
       },
       "round": 4,
       "roundLabel": "Ronda 4",
