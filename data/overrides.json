@@ -84,6 +84,12 @@
       "outcome": "double_forfeit",
       "reason": "rivales de vacaciones",
       "applied": true
+    },
+    {
+      "winner": "PangWM",
+      "loser": "murakaii",
+      "reason": "rival ausente, no responde",
+      "applied": true
     }
   ]
 }

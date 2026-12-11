@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T11:37:56.870Z",
+  "updatedAt": "2026-12-11T11:46:29.304Z",
   "phase": "stage-one",
   "gamesAnalyzed": 63,
   "minMovesForRecords": 5,
@@ -61,7 +61,7 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
-        "seed": 10
+        "seed": 11
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -89,7 +89,7 @@
         "id": "p_daniel-alocen-pinillos-a8390a",
         "name": "Daniel Alocen Pinillos",
         "chesscomUsername": "PerfectRiver",
-        "seed": 12
+        "seed": 13
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -143,7 +143,7 @@
         "id": "p_angel-tena-jimenez-b2ec4e",
         "name": "Ángel Tena Jiménez",
         "chesscomUsername": "angeltena26",
-        "seed": 14
+        "seed": 15
       },
       "round": 1,
       "roundLabel": "Ronda 1",
@@ -156,7 +156,7 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
-        "seed": 10
+        "seed": 11
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -228,7 +228,7 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
-        "seed": 10
+        "seed": 11
       },
       "checkmates": 3
     },
@@ -237,7 +237,7 @@
         "id": "p_josep-oriol-elias-albajes-31219d",
         "name": "Josep Oriol Elias Albajes",
         "chesscomUsername": "iLostTheGame420",
-        "seed": 8
+        "seed": 7
       },
       "checkmates": 3
     },

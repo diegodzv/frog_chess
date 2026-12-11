@@ -3214,12 +3214,16 @@
       "round": 5
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "91bd1c87-2c1e-4817-b75c-4cd56bb580b5",
       "loss": false,
       "match": 6,
-      "meta": {},
+      "meta": {
+        "outcome": "player2_win",
+        "reason": "rival ausente, no responde",
+        "source": "override"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3227,14 +3231,14 @@
       "player1": {
         "draw": 0,
         "id": "p_albert-sanchez-fernandez-47fe38",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_antonio-manuel-martin-garcia-c24f9d",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "round": 5
     },
@@ -4836,7 +4840,7 @@
           "opponent": "p_albert-sanchez-fernandez-47fe38",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -5080,7 +5084,7 @@
           "bye": false,
           "draw": 0,
           "id": "91bd1c87-2c1e-4817-b75c-4cd56bb580b5",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_antonio-manuel-martin-garcia-c24f9d",
           "pairUpDown": false,
           "seating": null,
