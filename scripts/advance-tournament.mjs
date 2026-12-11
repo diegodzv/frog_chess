@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 // Run by .github/workflows/advance-round.yml, triggered manually by an
-// organizer via workflow_dispatch. Actions: check-players | start-tournament | apply-overrides | rebuild-public-data | next-round | force-next-round.
+// organizer via workflow_dispatch. Actions: check-players | start-tournament | apply-overrides | rebuild-public-data | set-cutoff |
+// set-username | manual-result | reorganize | next-round | force-next-round.
 // The tournament logic lives in lib/tournamentFlow.mjs; this script only does I/O.
 
-import { loadEngineTournament, saveEngineTournament, setPlayoffCutoff, setPlayerUsername } from './lib/tournamentEngine.mjs';
+import { loadEngineTournament, saveEngineTournament, setPlayoffCutoff, setPlayerUsername, reorganizePairings } from './lib/tournamentEngine.mjs';
 import { startTournament, advance, applyPendingOverrides } from './lib/tournamentFlow.mjs';
 import { readJson, writeJson } from './lib/repoData.mjs';
 import { commitAndPush } from './lib/commitAndPush.mjs';
@@ -207,6 +208,31 @@ async function manualResult() {
   return process.env.ADVANCE === 'true' ? next(true) : applyOverrides();
 }
 
+/**
+ * reorganize: PAIRS="userA,userB;userC,userD" (chess.com usernames) re-pairs those pending games of the current round,
+ * e.g. two players whose opponents are away play each other and the absent pair is paired together (and usually given
+ * a double loss afterwards with manual-result). The site marks the games as reorganized. ALLOW_REMATCH=true lets a
+ * pair that already met be paired again (only sensible for a pair that will not play).
+ */
+async function reorganize() {
+  const spec = String(getFlag('pairs') ?? process.env.PAIRS ?? '').trim();
+  const pairs = spec.split(';').map((p) => p.split(',').map((u) => u.trim().replace(/^@/, '')).filter(Boolean));
+  if (!spec || pairs.some((p) => p.length !== 2)) throw new Error('Uso: PAIRS="usuarioA,usuarioB;usuarioC,usuarioD"');
+  const tournament = await readJson('tournament.json');
+  const engine = loadEngineTournament(await readJson('engine-state.json'));
+  const idOf = (username) => {
+    const player = engine.getPlayers().find((p) => p.getMeta().chesscomUsername?.toLowerCase() === username.toLowerCase());
+    if (!player) throw new Error(`"${username}" no es el usuario de chess.com de ning�n jugador del torneo.`);
+    return player.getId();
+  };
+  reorganizePairings(engine, tournament.currentRound, pairs.map((p) => p.map(idOf)), { allowRematch: process.env.ALLOW_REMATCH === 'true' });
+  await writeJson('engine-state.json', saveEngineTournament(engine));
+  await buildPublicData();
+  const names = pairs.map(([a, b]) => `${engine.getPlayer(idOf(a)).getName()} - ${engine.getPlayer(idOf(b)).getName()}`).join(', ');
+  commitAndPush(`torneo: ronda ${tournament.currentRound} reorganizada (${names})`);
+  console.log(`Ronda ${tournament.currentRound} reorganizada: ${names}.`);
+}
+
 async function next(force) {
   const engine = loadEngineTournament(await readJson('engine-state.json'));
   const result = advance({
@@ -237,9 +263,10 @@ async function main() {
   if (action === 'set-cutoff') return setCutoff();
   if (action === 'set-username') return setUsername();
   if (action === 'manual-result') return manualResult();
+  if (action === 'reorganize') return reorganize();
   if (action === 'next-round') return next(false);
   if (action === 'force-next-round') return next(true);
-  throw new Error(`Acción desconocida: "${action}". Usa check-players | start-tournament | apply-overrides | rebuild-public-data | set-cutoff | set-username | manual-result | next-round | force-next-round.`);
+  throw new Error(`Acción desconocida: "${action}". Usa check-players | start-tournament | apply-overrides | rebuild-public-data | set-cutoff | set-username | manual-result | reorganize | next-round | force-next-round.`);
 }
 
 await main();

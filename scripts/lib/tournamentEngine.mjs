@@ -371,6 +371,44 @@ export function setRoundPairings(tournament, round, { pairs, bye = null }) {
 }
 
 /**
+ * Re-pairs some games of a round already under way (e.g. two players whose opponents are away agree to play each
+ * other): `pairs` are [idA, idB] made of exactly the players of some unresolved games of `round`. Each new pair
+ * takes the table of its first player; the rest of the round is untouched. Refuses rematches unless `allowRematch`
+ * (for a pair that will not play and just takes a double loss), and marks the games `meta.reorganized` so the site
+ * can say so.
+ */
+export function reorganizePairings(tournament, round, pairs, { allowRematch = false } = {}) {
+  const ids = pairs.flat();
+  if (new Set(ids).size !== ids.length) throw new Error('Cada jugador solo puede aparecer en una de las nuevas partidas.');
+  const pending = tournament.getMatches().filter((m) => m.round === round && m.active && !m.bye && m.player2.id);
+  const matchOf = (id) => {
+    const match = pending.find((m) => m.player1.id === id || m.player2.id === id);
+    if (!match) throw new Error(`${tournament.getPlayer(id)?.getName() ?? id} no tiene ninguna partida pendiente en la ronda ${round}.`);
+    return match;
+  };
+  const matches = [...new Set(ids.map(matchOf))];
+  const inMatches = matches.flatMap((m) => [m.player1.id, m.player2.id]);
+  if (matches.length !== pairs.length || inMatches.some((id) => !ids.includes(id))) {
+    throw new Error('Las nuevas partidas deben incluir a todos los jugadores de las partidas que se reorganizan, y solo a ellos.');
+  }
+  const targets = pairs.map(([a]) => matchOf(a));
+  if (new Set(targets).size !== targets.length) throw new Error('Dos nuevas partidas no pueden empezar por jugadores de la misma mesa.');
+  for (const [a, b] of allowRematch ? [] : pairs) {
+    if (tournament.getPlayer(a).getMatches().some((m) => m.opponent === b)) {
+      throw new Error(`${tournament.getPlayer(a).getName()} y ${tournament.getPlayer(b).getName()} ya se han enfrentado.`);
+    }
+  }
+
+  for (const m of matches) for (const id of [m.player1.id, m.player2.id]) tournament.getPlayer(id).removeMatch(m.id);
+  pairs.forEach(([a, b], i) => {
+    const match = targets[i];
+    match.set({ player1: { id: a }, player2: { id: b }, meta: { reorganized: true } });
+    tournament.getPlayer(a).addMatch({ id: match.id, opponent: b });
+    tournament.getPlayer(b).addMatch({ id: match.id, opponent: a });
+  });
+}
+
+/**
  * A player leaves the tournament. Any match of theirs still unresolved counts as a loss (the opponent wins it
  * as a walkover, also in the bracket); afterwards the library stops pairing them (`removePlayer`), so an odd
  * number of players left means a bye every swiss round, which the library gives as usual (worst record without

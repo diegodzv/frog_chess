@@ -76,7 +76,9 @@ function buildPairing(engine, m, seeds, currentRound) {
     games: m.meta?.games ?? null,
     // 'double' = nobody showed up; an override outcome means the organizer entered the result by hand.
     manual: forfeit ?? null,
-    coinToss: Boolean(m.meta?.coinToss)
+    coinToss: Boolean(m.meta?.coinToss),
+    // Re-paired by the organizers while the round was under way (reorganizePairings).
+    reorganized: Boolean(m.meta?.reorganized)
   };
 }
 

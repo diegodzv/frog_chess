@@ -78,6 +78,7 @@ function Pairing({ pairing }) {
       <span className="status-cell">
         <StatusBadge status={badge} />
         {pairing.coinToss && <span className="row-note">Decidido por sorteo</span>}
+        {pairing.reorganized && <span className="row-note">Reorganizada</span>}
       </span>
     </div>
   );
