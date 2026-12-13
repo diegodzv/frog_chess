@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:15:22.020Z",
+  "updatedAt": "2026-12-13T20:44:12.849Z",
   "phase": "stage-one",
   "currentRound": 6,
   "rounds": [
@@ -3936,7 +3936,7 @@
       "phase": "stage-one",
       "label": "Ronda 6",
       "bestOf": 1,
-      "startedAt": "2026-12-13T20:15:21.913Z",
+      "startedAt": "2026-12-14T08:00:00.000Z",
       "endedAt": null,
       "current": true,
       "pairings": [
