@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:14:54.241Z",
+  "updatedAt": "2026-12-13T20:15:15.012Z",
   "phase": "stage-one",
   "gamesAnalyzed": 65,
   "minMovesForRecords": 5,
@@ -22,7 +22,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 20
+        "seed": 11
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -61,7 +61,7 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
-        "seed": 13
+        "seed": 14
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -89,7 +89,7 @@
         "id": "p_daniel-alocen-pinillos-a8390a",
         "name": "Daniel Alocen Pinillos",
         "chesscomUsername": "PerfectRiver",
-        "seed": 7
+        "seed": 8
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -115,7 +115,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 20
+        "seed": 11
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -143,7 +143,7 @@
         "id": "p_angel-tena-jimenez-b2ec4e",
         "name": "Ángel Tena Jiménez",
         "chesscomUsername": "angeltena26",
-        "seed": 15
+        "seed": 17
       },
       "round": 1,
       "roundLabel": "Ronda 1",
@@ -156,7 +156,7 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
-        "seed": 13
+        "seed": 14
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -169,7 +169,7 @@
         "id": "p_miguel-mateo-garcia-dd90a3",
         "name": "Miguel Mateo García",
         "chesscomUsername": "ISacMyQueen",
-        "seed": 5
+        "seed": 6
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -182,7 +182,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 20
+        "seed": 11
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -228,7 +228,7 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
-        "seed": 13
+        "seed": 14
       },
       "checkmates": 3
     },

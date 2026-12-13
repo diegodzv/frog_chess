@@ -3341,12 +3341,16 @@
       "round": 5
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "f5f39f2c-0323-4c80-b9bf-b79fba616730",
       "loss": false,
       "match": 8,
-      "meta": {},
+      "meta": {
+        "outcome": "player1_win",
+        "reason": "rival no responde",
+        "source": "override"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3355,12 +3359,12 @@
         "draw": 0,
         "id": "p_luis-gontan-moreno-651b3b",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "player2": {
         "draw": 0,
         "id": "p_lucas-llobet-cusi-354632",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 5
@@ -3966,7 +3970,7 @@
           "bye": false,
           "draw": 0,
           "id": "f5f39f2c-0323-4c80-b9bf-b79fba616730",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_luis-gontan-moreno-651b3b",
           "pairUpDown": false,
           "seating": null,
@@ -4466,7 +4470,7 @@
           "opponent": "p_lucas-llobet-cusi-354632",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {

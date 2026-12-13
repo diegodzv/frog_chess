@@ -117,6 +117,12 @@
       "outcome": "double_forfeit",
       "reason": "partida no jugada",
       "applied": true
+    },
+    {
+      "winner": "luisGM1985",
+      "loser": "Lucasllobet",
+      "reason": "rival no responde",
+      "applied": true
     }
   ]
 }
