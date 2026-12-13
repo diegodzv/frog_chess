@@ -3115,12 +3115,35 @@
       "round": 5
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "9178ab70-40ac-420e-a7b6-1136280b2a10",
       "loss": false,
       "match": 3,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-13T16:08:38.000Z",
+            "material": {
+              "black": 15,
+              "white": 28
+            },
+            "moves": 20,
+            "p1Color": "black",
+            "result": "p2",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 331,
+              "white": 220
+            },
+            "url": "https://www.chess.com/game/live/189533946558"
+          }
+        ],
+        "games": [
+          "p2"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3128,14 +3151,14 @@
       "player1": {
         "draw": 0,
         "id": "p_lara-visuna-perez-a74dc8",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_jorge-carlos-manzanares-martinez-b73b45",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "round": 5
     },
@@ -5602,7 +5625,7 @@
           "bye": false,
           "draw": 0,
           "id": "9178ab70-40ac-420e-a7b6-1136280b2a10",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_jorge-carlos-manzanares-martinez-b73b45",
           "pairUpDown": false,
           "seating": null,
@@ -5730,7 +5753,7 @@
           "opponent": "p_lara-visuna-perez-a74dc8",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
