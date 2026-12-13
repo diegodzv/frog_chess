@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:15:15.012Z",
+  "updatedAt": "2026-12-13T20:15:22.020Z",
   "phase": "stage-one",
   "gamesAnalyzed": 65,
   "minMovesForRecords": 5,
@@ -9,7 +9,7 @@
         "id": "p_lara-visuna-perez-a74dc8",
         "name": "Lara Visuña Pérez",
         "chesscomUsername": "Laradona2",
-        "seed": 22
+        "seed": 23
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -61,7 +61,7 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
-        "seed": 14
+        "seed": 13
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -156,7 +156,7 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
-        "seed": 14
+        "seed": 13
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -228,7 +228,7 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
-        "seed": 14
+        "seed": 13
       },
       "checkmates": 3
     },

@@ -3724,6 +3724,431 @@
         "win": 0
       },
       "round": 5
+    },
+    {
+      "active": true,
+      "bye": false,
+      "id": "e9f3028e-9ace-4501-9cb2-8dc25be2dcad",
+      "loss": false,
+      "match": 1,
+      "meta": {},
+      "path": {
+        "loss": null,
+        "win": null
+      },
+      "player1": {
+        "draw": 0,
+        "id": "p_lara-visuna-perez-a74dc8",
+        "loss": 0,
+        "win": 0
+      },
+      "player2": {
+        "draw": 0,
+        "id": "p_albert-sanchez-fernandez-47fe38",
+        "loss": 0,
+        "win": 0
+      },
+      "round": 6
+    },
+    {
+      "active": true,
+      "bye": false,
+      "id": "1a6c6646-3ead-43bc-b1d4-2d9bf21f8d39",
+      "loss": false,
+      "match": 2,
+      "meta": {},
+      "path": {
+        "loss": null,
+        "win": null
+      },
+      "player1": {
+        "draw": 0,
+        "id": "p_raul-morchon-fuentes-3193bc",
+        "loss": 0,
+        "win": 0
+      },
+      "player2": {
+        "draw": 0,
+        "id": "p_angel-tena-jimenez-b2ec4e",
+        "loss": 0,
+        "win": 0
+      },
+      "round": 6
+    },
+    {
+      "active": true,
+      "bye": false,
+      "id": "e465bfac-1194-43ab-b98e-4dc8cbf1da4c",
+      "loss": false,
+      "match": 3,
+      "meta": {},
+      "path": {
+        "loss": null,
+        "win": null
+      },
+      "player1": {
+        "draw": 0,
+        "id": "p_isabel-garcia-bergers-d56cf3",
+        "loss": 0,
+        "win": 0
+      },
+      "player2": {
+        "draw": 0,
+        "id": "p_david-prats-vargas-ee9dca",
+        "loss": 0,
+        "win": 0
+      },
+      "round": 6
+    },
+    {
+      "active": true,
+      "bye": false,
+      "id": "140248f5-8079-43ac-9dd0-778bc94874e6",
+      "loss": false,
+      "match": 4,
+      "meta": {},
+      "path": {
+        "loss": null,
+        "win": null
+      },
+      "player1": {
+        "draw": 0,
+        "id": "p_miguel-mateo-garcia-dd90a3",
+        "loss": 0,
+        "win": 0
+      },
+      "player2": {
+        "draw": 0,
+        "id": "p_andres-chica-linares-885e0c",
+        "loss": 0,
+        "win": 0
+      },
+      "round": 6
+    },
+    {
+      "active": true,
+      "bye": false,
+      "id": "5e901068-3b1d-476a-8d12-be5663374688",
+      "loss": false,
+      "match": 5,
+      "meta": {},
+      "path": {
+        "loss": null,
+        "win": null
+      },
+      "player1": {
+        "draw": 0,
+        "id": "p_emilio-garcia-quintana-935a82",
+        "loss": 0,
+        "win": 0
+      },
+      "player2": {
+        "draw": 0,
+        "id": "p_oscar-marin-flores-a2cc66",
+        "loss": 0,
+        "win": 0
+      },
+      "round": 6
+    },
+    {
+      "active": true,
+      "bye": false,
+      "id": "5365a938-f977-430d-a579-e99c762c2987",
+      "loss": false,
+      "match": 6,
+      "meta": {},
+      "path": {
+        "loss": null,
+        "win": null
+      },
+      "player1": {
+        "draw": 0,
+        "id": "p_sergio-bernardez-molina-7de06b",
+        "loss": 0,
+        "win": 0
+      },
+      "player2": {
+        "draw": 0,
+        "id": "p_alberto-ruiz-rancano-41fb08",
+        "loss": 0,
+        "win": 0
+      },
+      "round": 6
+    },
+    {
+      "active": true,
+      "bye": false,
+      "id": "7e235044-41a6-49cd-901d-e330f44592aa",
+      "loss": false,
+      "match": 7,
+      "meta": {},
+      "path": {
+        "loss": null,
+        "win": null
+      },
+      "player1": {
+        "draw": 0,
+        "id": "p_jorge-carlos-manzanares-martinez-b73b45",
+        "loss": 0,
+        "win": 0
+      },
+      "player2": {
+        "draw": 0,
+        "id": "p_diego-morante-parra-32c467",
+        "loss": 0,
+        "win": 0
+      },
+      "round": 6
+    },
+    {
+      "active": true,
+      "bye": false,
+      "id": "3783bbb1-ed02-4ebb-86f7-210d599ce7ac",
+      "loss": false,
+      "match": 8,
+      "meta": {},
+      "path": {
+        "loss": null,
+        "win": null
+      },
+      "player1": {
+        "draw": 0,
+        "id": "p_victor-manuel-espada-rodriguez-dc0280",
+        "loss": 0,
+        "win": 0
+      },
+      "player2": {
+        "draw": 0,
+        "id": "p_adrian-alamo-castro-b9b27d",
+        "loss": 0,
+        "win": 0
+      },
+      "round": 6
+    },
+    {
+      "active": true,
+      "bye": false,
+      "id": "8a5a1abf-b57e-4ae3-9925-10539f2e8868",
+      "loss": false,
+      "match": 9,
+      "meta": {},
+      "path": {
+        "loss": null,
+        "win": null
+      },
+      "player1": {
+        "draw": 0,
+        "id": "p_alvaro-castro-sampedro-2685b6",
+        "loss": 0,
+        "win": 0
+      },
+      "player2": {
+        "draw": 0,
+        "id": "p_hector-rodriguez-vegue-bd3889",
+        "loss": 0,
+        "win": 0
+      },
+      "round": 6
+    },
+    {
+      "active": true,
+      "bye": false,
+      "id": "56f2f442-6d0d-416a-9add-287461175308",
+      "loss": false,
+      "match": 10,
+      "meta": {},
+      "path": {
+        "loss": null,
+        "win": null
+      },
+      "player1": {
+        "draw": 0,
+        "id": "p_antonio-manuel-martin-garcia-c24f9d",
+        "loss": 0,
+        "win": 0
+      },
+      "player2": {
+        "draw": 0,
+        "id": "p_lucia-valles-escudero-f202a0",
+        "loss": 0,
+        "win": 0
+      },
+      "round": 6
+    },
+    {
+      "active": true,
+      "bye": false,
+      "id": "977de789-66ac-45e4-882f-84a31e446b8f",
+      "loss": false,
+      "match": 11,
+      "meta": {},
+      "path": {
+        "loss": null,
+        "win": null
+      },
+      "player1": {
+        "draw": 0,
+        "id": "p_daniel-alocen-pinillos-a8390a",
+        "loss": 0,
+        "win": 0
+      },
+      "player2": {
+        "draw": 0,
+        "id": "p_luis-gontan-moreno-651b3b",
+        "loss": 0,
+        "win": 0
+      },
+      "round": 6
+    },
+    {
+      "active": true,
+      "bye": false,
+      "id": "11a000fc-7816-442d-b289-36453177ada7",
+      "loss": false,
+      "match": 12,
+      "meta": {},
+      "path": {
+        "loss": null,
+        "win": null
+      },
+      "player1": {
+        "draw": 0,
+        "id": "p_david-del-blanco-taranilla-dc5ea2",
+        "loss": 0,
+        "win": 0
+      },
+      "player2": {
+        "draw": 0,
+        "id": "p_alejandro-garcia-castillo-58ed7d",
+        "loss": 0,
+        "win": 0
+      },
+      "round": 6
+    },
+    {
+      "active": true,
+      "bye": false,
+      "id": "3a1c44a5-f031-4073-a37d-c6d012fbcce3",
+      "loss": false,
+      "match": 13,
+      "meta": {},
+      "path": {
+        "loss": null,
+        "win": null
+      },
+      "player1": {
+        "draw": 0,
+        "id": "p_lucas-llobet-cusi-354632",
+        "loss": 0,
+        "win": 0
+      },
+      "player2": {
+        "draw": 0,
+        "id": "p_johan-stevens-bautista-parra-cd3247",
+        "loss": 0,
+        "win": 0
+      },
+      "round": 6
+    },
+    {
+      "active": true,
+      "bye": false,
+      "id": "c69a3a22-5e9a-4a40-92a6-aa36425f5c05",
+      "loss": false,
+      "match": 14,
+      "meta": {},
+      "path": {
+        "loss": null,
+        "win": null
+      },
+      "player1": {
+        "draw": 0,
+        "id": "p_miguel-aragon-lazcano-29de38",
+        "loss": 0,
+        "win": 0
+      },
+      "player2": {
+        "draw": 0,
+        "id": "p_josep-oriol-elias-albajes-31219d",
+        "loss": 0,
+        "win": 0
+      },
+      "round": 6
+    },
+    {
+      "active": true,
+      "bye": false,
+      "id": "d456b71e-c0e9-4d0d-b857-0f64ffddaf3b",
+      "loss": false,
+      "match": 15,
+      "meta": {},
+      "path": {
+        "loss": null,
+        "win": null
+      },
+      "player1": {
+        "draw": 0,
+        "id": "p_jose-luis-gomez-anton-3f5575",
+        "loss": 0,
+        "win": 0
+      },
+      "player2": {
+        "draw": 0,
+        "id": "p_pedro-atares-rodriguez-44b837",
+        "loss": 0,
+        "win": 0
+      },
+      "round": 6
+    },
+    {
+      "active": true,
+      "bye": false,
+      "id": "fecc40c7-653b-46a7-8d14-1cc3cc668ab8",
+      "loss": false,
+      "match": 16,
+      "meta": {},
+      "path": {
+        "loss": null,
+        "win": null
+      },
+      "player1": {
+        "draw": 0,
+        "id": "p_tania-duran-vicente-cc6c24",
+        "loss": 0,
+        "win": 0
+      },
+      "player2": {
+        "draw": 0,
+        "id": "p_erik-nogues-lavin-8b1828",
+        "loss": 0,
+        "win": 0
+      },
+      "round": 6
+    },
+    {
+      "active": false,
+      "bye": true,
+      "id": "7223b445-679e-4172-8c7c-b3b1de5e1f22",
+      "loss": false,
+      "match": 17,
+      "meta": {},
+      "path": {
+        "loss": null,
+        "win": null
+      },
+      "player1": {
+        "draw": 0,
+        "id": "p_diego-diaz-vidal-4f1507",
+        "loss": 0,
+        "win": 1
+      },
+      "player2": {
+        "draw": 0,
+        "id": null,
+        "loss": 0,
+        "win": 0
+      },
+      "round": 6
     }
   ],
   "meta": {
@@ -3789,6 +4214,16 @@
           "pairUpDown": false,
           "seating": null,
           "win": 1
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "5365a938-f977-430d-a579-e99c762c2987",
+          "loss": 0,
+          "opponent": "p_sergio-bernardez-molina-7de06b",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -3848,6 +4283,16 @@
           "id": "570f0c44-7827-4504-97f8-f8a3805d9f45",
           "loss": 0,
           "opponent": "p_victor-manuel-espada-rodriguez-dc0280",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 1
+        },
+        {
+          "bye": true,
+          "draw": 0,
+          "id": "7223b445-679e-4172-8c7c-b3b1de5e1f22",
+          "loss": 0,
+          "opponent": null,
           "pairUpDown": false,
           "seating": null,
           "win": 1
@@ -3913,6 +4358,16 @@
           "pairUpDown": false,
           "seating": null,
           "win": 1
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "1a6c6646-3ead-43bc-b1d4-2d9bf21f8d39",
+          "loss": 0,
+          "opponent": "p_angel-tena-jimenez-b2ec4e",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -3972,6 +4427,16 @@
           "id": "f5f39f2c-0323-4c80-b9bf-b79fba616730",
           "loss": 1,
           "opponent": "p_luis-gontan-moreno-651b3b",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "3a1c44a5-f031-4073-a37d-c6d012fbcce3",
+          "loss": 0,
+          "opponent": "p_johan-stevens-bautista-parra-cd3247",
           "pairUpDown": false,
           "seating": null,
           "win": 0
@@ -4037,6 +4502,16 @@
           "pairUpDown": false,
           "seating": null,
           "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "3783bbb1-ed02-4ebb-86f7-210d599ce7ac",
+          "loss": 0,
+          "opponent": "p_adrian-alamo-castro-b9b27d",
+          "pairUpDown": true,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -4099,6 +4574,16 @@
           "pairUpDown": false,
           "seating": null,
           "win": 1
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "977de789-66ac-45e4-882f-84a31e446b8f",
+          "loss": 0,
+          "opponent": "p_luis-gontan-moreno-651b3b",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -4158,6 +4643,16 @@
           "id": "05256468-e2a9-486b-afe7-00a030c1c1f6",
           "loss": 1,
           "opponent": "p_alberto-ruiz-rancano-41fb08",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "c69a3a22-5e9a-4a40-92a6-aa36425f5c05",
+          "loss": 0,
+          "opponent": "p_josep-oriol-elias-albajes-31219d",
           "pairUpDown": false,
           "seating": null,
           "win": 0
@@ -4223,6 +4718,16 @@
           "pairUpDown": false,
           "seating": null,
           "win": 1
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "11a000fc-7816-442d-b289-36453177ada7",
+          "loss": 0,
+          "opponent": "p_david-del-blanco-taranilla-dc5ea2",
+          "pairUpDown": true,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -4285,6 +4790,16 @@
           "pairUpDown": false,
           "seating": null,
           "win": 1
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "7e235044-41a6-49cd-901d-e330f44592aa",
+          "loss": 0,
+          "opponent": "p_jorge-carlos-manzanares-martinez-b73b45",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -4347,6 +4862,16 @@
           "pairUpDown": true,
           "seating": null,
           "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "5e901068-3b1d-476a-8d12-be5663374688",
+          "loss": 0,
+          "opponent": "p_oscar-marin-flores-a2cc66",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -4406,6 +4931,16 @@
           "id": "b0c8e769-6eee-42ed-bc3e-f62c3d90cc63",
           "loss": 1,
           "opponent": "p_david-del-blanco-taranilla-dc5ea2",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "5365a938-f977-430d-a579-e99c762c2987",
+          "loss": 0,
+          "opponent": "p_alberto-ruiz-rancano-41fb08",
           "pairUpDown": false,
           "seating": null,
           "win": 0
@@ -4471,6 +5006,16 @@
           "pairUpDown": false,
           "seating": null,
           "win": 1
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "977de789-66ac-45e4-882f-84a31e446b8f",
+          "loss": 0,
+          "opponent": "p_daniel-alocen-pinillos-a8390a",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -4530,6 +5075,16 @@
           "id": "c95be30c-320b-404e-bcfe-2116d3afe96d",
           "loss": 1,
           "opponent": "p_alvaro-castro-sampedro-2685b6",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "e465bfac-1194-43ab-b98e-4dc8cbf1da4c",
+          "loss": 0,
+          "opponent": "p_isabel-garcia-bergers-d56cf3",
           "pairUpDown": false,
           "seating": null,
           "win": 0
@@ -4595,6 +5150,16 @@
           "pairUpDown": false,
           "seating": null,
           "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "5e901068-3b1d-476a-8d12-be5663374688",
+          "loss": 0,
+          "opponent": "p_emilio-garcia-quintana-935a82",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -4654,6 +5219,16 @@
           "id": "9bc5b3db-ea4d-4577-8752-4c5f71b472fe",
           "loss": 1,
           "opponent": "p_andres-chica-linares-885e0c",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "1a6c6646-3ead-43bc-b1d4-2d9bf21f8d39",
+          "loss": 0,
+          "opponent": "p_raul-morchon-fuentes-3193bc",
           "pairUpDown": false,
           "seating": null,
           "win": 0
@@ -4719,6 +5294,16 @@
           "pairUpDown": false,
           "seating": null,
           "win": 1
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "140248f5-8079-43ac-9dd0-778bc94874e6",
+          "loss": 0,
+          "opponent": "p_miguel-mateo-garcia-dd90a3",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -4781,6 +5366,16 @@
           "pairUpDown": false,
           "seating": null,
           "win": 1
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "d456b71e-c0e9-4d0d-b857-0f64ffddaf3b",
+          "loss": 0,
+          "opponent": "p_pedro-atares-rodriguez-44b837",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -4840,6 +5435,16 @@
           "id": "5c9ffc82-ba7b-4091-9f91-ff0939c72696",
           "loss": 1,
           "opponent": "p_jose-luis-gomez-anton-3f5575",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "3a1c44a5-f031-4073-a37d-c6d012fbcce3",
+          "loss": 0,
+          "opponent": "p_lucas-llobet-cusi-354632",
           "pairUpDown": false,
           "seating": null,
           "win": 0
@@ -4905,6 +5510,16 @@
           "pairUpDown": false,
           "seating": null,
           "win": 1
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "56f2f442-6d0d-416a-9add-287461175308",
+          "loss": 0,
+          "opponent": "p_lucia-valles-escudero-f202a0",
+          "pairUpDown": true,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -4967,6 +5582,16 @@
           "pairUpDown": false,
           "seating": null,
           "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "3783bbb1-ed02-4ebb-86f7-210d599ce7ac",
+          "loss": 0,
+          "opponent": "p_victor-manuel-espada-rodriguez-dc0280",
+          "pairUpDown": true,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -5026,6 +5651,16 @@
           "id": "56ba595d-9dc2-453a-9dbd-7662c676e81c",
           "loss": 1,
           "opponent": "p_diego-morante-parra-32c467",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "8a5a1abf-b57e-4ae3-9925-10539f2e8868",
+          "loss": 0,
+          "opponent": "p_alvaro-castro-sampedro-2685b6",
           "pairUpDown": false,
           "seating": null,
           "win": 0
@@ -5091,6 +5726,16 @@
           "pairUpDown": false,
           "seating": null,
           "win": 1
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "8a5a1abf-b57e-4ae3-9925-10539f2e8868",
+          "loss": 0,
+          "opponent": "p_hector-rodriguez-vegue-bd3889",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -5150,6 +5795,16 @@
           "id": "91bd1c87-2c1e-4817-b75c-4cd56bb580b5",
           "loss": 1,
           "opponent": "p_antonio-manuel-martin-garcia-c24f9d",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "e9f3028e-9ace-4501-9cb2-8dc25be2dcad",
+          "loss": 0,
+          "opponent": "p_lara-visuna-perez-a74dc8",
           "pairUpDown": false,
           "seating": null,
           "win": 0
@@ -5215,6 +5870,16 @@
           "pairUpDown": false,
           "seating": null,
           "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "d456b71e-c0e9-4d0d-b857-0f64ffddaf3b",
+          "loss": 0,
+          "opponent": "p_jose-luis-gomez-anton-3f5575",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -5274,6 +5939,16 @@
           "id": "fc024937-5e9c-44a1-9efb-a95a55a8ee8f",
           "loss": 1,
           "opponent": "p_alejandro-garcia-castillo-58ed7d",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "c69a3a22-5e9a-4a40-92a6-aa36425f5c05",
+          "loss": 0,
+          "opponent": "p_miguel-aragon-lazcano-29de38",
           "pairUpDown": false,
           "seating": null,
           "win": 0
@@ -5339,6 +6014,16 @@
           "pairUpDown": false,
           "seating": null,
           "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "fecc40c7-653b-46a7-8d14-1cc3cc668ab8",
+          "loss": 0,
+          "opponent": "p_tania-duran-vicente-cc6c24",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -5401,6 +6086,16 @@
           "pairUpDown": false,
           "seating": null,
           "win": 1
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "11a000fc-7816-442d-b289-36453177ada7",
+          "loss": 0,
+          "opponent": "p_alejandro-garcia-castillo-58ed7d",
+          "pairUpDown": true,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -5463,6 +6158,16 @@
           "pairUpDown": true,
           "seating": null,
           "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "e465bfac-1194-43ab-b98e-4dc8cbf1da4c",
+          "loss": 0,
+          "opponent": "p_david-prats-vargas-ee9dca",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -5522,6 +6227,16 @@
           "id": "a44f72fe-452f-4738-b68d-8c2bac82121d",
           "loss": 1,
           "opponent": "p_adrian-alamo-castro-b9b27d",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "fecc40c7-653b-46a7-8d14-1cc3cc668ab8",
+          "loss": 0,
+          "opponent": "p_erik-nogues-lavin-8b1828",
           "pairUpDown": false,
           "seating": null,
           "win": 0
@@ -5587,6 +6302,16 @@
           "pairUpDown": false,
           "seating": null,
           "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "56f2f442-6d0d-416a-9add-287461175308",
+          "loss": 0,
+          "opponent": "p_antonio-manuel-martin-garcia-c24f9d",
+          "pairUpDown": true,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -5646,6 +6371,16 @@
           "id": "9178ab70-40ac-420e-a7b6-1136280b2a10",
           "loss": 1,
           "opponent": "p_jorge-carlos-manzanares-martinez-b73b45",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "e9f3028e-9ace-4501-9cb2-8dc25be2dcad",
+          "loss": 0,
+          "opponent": "p_albert-sanchez-fernandez-47fe38",
           "pairUpDown": false,
           "seating": null,
           "win": 0
@@ -5711,6 +6446,16 @@
           "pairUpDown": false,
           "seating": null,
           "win": 0
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "140248f5-8079-43ac-9dd0-778bc94874e6",
+          "loss": 0,
+          "opponent": "p_andres-chica-linares-885e0c",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -5773,6 +6518,16 @@
           "pairUpDown": false,
           "seating": null,
           "win": 1
+        },
+        {
+          "bye": false,
+          "draw": 0,
+          "id": "7e235044-41a6-49cd-901d-e330f44592aa",
+          "loss": 0,
+          "opponent": "p_diego-morante-parra-32c467",
+          "pairUpDown": false,
+          "seating": null,
+          "win": 0
         }
       ],
       "meta": {
@@ -5783,7 +6538,7 @@
       "value": 0
     }
   ],
-  "round": 5,
+  "round": 6,
   "scoring": {
     "bestOf": 1,
     "bye": 1,
