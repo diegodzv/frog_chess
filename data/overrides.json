@@ -99,6 +99,15 @@
       "outcome": "double_forfeit",
       "reason": "partida no jugada",
       "applied": true
+    },
+    {
+      "players": [
+        "regis_occisor",
+        "eskimogrrrl77"
+      ],
+      "outcome": "double_forfeit",
+      "reason": "partida no jugada",
+      "applied": true
     }
   ]
 }
