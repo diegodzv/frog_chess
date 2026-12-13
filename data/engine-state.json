@@ -3414,12 +3414,17 @@
       "round": 5
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "83ca86d3-7b38-4f3d-b956-e2eb0608364f",
       "loss": false,
       "match": 10,
-      "meta": {},
+      "meta": {
+        "forfeit": "double",
+        "outcome": "double_forfeit",
+        "reason": "partida no jugada",
+        "source": "override"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3427,13 +3432,13 @@
       "player1": {
         "draw": 0,
         "id": "p_erik-nogues-lavin-8b1828",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_oscar-marin-flores-a2cc66",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 5
@@ -4581,7 +4586,7 @@
           "bye": false,
           "draw": 0,
           "id": "83ca86d3-7b38-4f3d-b956-e2eb0608364f",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_erik-nogues-lavin-8b1828",
           "pairUpDown": false,
           "seating": null,
@@ -5325,7 +5330,7 @@
           "bye": false,
           "draw": 0,
           "id": "83ca86d3-7b38-4f3d-b956-e2eb0608364f",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_oscar-marin-flores-a2cc66",
           "pairUpDown": false,
           "seating": null,

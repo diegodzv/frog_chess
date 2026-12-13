@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:15:01.091Z",
+  "updatedAt": "2026-12-13T20:15:08.194Z",
   "phase": "stage-one",
   "currentRound": 5,
   "rounds": [
@@ -363,7 +363,7 @@
             "seed": 33,
             "record": {
               "win": 0,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -678,7 +678,7 @@
             "seed": 31,
             "record": {
               "win": 0,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -1234,7 +1234,7 @@
             "seed": 31,
             "record": {
               "win": 0,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -1467,7 +1467,7 @@
             "seed": 33,
             "record": {
               "win": 0,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -2113,7 +2113,7 @@
             "seed": 31,
             "record": {
               "win": 0,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -2160,7 +2160,7 @@
             "seed": 33,
             "record": {
               "win": 0,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -3009,7 +3009,7 @@
             "seed": 31,
             "record": {
               "win": 0,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -3087,7 +3087,7 @@
             "seed": 33,
             "record": {
               "win": 0,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -3862,7 +3862,7 @@
             "seed": 33,
             "record": {
               "win": 0,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -3876,7 +3876,7 @@
             "seed": 31,
             "record": {
               "win": 0,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -3885,11 +3885,15 @@
           },
           "bye": false,
           "assigned": null,
-          "status": "pending",
-          "score": null,
+          "status": "complete",
+          "score": {
+            "p1": 0,
+            "p2": 0,
+            "draws": 0
+          },
           "winner": null,
           "games": null,
-          "manual": null,
+          "manual": "double",
           "coinToss": false,
           "reorganized": false
         },

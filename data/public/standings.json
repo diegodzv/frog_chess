@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:15:01.091Z",
+  "updatedAt": "2026-12-13T20:15:08.194Z",
   "phase": "stage-one",
   "round": 5,
   "cutoff": 16,
@@ -307,7 +307,7 @@
       },
       "byes": 0,
       "resistance": 0.2,
-      "opponentsResistance": 0.414,
+      "opponentsResistance": 0.396,
       "qualified": true,
       "dropped": false,
       "outcome": null
@@ -395,7 +395,7 @@
       },
       "byes": 1,
       "resistance": 0.5,
-      "opponentsResistance": 0.4775,
+      "opponentsResistance": 0.455,
       "qualified": false,
       "dropped": false,
       "outcome": null
@@ -417,7 +417,7 @@
       },
       "byes": 0,
       "resistance": 0.48,
-      "opponentsResistance": 0.422,
+      "opponentsResistance": 0.404,
       "qualified": false,
       "dropped": false,
       "outcome": null
@@ -461,7 +461,7 @@
       },
       "byes": 0,
       "resistance": 0.48,
-      "opponentsResistance": 0.416,
+      "opponentsResistance": 0.408,
       "qualified": false,
       "dropped": false,
       "outcome": null
@@ -483,7 +483,7 @@
       },
       "byes": 0,
       "resistance": 0.44,
-      "opponentsResistance": 0.47,
+      "opponentsResistance": 0.452,
       "qualified": false,
       "dropped": false,
       "outcome": null
@@ -571,7 +571,7 @@
       },
       "byes": 1,
       "resistance": 0.4,
-      "opponentsResistance": 0.385,
+      "opponentsResistance": 0.375,
       "qualified": false,
       "dropped": false,
       "outcome": null
@@ -615,57 +615,13 @@
       },
       "byes": 1,
       "resistance": 0.3,
-      "opponentsResistance": 0.29,
+      "opponentsResistance": 0.28,
       "qualified": false,
       "dropped": false,
       "outcome": null
     },
     {
       "rank": 29,
-      "playerId": "p_oscar-marin-flores-a2cc66",
-      "name": "Óscar Marín Flores",
-      "chesscomUsername": "oscaarmfl",
-      "points": 0,
-      "record": {
-        "win": 0,
-        "loss": 4
-      },
-      "games": {
-        "win": 0,
-        "loss": 4,
-        "draw": 0
-      },
-      "byes": 0,
-      "resistance": 0.45,
-      "opponentsResistance": 0.405,
-      "qualified": false,
-      "dropped": false,
-      "outcome": null
-    },
-    {
-      "rank": 30,
-      "playerId": "p_erik-nogues-lavin-8b1828",
-      "name": "Erik Nogués Lavín",
-      "chesscomUsername": "E-Kasiparov",
-      "points": 0,
-      "record": {
-        "win": 0,
-        "loss": 4
-      },
-      "games": {
-        "win": 0,
-        "loss": 4,
-        "draw": 0
-      },
-      "byes": 0,
-      "resistance": 0.2,
-      "opponentsResistance": 0.375,
-      "qualified": false,
-      "dropped": false,
-      "outcome": null
-    },
-    {
-      "rank": 31,
       "playerId": "p_emilio-garcia-quintana-935a82",
       "name": "Emilio García Quintana",
       "chesscomUsername": "emiliogq",
@@ -687,7 +643,29 @@
       "outcome": null
     },
     {
-      "rank": 32,
+      "rank": 30,
+      "playerId": "p_oscar-marin-flores-a2cc66",
+      "name": "Óscar Marín Flores",
+      "chesscomUsername": "oscaarmfl",
+      "points": 0,
+      "record": {
+        "win": 0,
+        "loss": 5
+      },
+      "games": {
+        "win": 0,
+        "loss": 5,
+        "draw": 0
+      },
+      "byes": 0,
+      "resistance": 0.36,
+      "opponentsResistance": 0.356,
+      "qualified": false,
+      "dropped": false,
+      "outcome": null
+    },
+    {
+      "rank": 31,
       "playerId": "p_tania-duran-vicente-cc6c24",
       "name": "Tania Durán Vicente",
       "chesscomUsername": "eskimogrrrl77",
@@ -709,7 +687,7 @@
       "outcome": null
     },
     {
-      "rank": 33,
+      "rank": 32,
       "playerId": "p_adrian-alamo-castro-b9b27d",
       "name": "Adrián Álamo Castro",
       "chesscomUsername": "regis_occisor",
@@ -725,7 +703,29 @@
       },
       "byes": 0,
       "resistance": 0.32,
-      "opponentsResistance": 0.34,
+      "opponentsResistance": 0.332,
+      "qualified": false,
+      "dropped": false,
+      "outcome": null
+    },
+    {
+      "rank": 33,
+      "playerId": "p_erik-nogues-lavin-8b1828",
+      "name": "Erik Nogués Lavín",
+      "chesscomUsername": "E-Kasiparov",
+      "points": 0,
+      "record": {
+        "win": 0,
+        "loss": 5
+      },
+      "games": {
+        "win": 0,
+        "loss": 5,
+        "draw": 0
+      },
+      "byes": 0,
+      "resistance": 0.16,
+      "opponentsResistance": 0.372,
       "qualified": false,
       "dropped": false,
       "outcome": null
