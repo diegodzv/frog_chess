@@ -3434,12 +3434,17 @@
       "round": 5
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "45292278-1a84-4119-81bb-d67c187625d1",
       "loss": false,
       "match": 11,
-      "meta": {},
+      "meta": {
+        "forfeit": "double",
+        "outcome": "double_forfeit",
+        "reason": "partida no jugada",
+        "source": "override"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3447,13 +3452,13 @@
       "player1": {
         "draw": 0,
         "id": "p_emilio-garcia-quintana-935a82",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_isabel-garcia-bergers-d56cf3",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 5
@@ -4323,7 +4328,7 @@
           "bye": false,
           "draw": 0,
           "id": "45292278-1a84-4119-81bb-d67c187625d1",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_isabel-garcia-bergers-d56cf3",
           "pairUpDown": true,
           "seating": null,
@@ -5439,7 +5444,7 @@
           "bye": false,
           "draw": 0,
           "id": "45292278-1a84-4119-81bb-d67c187625d1",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_emilio-garcia-quintana-935a82",
           "pairUpDown": true,
           "seating": null,

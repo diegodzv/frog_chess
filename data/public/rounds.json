@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:10:55.016Z",
+  "updatedAt": "2026-12-13T20:14:54.241Z",
   "phase": "stage-one",
   "currentRound": 5,
   "rounds": [
@@ -266,7 +266,7 @@
             "id": "p_luis-gontan-moreno-651b3b",
             "name": "Luis Gontán Moreno",
             "chesscomUsername": "luisGM1985",
-            "seed": 21,
+            "seed": 20,
             "record": {
               "win": 2,
               "loss": 2
@@ -504,7 +504,7 @@
             "seed": 29,
             "record": {
               "win": 0,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -595,7 +595,7 @@
             "id": "p_lucia-valles-escudero-f202a0",
             "name": "Lucía Valles Escudero",
             "chesscomUsername": "lvallese",
-            "seed": 20,
+            "seed": 21,
             "record": {
               "win": 2,
               "loss": 3
@@ -645,7 +645,7 @@
             "seed": 27,
             "record": {
               "win": 1,
-              "loss": 3
+              "loss": 4
             },
             "recordAtPairing": {
               "win": 0,
@@ -1057,7 +1057,7 @@
             "id": "p_lucia-valles-escudero-f202a0",
             "name": "Lucía Valles Escudero",
             "chesscomUsername": "lvallese",
-            "seed": 20,
+            "seed": 21,
             "record": {
               "win": 2,
               "loss": 3
@@ -1370,7 +1370,7 @@
             "id": "p_luis-gontan-moreno-651b3b",
             "name": "Luis Gontán Moreno",
             "chesscomUsername": "luisGM1985",
-            "seed": 21,
+            "seed": 20,
             "record": {
               "win": 2,
               "loss": 2
@@ -1387,7 +1387,7 @@
             "seed": 29,
             "record": {
               "win": 0,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -1526,7 +1526,7 @@
             "seed": 27,
             "record": {
               "win": 1,
-              "loss": 3
+              "loss": 4
             },
             "recordAtPairing": {
               "win": 0,
@@ -1939,7 +1939,7 @@
             "seed": 27,
             "record": {
               "win": 1,
-              "loss": 3
+              "loss": 4
             },
             "recordAtPairing": {
               "win": 1,
@@ -2030,7 +2030,7 @@
             "id": "p_lucia-valles-escudero-f202a0",
             "name": "Lucía Valles Escudero",
             "chesscomUsername": "lvallese",
-            "seed": 20,
+            "seed": 21,
             "record": {
               "win": 2,
               "loss": 3
@@ -2063,7 +2063,7 @@
             "id": "p_luis-gontan-moreno-651b3b",
             "name": "Luis Gontán Moreno",
             "chesscomUsername": "luisGM1985",
-            "seed": 21,
+            "seed": 20,
             "record": {
               "win": 2,
               "loss": 2
@@ -2205,7 +2205,7 @@
             "seed": 29,
             "record": {
               "win": 0,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -2709,7 +2709,7 @@
             "id": "p_luis-gontan-moreno-651b3b",
             "name": "Luis Gontán Moreno",
             "chesscomUsername": "luisGM1985",
-            "seed": 21,
+            "seed": 20,
             "record": {
               "win": 2,
               "loss": 2
@@ -2851,7 +2851,7 @@
             "id": "p_lucia-valles-escudero-f202a0",
             "name": "Lucía Valles Escudero",
             "chesscomUsername": "lvallese",
-            "seed": 20,
+            "seed": 21,
             "record": {
               "win": 2,
               "loss": 3
@@ -2868,7 +2868,7 @@
             "seed": 27,
             "record": {
               "win": 1,
-              "loss": 3
+              "loss": 4
             },
             "recordAtPairing": {
               "win": 1,
@@ -3042,7 +3042,7 @@
             "seed": 29,
             "record": {
               "win": 0,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -3370,7 +3370,7 @@
             "id": "p_lucia-valles-escudero-f202a0",
             "name": "Lucía Valles Escudero",
             "chesscomUsername": "lvallese",
-            "seed": 20,
+            "seed": 21,
             "record": {
               "win": 2,
               "loss": 3
@@ -3540,7 +3540,7 @@
             "id": "p_luis-gontan-moreno-651b3b",
             "name": "Luis Gontán Moreno",
             "chesscomUsername": "luisGM1985",
-            "seed": 21,
+            "seed": 20,
             "record": {
               "win": 2,
               "loss": 2
@@ -3772,7 +3772,7 @@
             "seed": 29,
             "record": {
               "win": 0,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -3786,7 +3786,7 @@
             "seed": 27,
             "record": {
               "win": 1,
-              "loss": 3
+              "loss": 4
             },
             "recordAtPairing": {
               "win": 1,
@@ -3795,11 +3795,15 @@
           },
           "bye": false,
           "assigned": null,
-          "status": "pending",
-          "score": null,
+          "status": "complete",
+          "score": {
+            "p1": 0,
+            "p2": 0,
+            "draws": 0
+          },
           "winner": null,
           "games": null,
-          "manual": null,
+          "manual": "double",
           "coinToss": false,
           "reorganized": false
         },

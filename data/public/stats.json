@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:10:55.016Z",
+  "updatedAt": "2026-12-13T20:14:54.241Z",
   "phase": "stage-one",
   "gamesAnalyzed": 65,
   "minMovesForRecords": 5,
@@ -22,7 +22,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 21
+        "seed": 20
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -115,7 +115,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 21
+        "seed": 20
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -182,7 +182,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 21
+        "seed": 20
       },
       "round": 2,
       "roundLabel": "Ronda 2",

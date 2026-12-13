@@ -90,6 +90,15 @@
       "loser": "murakaii",
       "reason": "rival ausente, no responde",
       "applied": true
+    },
+    {
+      "players": [
+        "emiliogq",
+        "igarciab11"
+      ],
+      "outcome": "double_forfeit",
+      "reason": "partida no jugada",
+      "applied": true
     }
   ]
 }
