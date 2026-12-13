@@ -2,7 +2,7 @@ name: Sync chess.com results
 
 on:
   schedule:
-    - cron: '0 * * * *' # every hour; sync-results.mjs exits fast when there's nothing to do
+    - cron: '23 * * * *' # every hour, off the top of the hour (GitHub delays or drops many :00 runs); sync-results.mjs exits fast when there's nothing to do
   workflow_dispatch: {}
 
 permissions:
