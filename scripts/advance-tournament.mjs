@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 // Run by .github/workflows/advance-round.yml, triggered manually by an
 // organizer via workflow_dispatch. Actions: check-players | start-tournament | apply-overrides | rebuild-public-data | set-cutoff |
-// set-username | manual-result | reorganize | next-round | force-next-round.
+// set-series | set-username | manual-result | reorganize | next-round | force-next-round.
 // The tournament logic lives in lib/tournamentFlow.mjs; this script only does I/O.
 
-import { loadEngineTournament, saveEngineTournament, setPlayoffCutoff, setPlayerUsername, reorganizePairings } from './lib/tournamentEngine.mjs';
+import { loadEngineTournament, saveEngineTournament, setPlayoffCutoff, setEliminationSeries, setPlayerUsername, reorganizePairings } from './lib/tournamentEngine.mjs';
 import { startTournament, advance, applyPendingOverrides } from './lib/tournamentFlow.mjs';
 import { readJson, writeJson } from './lib/repoData.mjs';
 import { commitAndPush } from './lib/commitAndPush.mjs';
@@ -130,6 +130,26 @@ async function setCutoff() {
 }
 
 /**
+ * set-series [--elimination=<n>] [--semifinal=<n>] [--final=<n>]: games per elimination pairing (best of n, odd),
+ * decided during the swiss stage. Also recorded in tournament.json.
+ */
+async function setSeries() {
+  const changes = {};
+  for (const key of ['elimination', 'semifinal', 'final']) if (getFlag(key) != null) changes[key] = Number(getFlag(key));
+  if (Object.keys(changes).length === 0) throw new Error('Uso: --action=set-series [--elimination=<n>] [--semifinal=<n>] [--final=<n>]');
+  const engine = loadEngineTournament(await readJson('engine-state.json'));
+  const series = setEliminationSeries(engine, changes);
+  const tournament = await readJson('tournament.json');
+  tournament.series = series;
+  await writeJson('engine-state.json', saveEngineTournament(engine));
+  await writeJson('tournament.json', tournament);
+  await buildPublicData();
+  const bo = (n) => (n === 1 ? 'una partida' : `al mejor de ${n}`);
+  commitAndPush(`torneo: eliminatorias a ${bo(series.elimination)}, semifinales a ${bo(series.semifinal)} y final a ${bo(series.final)}`);
+  console.log(`Series: ${JSON.stringify(series)}`);
+}
+
+/**
  * set-username --player=<current username> --to=<new username>: corrects a player's chess.com account (checked on
  * chess.com) in players.json and, once the tournament has started, in the engine, so their games are synced.
  */
@@ -222,7 +242,7 @@ async function reorganize() {
   const engine = loadEngineTournament(await readJson('engine-state.json'));
   const idOf = (username) => {
     const player = engine.getPlayers().find((p) => p.getMeta().chesscomUsername?.toLowerCase() === username.toLowerCase());
-    if (!player) throw new Error(`"${username}" no es el usuario de chess.com de ning�n jugador del torneo.`);
+    if (!player) throw new Error(`"${username}" no es el usuario de chess.com de ningún jugador del torneo.`);
     return player.getId();
   };
   reorganizePairings(engine, tournament.currentRound, pairs.map((p) => p.map(idOf)), { allowRematch: process.env.ALLOW_REMATCH === 'true' });
@@ -261,12 +281,13 @@ async function main() {
   if (action === 'apply-overrides') return applyOverrides();
   if (action === 'rebuild-public-data') return rebuildPublicData();
   if (action === 'set-cutoff') return setCutoff();
+  if (action === 'set-series') return setSeries();
   if (action === 'set-username') return setUsername();
   if (action === 'manual-result') return manualResult();
   if (action === 'reorganize') return reorganize();
   if (action === 'next-round') return next(false);
   if (action === 'force-next-round') return next(true);
-  throw new Error(`Acción desconocida: "${action}". Usa check-players | start-tournament | apply-overrides | rebuild-public-data | set-cutoff | set-username | manual-result | reorganize | next-round | force-next-round.`);
+  throw new Error(`Acción desconocida: "${action}". Usa check-players | start-tournament | apply-overrides | rebuild-public-data | set-cutoff | set-series | set-username | manual-result | reorganize | next-round | force-next-round.`);
 }
 
 await main();

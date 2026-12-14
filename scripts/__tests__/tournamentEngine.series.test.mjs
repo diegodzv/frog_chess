@@ -14,7 +14,12 @@ import {
   getSwissStandings,
   resolveFormat,
   autoSwissRounds,
-  autoPlayoffCutoff
+  autoPlayoffCutoff,
+  setEliminationSeries,
+  getSeries,
+  getLastSwissRound,
+  loadEngineTournament,
+  saveEngineTournament
 } from '../lib/tournamentEngine.mjs';
 
 const autoConfig = { name: 'Auto Cup', swissRounds: 'auto', playoffCutoff: { method: 'rank', value: 'auto' } };
@@ -108,4 +113,28 @@ test('double forfeit: both players get 0 points, the match closes, the round can
   assert.equal(tournament.getRoundNumber(), 2);
   const rematch = tournament.getMatchesByRound(2).some((m) => [m.player1.id, m.player2.id].sort().join() === pair.slice().sort().join());
   assert.equal(rematch, false, 'los dos ausentes no deben volver a emparejarse');
+});
+
+test('setEliminationSeries changes the bracket rounds before they exist, and survives a save/load', () => {
+  let tournament = started(16);
+  assert.deepEqual(setEliminationSeries(tournament, { elimination: 1 }), { ...getSeries(tournament), elimination: 1 });
+  tournament = loadEngineTournament(JSON.parse(saveEngineTournament(tournament)));
+  const lastSwiss = getLastSwissRound(tournament);
+  while (tournament.getStatus() === 'stage-one') {
+    for (const m of getUnresolvedMatches(tournament)) applyResult(tournament, m.id, 'player1_win');
+    advanceRound(tournament);
+  }
+  const quarters = getRoundInfo(tournament, lastSwiss + 1);
+  assert.equal(quarters.label, 'Cuartos de final');
+  assert.equal(quarters.bestOf, 1);
+  assert.equal(getRoundInfo(tournament, lastSwiss + 2).bestOf, getSeries(tournament).semifinal);
+  assert.throws(() => setEliminationSeries(tournament, { elimination: 3 }), /fase suiza/);
+});
+
+test('setEliminationSeries rejects even lengths and the swiss length, changing nothing', () => {
+  const tournament = started(16);
+  const before = getSeries(tournament);
+  assert.throws(() => setEliminationSeries(tournament, { elimination: 2 }), /impar/);
+  assert.throws(() => setEliminationSeries(tournament, { swiss: 3 }), /Solo se puede cambiar/);
+  assert.deepEqual(getSeries(tournament), before);
 });

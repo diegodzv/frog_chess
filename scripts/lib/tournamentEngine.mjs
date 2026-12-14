@@ -337,6 +337,28 @@ export function setPlayoffCutoff(tournament, value) {
 }
 
 /**
+ * Changes the series length (best of N) of the elimination rounds: `changes` is a subset of
+ * { elimination, semifinal, final }. Only during the swiss stage, before any bracket match exists; the swiss
+ * length can't change, it would rewrite rounds already played. Returns the resulting series.
+ */
+export function setEliminationSeries(tournament, changes) {
+  if (tournament.getStatus() !== 'stage-one') {
+    throw new Error('El formato de las eliminatorias solo se puede cambiar durante la fase suiza: el cuadro ya está hecho.');
+  }
+  for (const [key, value] of Object.entries(changes)) {
+    if (!['elimination', 'semifinal', 'final'].includes(key)) {
+      throw new Error(`Solo se puede cambiar elimination, semifinal o final (recibido: ${key}).`);
+    }
+    if (!Number.isInteger(value) || value < 1 || value % 2 === 0) {
+      throw new Error(`${key}: el número de partidas debe ser impar (1, 3, 5...); recibido: ${value}.`);
+    }
+  }
+  const series = { ...getSeries(tournament), ...changes };
+  tournament.set({ meta: { series } });
+  return series;
+}
+
+/**
  * Replaces the library's pairings of a round that has not been played yet (used for round 1, which the
  * library draws at random, to pair by level instead). `pairs` are [idA, idB]; `bye` is the id of the player
  * resting, if the number of players is odd. Both the matches and the players' match records are rewritten,
