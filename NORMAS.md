@@ -1,11 +1,11 @@
 # Normas del torneo Frog Chess
 
 Frog Chess es el torneo de ajedrez online de la BU de Ciberdefensa, jugado en chess.com.
-Seis rondas suizas semanales del 9 de noviembre al 20 de diciembre y eliminatorias en enero.
+Seis rondas suizas semanales del 9 de noviembre al 20 de diciembre y eliminatorias desde el 18 de enero.
 
 ## Calendario
 
-Cada ronda suiza dura una semana: los emparejamientos se publican el lunes a las 9:00 en la web y en el canal de Teams, junto con los resultados de la ronda anterior, y la partida se puede jugar hasta el domingo a las 23:59.
+Cada ronda suiza, y también los octavos y los cuartos de final, dura una semana: los emparejamientos se publican el lunes a las 9:00 en la web y en el canal de Teams, junto con los resultados de la ronda anterior, y la partida se puede jugar hasta el domingo a las 23:59.
 
 | Fase | Desde | Hasta |
 | --- | --- | --- |
@@ -16,8 +16,10 @@ Cada ronda suiza dura una semana: los emparejamientos se publican el lunes a las
 | Ronda suiza 4 | lunes 30 de noviembre, 9:00 | domingo 6 de diciembre, 23:59 |
 | Ronda suiza 5 | lunes 7 de diciembre, 9:00 | domingo 13 de diciembre, 23:59 |
 | Ronda suiza 6 | lunes 14 de diciembre, 9:00 | domingo 20 de diciembre, 23:59 |
-| Descanso de Navidad | lunes 21 de diciembre | enero |
-| Eliminatorias | lunes 11 o lunes 18 de enero (por decidir) | por decidir |
+| Descanso de Navidad | lunes 21 de diciembre | domingo 17 de enero |
+| Octavos de final | lunes 18 de enero, 9:00 | domingo 24 de enero, 23:59 |
+| Cuartos de final | lunes 25 de enero, 9:00 | domingo 31 de enero, 23:59 |
+| Semifinales y final | el mismo día, en persona | fecha a acordar entre los cuatro semifinalistas |
 
 ## Participantes
 
@@ -76,7 +78,8 @@ Cómo se calcula exactamente:
 
 - El cuadro se ordena por la clasificación suiza: el 1.º juega contra el último clasificado, el 2.º contra el penúltimo, y así sucesivamente. Si los favoritos van ganando, los mejor clasificados no se cruzan hasta las últimas rondas.
 - Quien pierde un cruce queda fuera del torneo. No hay partido por el tercer puesto.
-- Las semifinales y la final son al mejor de 3: gana quien llegue antes a 2 victorias, y las tablas no cuentan.
+- **Octavos y cuartos de final:** una partida en chess.com, igual que en la fase suiza (mismo ritmo, tablas y desconexiones). Si un cruce no se juega antes del domingo a las 23:59, la organización decide qué hacer.
+- **Semifinales y final:** en persona, con tablero físico, las dos el mismo día, que acordaréis los cuatro semifinalistas con la organización. Son al mejor de 3: gana quien llegue antes a 2 victorias, y las tablas no cuentan.
 
 ## Estadísticas
 

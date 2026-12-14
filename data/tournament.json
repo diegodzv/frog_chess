@@ -14,10 +14,10 @@
     "value": 16
   },
   "series": {
-    "swiss": 1,
-    "elimination": 3,
+    "elimination": 1,
+    "final": 3,
     "semifinal": 3,
-    "final": 3
+    "swiss": 1
   },
   "tiebreaks": [
     "opponent match win percentage",

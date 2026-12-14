@@ -6,10 +6,10 @@
   "swissRounds": 6,
   "playoffCutoff": 16,
   "series": {
-    "swiss": 1,
-    "elimination": 3,
+    "elimination": 1,
+    "final": 3,
     "semifinal": 3,
-    "final": 3
+    "swiss": 1
   },
   "playerCount": 33,
   "expectedFormat": null,
@@ -18,5 +18,5 @@
     "max": 200
   },
   "champion": null,
-  "updatedAt": "2026-12-13T20:15:22.020Z"
+  "updatedAt": "2026-12-14T08:21:07.387Z"
 }
