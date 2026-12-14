@@ -4022,12 +4022,35 @@
       "round": 6
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "977de789-66ac-45e4-882f-84a31e446b8f",
       "loss": false,
       "match": 11,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-14T12:12:01.000Z",
+            "material": {
+              "black": 25,
+              "white": 33
+            },
+            "moves": 17,
+            "p1Color": "black",
+            "result": "p2",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 88,
+              "white": 136
+            },
+            "url": "https://www.chess.com/game/live/189610915074"
+          }
+        ],
+        "games": [
+          "p2"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -4035,14 +4058,14 @@
       "player1": {
         "draw": 0,
         "id": "p_daniel-alocen-pinillos-a8390a",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_luis-gontan-moreno-651b3b",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "round": 6
     },
@@ -4625,7 +4648,7 @@
           "bye": false,
           "draw": 0,
           "id": "977de789-66ac-45e4-882f-84a31e446b8f",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_luis-gontan-moreno-651b3b",
           "pairUpDown": false,
           "seating": null,
@@ -5061,7 +5084,7 @@
           "opponent": "p_daniel-alocen-pinillos-a8390a",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {

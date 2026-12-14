@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T10:21:20.517Z",
+  "updatedAt": "2026-12-14T16:43:36.560Z",
   "phase": "stage-one",
-  "gamesAnalyzed": 67,
+  "gamesAnalyzed": 68,
   "minMovesForRecords": 5,
   "fastestByMoves": [
     {
@@ -22,7 +22,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 11
+        "seed": 6
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -61,7 +61,7 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
-        "seed": 13
+        "seed": 12
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -89,7 +89,7 @@
         "id": "p_daniel-alocen-pinillos-a8390a",
         "name": "Daniel Alocen Pinillos",
         "chesscomUsername": "PerfectRiver",
-        "seed": 6
+        "seed": 7
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -99,10 +99,23 @@
     },
     {
       "player": {
+        "id": "p_luis-gontan-moreno-651b3b",
+        "name": "Luis Gontán Moreno",
+        "chesscomUsername": "luisGM1985",
+        "seed": 6
+      },
+      "round": 6,
+      "roundLabel": "Ronda 6",
+      "moves": 17,
+      "timeSec": 136,
+      "material": 33
+    },
+    {
+      "player": {
         "id": "p_miguel-mateo-garcia-dd90a3",
         "name": "Miguel Mateo García",
         "chesscomUsername": "ISacMyQueen",
-        "seed": 4
+        "seed": 5
       },
       "round": 6,
       "roundLabel": "Ronda 6",
@@ -122,19 +135,6 @@
       "moves": 36,
       "timeSec": 160,
       "material": 24
-    },
-    {
-      "player": {
-        "id": "p_luis-gontan-moreno-651b3b",
-        "name": "Luis Gontán Moreno",
-        "chesscomUsername": "luisGM1985",
-        "seed": 11
-      },
-      "round": 2,
-      "roundLabel": "Ronda 2",
-      "moves": 14,
-      "timeSec": 165,
-      "material": 33
     }
   ],
   "mostMaterial": [
@@ -156,7 +156,7 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
-        "seed": 13
+        "seed": 12
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -169,7 +169,7 @@
         "id": "p_miguel-mateo-garcia-dd90a3",
         "name": "Miguel Mateo García",
         "chesscomUsername": "ISacMyQueen",
-        "seed": 4
+        "seed": 5
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -182,7 +182,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 11
+        "seed": 6
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -228,7 +228,7 @@
         "id": "p_miguel-mateo-garcia-dd90a3",
         "name": "Miguel Mateo García",
         "chesscomUsername": "ISacMyQueen",
-        "seed": 4
+        "seed": 5
       },
       "checkmates": 4
     },
@@ -237,7 +237,7 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
-        "seed": 13
+        "seed": 12
       },
       "checkmates": 3
     },
@@ -246,7 +246,7 @@
         "id": "p_josep-oriol-elias-albajes-31219d",
         "name": "Josep Oriol Elias Albajes",
         "chesscomUsername": "iLostTheGame420",
-        "seed": 9
+        "seed": 10
       },
       "checkmates": 3
     }
