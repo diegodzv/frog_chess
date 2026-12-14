@@ -3824,12 +3824,35 @@
       "round": 6
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "140248f5-8079-43ac-9dd0-778bc94874e6",
       "loss": false,
       "match": 4,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-14T10:18:21.000Z",
+            "material": {
+              "black": 32,
+              "white": 25
+            },
+            "moves": 17,
+            "p1Color": "white",
+            "result": "p1",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 180,
+              "white": 138
+            },
+            "url": "https://www.chess.com/game/live/189602542000"
+          }
+        ],
+        "games": [
+          "p1"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3838,12 +3861,12 @@
         "draw": 0,
         "id": "p_miguel-mateo-garcia-dd90a3",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "player2": {
         "draw": 0,
         "id": "p_andres-chica-linares-885e0c",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 6
@@ -5322,7 +5345,7 @@
           "bye": false,
           "draw": 0,
           "id": "140248f5-8079-43ac-9dd0-778bc94874e6",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_miguel-mateo-garcia-dd90a3",
           "pairUpDown": false,
           "seating": null,
@@ -6478,7 +6501,7 @@
           "opponent": "p_andres-chica-linares-885e0c",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {

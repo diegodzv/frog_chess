@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T09:42:54.638Z",
+  "updatedAt": "2026-12-14T10:21:20.517Z",
   "phase": "stage-one",
-  "gamesAnalyzed": 66,
+  "gamesAnalyzed": 67,
   "minMovesForRecords": 5,
   "fastestByMoves": [
     {
@@ -89,13 +89,26 @@
         "id": "p_daniel-alocen-pinillos-a8390a",
         "name": "Daniel Alocen Pinillos",
         "chesscomUsername": "PerfectRiver",
-        "seed": 8
+        "seed": 6
       },
       "round": 2,
       "roundLabel": "Ronda 2",
       "moves": 30,
       "timeSec": 125,
       "material": 31
+    },
+    {
+      "player": {
+        "id": "p_miguel-mateo-garcia-dd90a3",
+        "name": "Miguel Mateo García",
+        "chesscomUsername": "ISacMyQueen",
+        "seed": 4
+      },
+      "round": 6,
+      "roundLabel": "Ronda 6",
+      "moves": 17,
+      "timeSec": 138,
+      "material": 25
     },
     {
       "player": {
@@ -122,19 +135,6 @@
       "moves": 14,
       "timeSec": 165,
       "material": 33
-    },
-    {
-      "player": {
-        "id": "p_diego-morante-parra-32c467",
-        "name": "Diego Morante Parra",
-        "chesscomUsername": "diegommmmmmm",
-        "seed": 10
-      },
-      "round": 2,
-      "roundLabel": "Ronda 2",
-      "moves": 28,
-      "timeSec": 165,
-      "material": 22
     }
   ],
   "mostMaterial": [
@@ -169,7 +169,7 @@
         "id": "p_miguel-mateo-garcia-dd90a3",
         "name": "Miguel Mateo García",
         "chesscomUsername": "ISacMyQueen",
-        "seed": 6
+        "seed": 4
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -225,6 +225,15 @@
     },
     {
       "player": {
+        "id": "p_miguel-mateo-garcia-dd90a3",
+        "name": "Miguel Mateo García",
+        "chesscomUsername": "ISacMyQueen",
+        "seed": 4
+      },
+      "checkmates": 4
+    },
+    {
+      "player": {
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
@@ -238,15 +247,6 @@
         "name": "Josep Oriol Elias Albajes",
         "chesscomUsername": "iLostTheGame420",
         "seed": 9
-      },
-      "checkmates": 3
-    },
-    {
-      "player": {
-        "id": "p_alejandro-garcia-castillo-58ed7d",
-        "name": "Alejandro García Castillo",
-        "chesscomUsername": "AGarcia98",
-        "seed": 3
       },
       "checkmates": 3
     }
