@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:44:12.849Z",
+  "updatedAt": "2026-12-14T09:42:54.638Z",
   "phase": "stage-one",
   "currentRound": 6,
   "rounds": [
@@ -113,7 +113,7 @@
             "id": "p_victor-manuel-espada-rodriguez-dc0280",
             "name": "Víctor Manuel Espada Rodríguez",
             "chesscomUsername": "vittichenko",
-            "seed": 26,
+            "seed": 28,
             "record": {
               "win": 1,
               "loss": 4
@@ -205,7 +205,7 @@
             "id": "p_lucas-llobet-cusi-354632",
             "name": "Lucas Llobet Cusi",
             "chesscomUsername": "Lucasllobet",
-            "seed": 18,
+            "seed": 17,
             "record": {
               "win": 2,
               "loss": 3
@@ -454,9 +454,9 @@
             "id": "p_david-prats-vargas-ee9dca",
             "name": "David Prats Vargas",
             "chesscomUsername": "Devittot",
-            "seed": 28,
+            "seed": 26,
             "record": {
-              "win": 1,
+              "win": 2,
               "loss": 4
             },
             "recordAtPairing": {
@@ -628,7 +628,7 @@
             "id": "p_angel-tena-jimenez-b2ec4e",
             "name": "Ángel Tena Jiménez",
             "chesscomUsername": "angeltena26",
-            "seed": 17,
+            "seed": 18,
             "record": {
               "win": 2,
               "loss": 3
@@ -645,7 +645,7 @@
             "seed": 27,
             "record": {
               "win": 1,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -855,7 +855,7 @@
             "id": "p_lucas-llobet-cusi-354632",
             "name": "Lucas Llobet Cusi",
             "chesscomUsername": "Lucasllobet",
-            "seed": 18,
+            "seed": 17,
             "record": {
               "win": 2,
               "loss": 3
@@ -996,7 +996,7 @@
             "id": "p_angel-tena-jimenez-b2ec4e",
             "name": "Ángel Tena Jiménez",
             "chesscomUsername": "angeltena26",
-            "seed": 17,
+            "seed": 18,
             "record": {
               "win": 2,
               "loss": 3
@@ -1323,7 +1323,7 @@
             "id": "p_victor-manuel-espada-rodriguez-dc0280",
             "name": "Víctor Manuel Espada Rodríguez",
             "chesscomUsername": "vittichenko",
-            "seed": 26,
+            "seed": 28,
             "record": {
               "win": 1,
               "loss": 4
@@ -1478,9 +1478,9 @@
             "id": "p_david-prats-vargas-ee9dca",
             "name": "David Prats Vargas",
             "chesscomUsername": "Devittot",
-            "seed": 28,
+            "seed": 26,
             "record": {
-              "win": 1,
+              "win": 2,
               "loss": 4
             },
             "recordAtPairing": {
@@ -1526,7 +1526,7 @@
             "seed": 27,
             "record": {
               "win": 1,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -1642,7 +1642,7 @@
             "id": "p_lucas-llobet-cusi-354632",
             "name": "Lucas Llobet Cusi",
             "chesscomUsername": "Lucasllobet",
-            "seed": 18,
+            "seed": 17,
             "record": {
               "win": 2,
               "loss": 3
@@ -1783,7 +1783,7 @@
             "id": "p_angel-tena-jimenez-b2ec4e",
             "name": "Ángel Tena Jiménez",
             "chesscomUsername": "angeltena26",
-            "seed": 17,
+            "seed": 18,
             "record": {
               "win": 2,
               "loss": 3
@@ -1939,7 +1939,7 @@
             "seed": 27,
             "record": {
               "win": 1,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 1,
@@ -2171,7 +2171,7 @@
             "id": "p_victor-manuel-espada-rodriguez-dc0280",
             "name": "Víctor Manuel Espada Rodríguez",
             "chesscomUsername": "vittichenko",
-            "seed": 26,
+            "seed": 28,
             "record": {
               "win": 1,
               "loss": 4
@@ -2343,9 +2343,9 @@
             "id": "p_david-prats-vargas-ee9dca",
             "name": "David Prats Vargas",
             "chesscomUsername": "Devittot",
-            "seed": 28,
+            "seed": 26,
             "record": {
-              "win": 1,
+              "win": 2,
               "loss": 4
             },
             "recordAtPairing": {
@@ -2490,7 +2490,7 @@
             "id": "p_lucas-llobet-cusi-354632",
             "name": "Lucas Llobet Cusi",
             "chesscomUsername": "Lucasllobet",
-            "seed": 18,
+            "seed": 17,
             "record": {
               "win": 2,
               "loss": 3
@@ -2868,7 +2868,7 @@
             "seed": 27,
             "record": {
               "win": 1,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 1,
@@ -2898,7 +2898,7 @@
             "id": "p_angel-tena-jimenez-b2ec4e",
             "name": "Ángel Tena Jiménez",
             "chesscomUsername": "angeltena26",
-            "seed": 17,
+            "seed": 18,
             "record": {
               "win": 2,
               "loss": 3
@@ -2945,9 +2945,9 @@
             "id": "p_david-prats-vargas-ee9dca",
             "name": "David Prats Vargas",
             "chesscomUsername": "Devittot",
-            "seed": 28,
+            "seed": 26,
             "record": {
-              "win": 1,
+              "win": 2,
               "loss": 4
             },
             "recordAtPairing": {
@@ -3129,7 +3129,7 @@
             "id": "p_victor-manuel-espada-rodriguez-dc0280",
             "name": "Víctor Manuel Espada Rodríguez",
             "chesscomUsername": "vittichenko",
-            "seed": 26,
+            "seed": 28,
             "record": {
               "win": 1,
               "loss": 4
@@ -3554,7 +3554,7 @@
             "id": "p_lucas-llobet-cusi-354632",
             "name": "Lucas Llobet Cusi",
             "chesscomUsername": "Lucasllobet",
-            "seed": 18,
+            "seed": 17,
             "record": {
               "win": 2,
               "loss": 3
@@ -3646,7 +3646,7 @@
             "id": "p_angel-tena-jimenez-b2ec4e",
             "name": "Ángel Tena Jiménez",
             "chesscomUsername": "angeltena26",
-            "seed": 17,
+            "seed": 18,
             "record": {
               "win": 2,
               "loss": 3
@@ -3693,9 +3693,9 @@
             "id": "p_david-prats-vargas-ee9dca",
             "name": "David Prats Vargas",
             "chesscomUsername": "Devittot",
-            "seed": 28,
+            "seed": 26,
             "record": {
-              "win": 1,
+              "win": 2,
               "loss": 4
             },
             "recordAtPairing": {
@@ -3726,7 +3726,7 @@
             "id": "p_victor-manuel-espada-rodriguez-dc0280",
             "name": "Víctor Manuel Espada Rodríguez",
             "chesscomUsername": "vittichenko",
-            "seed": 26,
+            "seed": 28,
             "record": {
               "win": 1,
               "loss": 4
@@ -3790,7 +3790,7 @@
             "seed": 27,
             "record": {
               "win": 1,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 1,
@@ -4330,7 +4330,7 @@
             "id": "p_angel-tena-jimenez-b2ec4e",
             "name": "Ángel Tena Jiménez",
             "chesscomUsername": "angeltena26",
-            "seed": 17,
+            "seed": 18,
             "record": {
               "win": 2,
               "loss": 3
@@ -4398,7 +4398,7 @@
             "id": "p_lucas-llobet-cusi-354632",
             "name": "Lucas Llobet Cusi",
             "chesscomUsername": "Lucasllobet",
-            "seed": 18,
+            "seed": 17,
             "record": {
               "win": 2,
               "loss": 3
@@ -4442,7 +4442,7 @@
             "seed": 27,
             "record": {
               "win": 1,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 1,
@@ -4453,9 +4453,9 @@
             "id": "p_david-prats-vargas-ee9dca",
             "name": "David Prats Vargas",
             "chesscomUsername": "Devittot",
-            "seed": 28,
+            "seed": 26,
             "record": {
-              "win": 1,
+              "win": 2,
               "loss": 4
             },
             "recordAtPairing": {
@@ -4465,10 +4465,16 @@
           },
           "bye": false,
           "assigned": null,
-          "status": "pending",
-          "score": null,
-          "winner": null,
-          "games": null,
+          "status": "complete",
+          "score": {
+            "p1": 0,
+            "p2": 1,
+            "draws": 0
+          },
+          "winner": "p2",
+          "games": [
+            "p2"
+          ],
           "manual": null,
           "coinToss": false,
           "reorganized": false
@@ -4480,7 +4486,7 @@
             "id": "p_victor-manuel-espada-rodriguez-dc0280",
             "name": "Víctor Manuel Espada Rodríguez",
             "chesscomUsername": "vittichenko",
-            "seed": 26,
+            "seed": 28,
             "record": {
               "win": 1,
               "loss": 4

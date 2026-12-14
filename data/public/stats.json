@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-13T20:15:22.020Z",
+  "updatedAt": "2026-12-14T09:42:54.638Z",
   "phase": "stage-one",
-  "gamesAnalyzed": 65,
+  "gamesAnalyzed": 66,
   "minMovesForRecords": 5,
   "fastestByMoves": [
     {
@@ -143,7 +143,7 @@
         "id": "p_angel-tena-jimenez-b2ec4e",
         "name": "Ángel Tena Jiménez",
         "chesscomUsername": "angeltena26",
-        "seed": 17
+        "seed": 18
       },
       "round": 1,
       "roundLabel": "Ronda 1",

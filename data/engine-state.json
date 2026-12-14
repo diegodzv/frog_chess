@@ -3776,12 +3776,35 @@
       "round": 6
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "e465bfac-1194-43ab-b98e-4dc8cbf1da4c",
       "loss": false,
       "match": 3,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-14T09:39:32.000Z",
+            "material": {
+              "black": 26,
+              "white": 18
+            },
+            "moves": 32,
+            "p1Color": "white",
+            "result": "p2",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 412,
+              "white": 390
+            },
+            "url": "https://www.chess.com/game/live/189599428552"
+          }
+        ],
+        "games": [
+          "p2"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3789,14 +3812,14 @@
       "player1": {
         "draw": 0,
         "id": "p_isabel-garcia-bergers-d56cf3",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_david-prats-vargas-ee9dca",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "round": 6
     },
@@ -5087,7 +5110,7 @@
           "opponent": "p_isabel-garcia-bergers-d56cf3",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -6163,7 +6186,7 @@
           "bye": false,
           "draw": 0,
           "id": "e465bfac-1194-43ab-b98e-4dc8cbf1da4c",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_david-prats-vargas-ee9dca",
           "pairUpDown": false,
           "seating": null,
