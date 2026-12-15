@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T16:43:36.560Z",
+  "updatedAt": "2026-12-15T09:48:18.204Z",
   "phase": "stage-one",
   "currentRound": 6,
   "rounds": [
@@ -33,10 +33,10 @@
             "id": "p_sergio-bernardez-molina-7de06b",
             "name": "Sergio Bernardez Molina",
             "chesscomUsername": "sergiako_98",
-            "seed": 2,
+            "seed": 3,
             "record": {
               "win": 4,
-              "loss": 1
+              "loss": 2
             },
             "recordAtPairing": {
               "win": 0,
@@ -66,7 +66,7 @@
             "id": "p_alejandro-garcia-castillo-58ed7d",
             "name": "Alejandro García Castillo",
             "chesscomUsername": "AGarcia98",
-            "seed": 3,
+            "seed": 4,
             "record": {
               "win": 4,
               "loss": 1
@@ -299,9 +299,9 @@
             "id": "p_alberto-ruiz-rancano-41fb08",
             "name": "Alberto Ruiz Rancaño",
             "chesscomUsername": "TheGambel99",
-            "seed": 4,
+            "seed": 2,
             "record": {
-              "win": 4,
+              "win": 5,
               "loss": 1
             },
             "recordAtPairing": {
@@ -902,9 +902,9 @@
             "id": "p_alberto-ruiz-rancano-41fb08",
             "name": "Alberto Ruiz Rancaño",
             "chesscomUsername": "TheGambel99",
-            "seed": 4,
+            "seed": 2,
             "record": {
-              "win": 4,
+              "win": 5,
               "loss": 1
             },
             "recordAtPairing": {
@@ -916,7 +916,7 @@
             "id": "p_alejandro-garcia-castillo-58ed7d",
             "name": "Alejandro García Castillo",
             "chesscomUsername": "AGarcia98",
-            "seed": 3,
+            "seed": 4,
             "record": {
               "win": 4,
               "loss": 1
@@ -1090,10 +1090,10 @@
             "id": "p_sergio-bernardez-molina-7de06b",
             "name": "Sergio Bernardez Molina",
             "chesscomUsername": "sergiako_98",
-            "seed": 2,
+            "seed": 3,
             "record": {
               "win": 4,
-              "loss": 1
+              "loss": 2
             },
             "recordAtPairing": {
               "win": 1,
@@ -1595,10 +1595,10 @@
             "id": "p_sergio-bernardez-molina-7de06b",
             "name": "Sergio Bernardez Molina",
             "chesscomUsername": "sergiako_98",
-            "seed": 2,
+            "seed": 3,
             "record": {
               "win": 4,
-              "loss": 1
+              "loss": 2
             },
             "recordAtPairing": {
               "win": 2,
@@ -1609,7 +1609,7 @@
             "id": "p_alejandro-garcia-castillo-58ed7d",
             "name": "Alejandro García Castillo",
             "chesscomUsername": "AGarcia98",
-            "seed": 3,
+            "seed": 4,
             "record": {
               "win": 4,
               "loss": 1
@@ -1842,9 +1842,9 @@
             "id": "p_alberto-ruiz-rancano-41fb08",
             "name": "Alberto Ruiz Rancaño",
             "chesscomUsername": "TheGambel99",
-            "seed": 4,
+            "seed": 2,
             "record": {
-              "win": 4,
+              "win": 5,
               "loss": 1
             },
             "recordAtPairing": {
@@ -2382,10 +2382,10 @@
             "id": "p_sergio-bernardez-molina-7de06b",
             "name": "Sergio Bernardez Molina",
             "chesscomUsername": "sergiako_98",
-            "seed": 2,
+            "seed": 3,
             "record": {
               "win": 4,
-              "loss": 1
+              "loss": 2
             },
             "recordAtPairing": {
               "win": 3,
@@ -2615,7 +2615,7 @@
             "id": "p_alejandro-garcia-castillo-58ed7d",
             "name": "Alejandro García Castillo",
             "chesscomUsername": "AGarcia98",
-            "seed": 3,
+            "seed": 4,
             "record": {
               "win": 4,
               "loss": 1
@@ -2662,9 +2662,9 @@
             "id": "p_alberto-ruiz-rancano-41fb08",
             "name": "Alberto Ruiz Rancaño",
             "chesscomUsername": "TheGambel99",
-            "seed": 4,
+            "seed": 2,
             "record": {
-              "win": 4,
+              "win": 5,
               "loss": 1
             },
             "recordAtPairing": {
@@ -3182,10 +3182,10 @@
             "id": "p_sergio-bernardez-molina-7de06b",
             "name": "Sergio Bernardez Molina",
             "chesscomUsername": "sergiako_98",
-            "seed": 2,
+            "seed": 3,
             "record": {
               "win": 4,
-              "loss": 1
+              "loss": 2
             },
             "recordAtPairing": {
               "win": 4,
@@ -3215,7 +3215,7 @@
             "id": "p_alejandro-garcia-castillo-58ed7d",
             "name": "Alejandro García Castillo",
             "chesscomUsername": "AGarcia98",
-            "seed": 3,
+            "seed": 4,
             "record": {
               "win": 4,
               "loss": 1
@@ -3276,9 +3276,9 @@
             "id": "p_alberto-ruiz-rancano-41fb08",
             "name": "Alberto Ruiz Rancaño",
             "chesscomUsername": "TheGambel99",
-            "seed": 4,
+            "seed": 2,
             "record": {
-              "win": 4,
+              "win": 5,
               "loss": 1
             },
             "recordAtPairing": {
@@ -3961,7 +3961,7 @@
             "id": "p_alejandro-garcia-castillo-58ed7d",
             "name": "Alejandro García Castillo",
             "chesscomUsername": "AGarcia98",
-            "seed": 3,
+            "seed": 4,
             "record": {
               "win": 4,
               "loss": 1
@@ -3988,10 +3988,10 @@
             "id": "p_sergio-bernardez-molina-7de06b",
             "name": "Sergio Bernardez Molina",
             "chesscomUsername": "sergiako_98",
-            "seed": 2,
+            "seed": 3,
             "record": {
               "win": 4,
-              "loss": 1
+              "loss": 2
             },
             "recordAtPairing": {
               "win": 4,
@@ -4002,9 +4002,9 @@
             "id": "p_alberto-ruiz-rancano-41fb08",
             "name": "Alberto Ruiz Rancaño",
             "chesscomUsername": "TheGambel99",
-            "seed": 4,
+            "seed": 2,
             "record": {
-              "win": 4,
+              "win": 5,
               "loss": 1
             },
             "recordAtPairing": {
@@ -4014,10 +4014,16 @@
           },
           "bye": false,
           "assigned": null,
-          "status": "pending",
-          "score": null,
-          "winner": null,
-          "games": null,
+          "status": "complete",
+          "score": {
+            "p1": 0,
+            "p2": 1,
+            "draws": 0
+          },
+          "winner": "p2",
+          "games": [
+            "p2"
+          ],
           "manual": null,
           "coinToss": false,
           "reorganized": false

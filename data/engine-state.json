@@ -3897,12 +3897,35 @@
       "round": 6
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "5365a938-f977-430d-a579-e99c762c2987",
       "loss": false,
       "match": 6,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-15T09:47:21.000Z",
+            "material": {
+              "black": 28,
+              "white": 17
+            },
+            "moves": 26,
+            "p1Color": "white",
+            "result": "p2",
+            "termination": "resigned",
+            "timeUsed": {
+              "black": 334,
+              "white": 469
+            },
+            "url": "https://www.chess.com/game/live/189702044488"
+          }
+        ],
+        "games": [
+          "p2"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3910,14 +3933,14 @@
       "player1": {
         "draw": 0,
         "id": "p_sergio-bernardez-molina-7de06b",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_alberto-ruiz-rancano-41fb08",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "round": 6
     },
@@ -4292,7 +4315,7 @@
           "opponent": "p_sergio-bernardez-molina-7de06b",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -5008,7 +5031,7 @@
           "bye": false,
           "draw": 0,
           "id": "5365a938-f977-430d-a579-e99c762c2987",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_alberto-ruiz-rancano-41fb08",
           "pairUpDown": false,
           "seating": null,
