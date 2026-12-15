@@ -3872,12 +3872,35 @@
       "round": 6
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "5e901068-3b1d-476a-8d12-be5663374688",
       "loss": false,
       "match": 5,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-15T12:29:50.000Z",
+            "material": {
+              "black": 3,
+              "white": 33
+            },
+            "moves": 34,
+            "p1Color": "white",
+            "result": "p1",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 541,
+              "white": 554
+            },
+            "url": "https://www.chess.com/game/live/189713325830"
+          }
+        ],
+        "games": [
+          "p1"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3886,12 +3909,12 @@
         "draw": 0,
         "id": "p_emilio-garcia-quintana-935a82",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "player2": {
         "draw": 0,
         "id": "p_oscar-marin-flores-a2cc66",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 6
@@ -3970,12 +3993,35 @@
       "round": 6
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "3783bbb1-ed02-4ebb-86f7-210d599ce7ac",
       "loss": false,
       "match": 8,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-15T13:55:49.000Z",
+            "material": {
+              "black": 13,
+              "white": 4
+            },
+            "moves": 46,
+            "p1Color": "black",
+            "result": "p1",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 594,
+              "white": 568
+            },
+            "url": "https://www.chess.com/game/live/189720673970"
+          }
+        ],
+        "games": [
+          "p1"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3984,12 +4030,12 @@
         "draw": 0,
         "id": "p_victor-manuel-espada-rodriguez-dc0280",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "player2": {
         "draw": 0,
         "id": "p_adrian-alamo-castro-b9b27d",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 6
@@ -4603,7 +4649,7 @@
           "opponent": "p_adrian-alamo-castro-b9b27d",
           "pairUpDown": true,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -4963,7 +5009,7 @@
           "opponent": "p_oscar-marin-flores-a2cc66",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -5247,7 +5293,7 @@
           "bye": false,
           "draw": 0,
           "id": "5e901068-3b1d-476a-8d12-be5663374688",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_emilio-garcia-quintana-935a82",
           "pairUpDown": false,
           "seating": null,
@@ -5679,7 +5725,7 @@
           "bye": false,
           "draw": 0,
           "id": "3783bbb1-ed02-4ebb-86f7-210d599ce7ac",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_victor-manuel-espada-rodriguez-dc0280",
           "pairUpDown": true,
           "seating": null,

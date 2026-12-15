@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T09:48:18.204Z",
+  "updatedAt": "2026-12-15T13:56:06.657Z",
   "phase": "stage-one",
-  "gamesAnalyzed": 69,
+  "gamesAnalyzed": 71,
   "minMovesForRecords": 5,
   "fastestByMoves": [
     {
@@ -35,7 +35,7 @@
         "id": "p_johan-stevens-bautista-parra-cd3247",
         "name": "Johan Stevens Bautista Parra",
         "chesscomUsername": "mrtewe",
-        "seed": 25
+        "seed": 26
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -89,7 +89,7 @@
         "id": "p_daniel-alocen-pinillos-a8390a",
         "name": "Daniel Alocen Pinillos",
         "chesscomUsername": "PerfectRiver",
-        "seed": 7
+        "seed": 8
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -195,7 +195,7 @@
         "id": "p_johan-stevens-bautista-parra-cd3247",
         "name": "Johan Stevens Bautista Parra",
         "chesscomUsername": "mrtewe",
-        "seed": 25
+        "seed": 26
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -246,7 +246,7 @@
         "id": "p_josep-oriol-elias-albajes-31219d",
         "name": "Josep Oriol Elias Albajes",
         "chesscomUsername": "iLostTheGame420",
-        "seed": 10
+        "seed": 9
       },
       "checkmates": 3
     }
