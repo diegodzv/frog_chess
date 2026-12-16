@@ -3745,12 +3745,35 @@
       "round": 5
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "e9f3028e-9ace-4501-9cb2-8dc25be2dcad",
       "loss": false,
       "match": 1,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-16T13:21:34.000Z",
+            "material": {
+              "black": 19,
+              "white": 3
+            },
+            "moves": 33,
+            "p1Color": "white",
+            "result": "p2",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 135,
+              "white": 357
+            },
+            "url": "https://www.chess.com/game/live/189822517678"
+          }
+        ],
+        "games": [
+          "p2"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3758,14 +3781,14 @@
       "player1": {
         "draw": 0,
         "id": "p_lara-visuna-perez-a74dc8",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_albert-sanchez-fernandez-47fe38",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "round": 6
     },
@@ -5987,7 +6010,7 @@
           "opponent": "p_lara-visuna-perez-a74dc8",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -6559,7 +6582,7 @@
           "bye": false,
           "draw": 0,
           "id": "e9f3028e-9ace-4501-9cb2-8dc25be2dcad",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_albert-sanchez-fernandez-47fe38",
           "pairUpDown": false,
           "seating": null,
