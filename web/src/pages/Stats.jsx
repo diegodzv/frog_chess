@@ -32,8 +32,13 @@ const CARDS = [
   }
 ];
 
-function StatCard({ card, rows }) {
-  const [leader, ...rest] = rows ?? [];
+function StatCard({ card, rows = [] }) {
+  // Rows with the same value shown are tied: they share the position, and all those tied first lead the card.
+  const rank = (row) => rows.findIndex((r) => card.value(r) === card.value(row)) + 1;
+  const leaders = rows.filter((row) => rank(row) === 1);
+  const leaderNames = [...new Set(leaders.map((row) => row.player?.name))];
+  const rest = rows.slice(leaders.length);
+  const leader = leaders[0];
   return (
     <section className="card stat-card">
       <h2>{card.title}</h2>
@@ -44,12 +49,16 @@ function StatCard({ card, rows }) {
         <>
           <div className="stat-leader">
             <span className="stat-value">{card.value(leader)}</span>
-            <span className="stat-name">{leader.player?.name}</span>
+            {leaderNames.map((name) => (
+              <span key={name} className="stat-name">
+                {name}
+              </span>
+            ))}
           </div>
           {rest.length > 0 && (
-            <ol className="stat-rest" start={2}>
+            <ol className="stat-rest">
               {rest.map((row, i) => (
-                <li key={i}>
+                <li key={i} value={rank(row)}>
                   <span className="stat-rest-row">
                     <span>{row.player?.name}</span>
                     <span className="stat-rest-value">{card.value(row)}</span>

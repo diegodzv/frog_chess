@@ -132,6 +132,13 @@ test('buildStats: most checkmates counts mates per winner', () => {
   assert.deepEqual(stats.mostCheckmates.map((r) => [r.player.id, r.checkmates]), [['A', 2], ['B', 1]]);
 });
 
+test('buildStats: a tie at the cut keeps everyone tied, in a stable order', () => {
+  const wins = ['A', 'B', 'C', 'D', 'E', 'F', 'G'].map((id, i) => win(id, i < 4 ? 20 : 12 + i, 300 - i, 10));
+  // 6 and 7 are tied with nobody; the four 20-move wins are tied at the end of the top 5.
+  const ids = buildStats(wins, { player: ref, roundLabel: label }).fastestByMoves.map((r) => r.player.id);
+  assert.deepEqual(ids, ['E', 'F', 'G', 'D', 'C', 'B', 'A'], 'los cuatro empatados a 20 jugadas, sin cortar');
+});
+
 test('buildStats with no games is empty but well-formed', () => {
   const stats = buildStats([], { player: ref, roundLabel: label });
   for (const key of ['fastestByMoves', 'fastestByTime', 'mostMaterial', 'mostCheckmates']) {

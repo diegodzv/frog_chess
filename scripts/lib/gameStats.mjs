@@ -113,6 +113,13 @@ export function winsFromMatches(matches) {
 
 const byEndTime = (a, b) => String(a.endTime).localeCompare(String(b.endTime));
 
+/** The first TOP of a sorted list, plus anyone tied with the last of them on `value` (a tie is never cut in two). */
+function topWithTies(sorted, value) {
+  let n = Math.min(TOP, sorted.length);
+  while (n < sorted.length && value(sorted[n]) === value(sorted[n - 1])) n++;
+  return sorted.slice(0, n);
+}
+
 /**
  * Public leaderboards. `player(id)` returns the public player reference, `roundLabel(n)` the round's name.
  * Records list games (winner only); rankings list players.
@@ -128,27 +135,27 @@ export function buildStats(wins, { player, roundLabel }) {
     material: w.material
   });
 
-  const fastestByMoves = [...eligible]
-    .sort((a, b) => a.moves - b.moves || (a.timeSec ?? Infinity) - (b.timeSec ?? Infinity) || byEndTime(a, b))
-    .slice(0, TOP)
-    .map(record);
-  const fastestByTime = eligible
-    .filter((w) => w.timeSec != null)
-    .sort((a, b) => a.timeSec - b.timeSec || a.moves - b.moves || byEndTime(a, b))
-    .slice(0, TOP)
-    .map(record);
-  const mostMaterial = eligible
-    .filter((w) => w.material != null)
-    .sort((a, b) => b.material - a.material || a.moves - b.moves || byEndTime(a, b))
-    .slice(0, TOP)
-    .map(record);
+  // Ties on the value shown are listed in a stable order (the other values, then the oldest game first), and the
+  // site shows them as tied.
+  const fastestByMoves = topWithTies(
+    [...eligible].sort((a, b) => a.moves - b.moves || (a.timeSec ?? Infinity) - (b.timeSec ?? Infinity) || byEndTime(a, b)),
+    (w) => w.moves
+  ).map(record);
+  const fastestByTime = topWithTies(
+    eligible.filter((w) => w.timeSec != null).sort((a, b) => a.timeSec - b.timeSec || a.moves - b.moves || byEndTime(a, b)),
+    (w) => w.timeSec
+  ).map(record);
+  const mostMaterial = topWithTies(
+    eligible.filter((w) => w.material != null).sort((a, b) => b.material - a.material || a.moves - b.moves || byEndTime(a, b)),
+    (w) => w.material
+  ).map(record);
 
   const mates = new Map();
   for (const w of wins) if (w.termination === 'checkmated') mates.set(w.winnerId, (mates.get(w.winnerId) ?? 0) + 1);
-  const mostCheckmates = [...mates.entries()]
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, TOP)
-    .map(([id, checkmates]) => ({ player: player(id), checkmates }));
+  const mostCheckmates = topWithTies(
+    [...mates.entries()].sort((a, b) => b[1] - a[1]),
+    ([, checkmates]) => checkmates
+  ).map(([id, checkmates]) => ({ player: player(id), checkmates }));
 
   return {
     gamesAnalyzed: wins.length,

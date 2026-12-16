@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:15:28.079Z",
+  "updatedAt": "2026-12-16T12:52:38.414Z",
   "phase": "stage-one",
   "gamesAnalyzed": 73,
   "minMovesForRecords": 5,
@@ -68,6 +68,19 @@
       "moves": 16,
       "timeSec": 125,
       "material": 28
+    },
+    {
+      "player": {
+        "id": "p_andres-chica-linares-885e0c",
+        "name": "Andrés Chica Linares",
+        "chesscomUsername": "sensuao",
+        "seed": 12
+      },
+      "round": 4,
+      "roundLabel": "Ronda 4",
+      "moves": 16,
+      "timeSec": 171,
+      "material": 35
     }
   ],
   "fastestByTime": [
@@ -202,6 +215,32 @@
       "moves": 15,
       "timeSec": 219,
       "material": 33
+    },
+    {
+      "player": {
+        "id": "p_luis-gontan-moreno-651b3b",
+        "name": "Luis Gontán Moreno",
+        "chesscomUsername": "luisGM1985",
+        "seed": 6
+      },
+      "round": 6,
+      "roundLabel": "Ronda 6",
+      "moves": 17,
+      "timeSec": 136,
+      "material": 33
+    },
+    {
+      "player": {
+        "id": "p_emilio-garcia-quintana-935a82",
+        "name": "Emilio García Quintana",
+        "chesscomUsername": "emiliogq",
+        "seed": 29
+      },
+      "round": 6,
+      "roundLabel": "Ronda 6",
+      "moves": 34,
+      "timeSec": 554,
+      "material": 33
     }
   ],
   "mostCheckmates": [
@@ -247,6 +286,33 @@
         "name": "Josep Oriol Elias Albajes",
         "chesscomUsername": "iLostTheGame420",
         "seed": 10
+      },
+      "checkmates": 3
+    },
+    {
+      "player": {
+        "id": "p_alejandro-garcia-castillo-58ed7d",
+        "name": "Alejandro García Castillo",
+        "chesscomUsername": "AGarcia98",
+        "seed": 4
+      },
+      "checkmates": 3
+    },
+    {
+      "player": {
+        "id": "p_miguel-aragon-lazcano-29de38",
+        "name": "Miguel Aragón Lazcano",
+        "chesscomUsername": "MlllKlll",
+        "seed": 8
+      },
+      "checkmates": 3
+    },
+    {
+      "player": {
+        "id": "p_jose-luis-gomez-anton-3f5575",
+        "name": "José Luis Gómez Antón",
+        "chesscomUsername": "ToteBoss",
+        "seed": 16
       },
       "checkmates": 3
     }
