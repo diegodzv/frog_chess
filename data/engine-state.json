@@ -3968,12 +3968,35 @@
       "round": 6
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "7e235044-41a6-49cd-901d-e330f44592aa",
       "loss": false,
       "match": 7,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-15T18:36:17.000Z",
+            "material": {
+              "black": 18,
+              "white": 29
+            },
+            "moves": 33,
+            "p1Color": "black",
+            "result": "p2",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 266,
+              "white": 230
+            },
+            "url": "https://www.chess.com/game/live/189749319372"
+          }
+        ],
+        "games": [
+          "p2"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3981,14 +4004,14 @@
       "player1": {
         "draw": 0,
         "id": "p_jorge-carlos-manzanares-martinez-b73b45",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_diego-morante-parra-32c467",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "round": 6
     },
@@ -4937,7 +4960,7 @@
           "opponent": "p_jorge-carlos-manzanares-martinez-b73b45",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -6661,7 +6684,7 @@
           "bye": false,
           "draw": 0,
           "id": "7e235044-41a6-49cd-901d-e330f44592aa",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_diego-morante-parra-32c467",
           "pairUpDown": false,
           "seating": null,

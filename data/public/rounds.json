@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:56:06.657Z",
+  "updatedAt": "2026-12-16T03:01:44.747Z",
   "phase": "stage-one",
   "currentRound": 6,
   "rounds": [
@@ -19,9 +19,9 @@
             "id": "p_diego-morante-parra-32c467",
             "name": "Diego Morante Parra",
             "chesscomUsername": "diegommmmmmm",
-            "seed": 11,
+            "seed": 7,
             "record": {
-              "win": 3,
+              "win": 4,
               "loss": 2
             },
             "recordAtPairing": {
@@ -80,7 +80,7 @@
             "id": "p_tania-duran-vicente-cc6c24",
             "name": "Tania Durán Vicente",
             "chesscomUsername": "eskimogrrrl77",
-            "seed": 30,
+            "seed": 31,
             "record": {
               "win": 0,
               "loss": 5
@@ -174,7 +174,7 @@
             "id": "p_miguel-aragon-lazcano-29de38",
             "name": "Miguel Aragón Lazcano",
             "chesscomUsername": "MlllKlll",
-            "seed": 7,
+            "seed": 8,
             "record": {
               "win": 3,
               "loss": 2
@@ -252,7 +252,7 @@
             "id": "p_pedro-atares-rodriguez-44b837",
             "name": "Pedro Atarés Rodríguez",
             "chesscomUsername": "CharlesDegoulash",
-            "seed": 10,
+            "seed": 11,
             "record": {
               "win": 3,
               "loss": 2
@@ -346,7 +346,7 @@
             "id": "p_hector-rodriguez-vegue-bd3889",
             "name": "Héctor Rodríguez Vegue",
             "chesscomUsername": "Vegue82",
-            "seed": 22,
+            "seed": 21,
             "record": {
               "win": 2,
               "loss": 3
@@ -407,7 +407,7 @@
             "id": "p_adrian-alamo-castro-b9b27d",
             "name": "Adrián Álamo Castro",
             "chesscomUsername": "regis_occisor",
-            "seed": 32,
+            "seed": 30,
             "record": {
               "win": 0,
               "loss": 6
@@ -487,7 +487,7 @@
             "id": "p_josep-oriol-elias-albajes-31219d",
             "name": "Josep Oriol Elias Albajes",
             "chesscomUsername": "iLostTheGame420",
-            "seed": 9,
+            "seed": 10,
             "record": {
               "win": 3,
               "loss": 2
@@ -548,7 +548,7 @@
             "id": "p_daniel-alocen-pinillos-a8390a",
             "name": "Daniel Alocen Pinillos",
             "chesscomUsername": "PerfectRiver",
-            "seed": 8,
+            "seed": 9,
             "record": {
               "win": 3,
               "loss": 3
@@ -595,7 +595,7 @@
             "id": "p_lucia-valles-escudero-f202a0",
             "name": "Lucía Valles Escudero",
             "chesscomUsername": "lvallese",
-            "seed": 20,
+            "seed": 22,
             "record": {
               "win": 2,
               "loss": 3
@@ -675,7 +675,7 @@
             "id": "p_oscar-marin-flores-a2cc66",
             "name": "Óscar Marín Flores",
             "chesscomUsername": "oscaarmfl",
-            "seed": 31,
+            "seed": 32,
             "record": {
               "win": 0,
               "loss": 6
@@ -689,7 +689,7 @@
             "id": "p_raul-morchon-fuentes-3193bc",
             "name": "Raúl Morchón Fuentes",
             "chesscomUsername": "ichraxx",
-            "seed": 21,
+            "seed": 20,
             "record": {
               "win": 2,
               "loss": 3
@@ -772,7 +772,7 @@
             "seed": 13,
             "record": {
               "win": 3,
-              "loss": 2
+              "loss": 3
             },
             "recordAtPairing": {
               "win": 0,
@@ -822,7 +822,7 @@
             "id": "p_hector-rodriguez-vegue-bd3889",
             "name": "Héctor Rodríguez Vegue",
             "chesscomUsername": "Vegue82",
-            "seed": 22,
+            "seed": 21,
             "record": {
               "win": 2,
               "loss": 3
@@ -949,7 +949,7 @@
             "id": "p_josep-oriol-elias-albajes-31219d",
             "name": "Josep Oriol Elias Albajes",
             "chesscomUsername": "iLostTheGame420",
-            "seed": 9,
+            "seed": 10,
             "record": {
               "win": 3,
               "loss": 2
@@ -963,7 +963,7 @@
             "id": "p_raul-morchon-fuentes-3193bc",
             "name": "Raúl Morchón Fuentes",
             "chesscomUsername": "ichraxx",
-            "seed": 21,
+            "seed": 20,
             "record": {
               "win": 2,
               "loss": 3
@@ -1043,7 +1043,7 @@
             "id": "p_pedro-atares-rodriguez-44b837",
             "name": "Pedro Atarés Rodríguez",
             "chesscomUsername": "CharlesDegoulash",
-            "seed": 10,
+            "seed": 11,
             "record": {
               "win": 3,
               "loss": 2
@@ -1057,7 +1057,7 @@
             "id": "p_lucia-valles-escudero-f202a0",
             "name": "Lucía Valles Escudero",
             "chesscomUsername": "lvallese",
-            "seed": 20,
+            "seed": 22,
             "record": {
               "win": 2,
               "loss": 3
@@ -1137,7 +1137,7 @@
             "id": "p_daniel-alocen-pinillos-a8390a",
             "name": "Daniel Alocen Pinillos",
             "chesscomUsername": "PerfectRiver",
-            "seed": 8,
+            "seed": 9,
             "record": {
               "win": 3,
               "loss": 3
@@ -1231,7 +1231,7 @@
             "id": "p_oscar-marin-flores-a2cc66",
             "name": "Óscar Marín Flores",
             "chesscomUsername": "oscaarmfl",
-            "seed": 31,
+            "seed": 32,
             "record": {
               "win": 0,
               "loss": 6
@@ -1278,7 +1278,7 @@
             "id": "p_tania-duran-vicente-cc6c24",
             "name": "Tania Durán Vicente",
             "chesscomUsername": "eskimogrrrl77",
-            "seed": 30,
+            "seed": 31,
             "record": {
               "win": 0,
               "loss": 5
@@ -1337,7 +1337,7 @@
             "id": "p_miguel-aragon-lazcano-29de38",
             "name": "Miguel Aragón Lazcano",
             "chesscomUsername": "MlllKlll",
-            "seed": 7,
+            "seed": 8,
             "record": {
               "win": 3,
               "loss": 2
@@ -1417,7 +1417,7 @@
             "id": "p_adrian-alamo-castro-b9b27d",
             "name": "Adrián Álamo Castro",
             "chesscomUsername": "regis_occisor",
-            "seed": 32,
+            "seed": 30,
             "record": {
               "win": 0,
               "loss": 6
@@ -1431,9 +1431,9 @@
             "id": "p_diego-morante-parra-32c467",
             "name": "Diego Morante Parra",
             "chesscomUsername": "diegommmmmmm",
-            "seed": 11,
+            "seed": 7,
             "record": {
-              "win": 3,
+              "win": 4,
               "loss": 2
             },
             "recordAtPairing": {
@@ -1559,7 +1559,7 @@
             "seed": 13,
             "record": {
               "win": 3,
-              "loss": 2
+              "loss": 3
             },
             "recordAtPairing": {
               "win": 1,
@@ -1703,7 +1703,7 @@
             "id": "p_josep-oriol-elias-albajes-31219d",
             "name": "Josep Oriol Elias Albajes",
             "chesscomUsername": "iLostTheGame420",
-            "seed": 9,
+            "seed": 10,
             "record": {
               "win": 3,
               "loss": 2
@@ -1736,7 +1736,7 @@
             "id": "p_daniel-alocen-pinillos-a8390a",
             "name": "Daniel Alocen Pinillos",
             "chesscomUsername": "PerfectRiver",
-            "seed": 8,
+            "seed": 9,
             "record": {
               "win": 3,
               "loss": 3
@@ -1750,7 +1750,7 @@
             "id": "p_pedro-atares-rodriguez-44b837",
             "name": "Pedro Atarés Rodríguez",
             "chesscomUsername": "CharlesDegoulash",
-            "seed": 10,
+            "seed": 11,
             "record": {
               "win": 3,
               "loss": 2
@@ -1797,7 +1797,7 @@
             "id": "p_hector-rodriguez-vegue-bd3889",
             "name": "Héctor Rodríguez Vegue",
             "chesscomUsername": "Vegue82",
-            "seed": 22,
+            "seed": 21,
             "record": {
               "win": 2,
               "loss": 3
@@ -1828,7 +1828,7 @@
             "id": "p_raul-morchon-fuentes-3193bc",
             "name": "Raúl Morchón Fuentes",
             "chesscomUsername": "ichraxx",
-            "seed": 21,
+            "seed": 20,
             "record": {
               "win": 2,
               "loss": 3
@@ -1875,9 +1875,9 @@
             "id": "p_diego-morante-parra-32c467",
             "name": "Diego Morante Parra",
             "chesscomUsername": "diegommmmmmm",
-            "seed": 11,
+            "seed": 7,
             "record": {
-              "win": 3,
+              "win": 4,
               "loss": 2
             },
             "recordAtPairing": {
@@ -1889,7 +1889,7 @@
             "id": "p_miguel-aragon-lazcano-29de38",
             "name": "Miguel Aragón Lazcano",
             "chesscomUsername": "MlllKlll",
-            "seed": 7,
+            "seed": 8,
             "record": {
               "win": 3,
               "loss": 2
@@ -2019,7 +2019,7 @@
             "seed": 13,
             "record": {
               "win": 3,
-              "loss": 2
+              "loss": 3
             },
             "recordAtPairing": {
               "win": 1,
@@ -2030,7 +2030,7 @@
             "id": "p_lucia-valles-escudero-f202a0",
             "name": "Lucía Valles Escudero",
             "chesscomUsername": "lvallese",
-            "seed": 20,
+            "seed": 22,
             "record": {
               "win": 2,
               "loss": 3
@@ -2110,7 +2110,7 @@
             "id": "p_oscar-marin-flores-a2cc66",
             "name": "Óscar Marín Flores",
             "chesscomUsername": "oscaarmfl",
-            "seed": 31,
+            "seed": 32,
             "record": {
               "win": 0,
               "loss": 6
@@ -2263,7 +2263,7 @@
             "id": "p_adrian-alamo-castro-b9b27d",
             "name": "Adrián Álamo Castro",
             "chesscomUsername": "regis_occisor",
-            "seed": 32,
+            "seed": 30,
             "record": {
               "win": 0,
               "loss": 6
@@ -2296,7 +2296,7 @@
             "id": "p_tania-duran-vicente-cc6c24",
             "name": "Tania Durán Vicente",
             "chesscomUsername": "eskimogrrrl77",
-            "seed": 30,
+            "seed": 31,
             "record": {
               "win": 0,
               "loss": 5
@@ -2396,7 +2396,7 @@
             "id": "p_pedro-atares-rodriguez-44b837",
             "name": "Pedro Atarés Rodríguez",
             "chesscomUsername": "CharlesDegoulash",
-            "seed": 10,
+            "seed": 11,
             "record": {
               "win": 3,
               "loss": 2
@@ -2476,7 +2476,7 @@
             "id": "p_miguel-aragon-lazcano-29de38",
             "name": "Miguel Aragón Lazcano",
             "chesscomUsername": "MlllKlll",
-            "seed": 7,
+            "seed": 8,
             "record": {
               "win": 3,
               "loss": 2
@@ -2526,7 +2526,7 @@
             "seed": 13,
             "record": {
               "win": 3,
-              "loss": 2
+              "loss": 3
             },
             "recordAtPairing": {
               "win": 2,
@@ -2582,7 +2582,7 @@
             "id": "p_josep-oriol-elias-albajes-31219d",
             "name": "Josep Oriol Elias Albajes",
             "chesscomUsername": "iLostTheGame420",
-            "seed": 9,
+            "seed": 10,
             "record": {
               "win": 3,
               "loss": 2
@@ -2629,7 +2629,7 @@
             "id": "p_daniel-alocen-pinillos-a8390a",
             "name": "Daniel Alocen Pinillos",
             "chesscomUsername": "PerfectRiver",
-            "seed": 8,
+            "seed": 9,
             "record": {
               "win": 3,
               "loss": 3
@@ -2676,7 +2676,7 @@
             "id": "p_hector-rodriguez-vegue-bd3889",
             "name": "Héctor Rodríguez Vegue",
             "chesscomUsername": "Vegue82",
-            "seed": 22,
+            "seed": 21,
             "record": {
               "win": 2,
               "loss": 3
@@ -2723,9 +2723,9 @@
             "id": "p_diego-morante-parra-32c467",
             "name": "Diego Morante Parra",
             "chesscomUsername": "diegommmmmmm",
-            "seed": 11,
+            "seed": 7,
             "record": {
-              "win": 3,
+              "win": 4,
               "loss": 2
             },
             "recordAtPairing": {
@@ -2804,7 +2804,7 @@
             "id": "p_raul-morchon-fuentes-3193bc",
             "name": "Raúl Morchón Fuentes",
             "chesscomUsername": "ichraxx",
-            "seed": 21,
+            "seed": 20,
             "record": {
               "win": 2,
               "loss": 3
@@ -2851,7 +2851,7 @@
             "id": "p_lucia-valles-escudero-f202a0",
             "name": "Lucía Valles Escudero",
             "chesscomUsername": "lvallese",
-            "seed": 20,
+            "seed": 22,
             "record": {
               "win": 2,
               "loss": 3
@@ -3006,7 +3006,7 @@
             "id": "p_oscar-marin-flores-a2cc66",
             "name": "Óscar Marín Flores",
             "chesscomUsername": "oscaarmfl",
-            "seed": 31,
+            "seed": 32,
             "record": {
               "win": 0,
               "loss": 6
@@ -3053,7 +3053,7 @@
             "id": "p_tania-duran-vicente-cc6c24",
             "name": "Tania Durán Vicente",
             "chesscomUsername": "eskimogrrrl77",
-            "seed": 30,
+            "seed": 31,
             "record": {
               "win": 0,
               "loss": 5
@@ -3098,7 +3098,7 @@
             "id": "p_adrian-alamo-castro-b9b27d",
             "name": "Adrián Álamo Castro",
             "chesscomUsername": "regis_occisor",
-            "seed": 32,
+            "seed": 30,
             "record": {
               "win": 0,
               "loss": 6
@@ -3229,7 +3229,7 @@
             "id": "p_josep-oriol-elias-albajes-31219d",
             "name": "Josep Oriol Elias Albajes",
             "chesscomUsername": "iLostTheGame420",
-            "seed": 9,
+            "seed": 10,
             "record": {
               "win": 3,
               "loss": 2
@@ -3262,7 +3262,7 @@
             "id": "p_miguel-aragon-lazcano-29de38",
             "name": "Miguel Aragón Lazcano",
             "chesscomUsername": "MlllKlll",
-            "seed": 7,
+            "seed": 8,
             "record": {
               "win": 3,
               "loss": 2
@@ -3309,7 +3309,7 @@
             "id": "p_daniel-alocen-pinillos-a8390a",
             "name": "Daniel Alocen Pinillos",
             "chesscomUsername": "PerfectRiver",
-            "seed": 8,
+            "seed": 9,
             "record": {
               "win": 3,
               "loss": 3
@@ -3356,7 +3356,7 @@
             "id": "p_pedro-atares-rodriguez-44b837",
             "name": "Pedro Atarés Rodríguez",
             "chesscomUsername": "CharlesDegoulash",
-            "seed": 10,
+            "seed": 11,
             "record": {
               "win": 3,
               "loss": 2
@@ -3370,7 +3370,7 @@
             "id": "p_lucia-valles-escudero-f202a0",
             "name": "Lucía Valles Escudero",
             "chesscomUsername": "lvallese",
-            "seed": 20,
+            "seed": 22,
             "record": {
               "win": 2,
               "loss": 3
@@ -3418,7 +3418,7 @@
             "seed": 13,
             "record": {
               "win": 3,
-              "loss": 2
+              "loss": 3
             },
             "recordAtPairing": {
               "win": 2,
@@ -3448,7 +3448,7 @@
             "id": "p_hector-rodriguez-vegue-bd3889",
             "name": "Héctor Rodríguez Vegue",
             "chesscomUsername": "Vegue82",
-            "seed": 22,
+            "seed": 21,
             "record": {
               "win": 2,
               "loss": 3
@@ -3462,9 +3462,9 @@
             "id": "p_diego-morante-parra-32c467",
             "name": "Diego Morante Parra",
             "chesscomUsername": "diegommmmmmm",
-            "seed": 11,
+            "seed": 7,
             "record": {
-              "win": 3,
+              "win": 4,
               "loss": 2
             },
             "recordAtPairing": {
@@ -3818,7 +3818,7 @@
             "id": "p_adrian-alamo-castro-b9b27d",
             "name": "Adrián Álamo Castro",
             "chesscomUsername": "regis_occisor",
-            "seed": 32,
+            "seed": 30,
             "record": {
               "win": 0,
               "loss": 6
@@ -3832,7 +3832,7 @@
             "id": "p_tania-duran-vicente-cc6c24",
             "name": "Tania Durán Vicente",
             "chesscomUsername": "eskimogrrrl77",
-            "seed": 30,
+            "seed": 31,
             "record": {
               "win": 0,
               "loss": 5
@@ -3877,7 +3877,7 @@
             "id": "p_oscar-marin-flores-a2cc66",
             "name": "Óscar Marín Flores",
             "chesscomUsername": "oscaarmfl",
-            "seed": 31,
+            "seed": 32,
             "record": {
               "win": 0,
               "loss": 6
@@ -3908,7 +3908,7 @@
             "id": "p_raul-morchon-fuentes-3193bc",
             "name": "Raúl Morchón Fuentes",
             "chesscomUsername": "ichraxx",
-            "seed": 21,
+            "seed": 20,
             "record": {
               "win": 2,
               "loss": 3
@@ -4085,7 +4085,7 @@
             "seed": 13,
             "record": {
               "win": 3,
-              "loss": 2
+              "loss": 3
             },
             "recordAtPairing": {
               "win": 3,
@@ -4096,9 +4096,9 @@
             "id": "p_diego-morante-parra-32c467",
             "name": "Diego Morante Parra",
             "chesscomUsername": "diegommmmmmm",
-            "seed": 11,
+            "seed": 7,
             "record": {
-              "win": 3,
+              "win": 4,
               "loss": 2
             },
             "recordAtPairing": {
@@ -4108,10 +4108,16 @@
           },
           "bye": false,
           "assigned": null,
-          "status": "pending",
-          "score": null,
-          "winner": null,
-          "games": null,
+          "status": "complete",
+          "score": {
+            "p1": 0,
+            "p2": 1,
+            "draws": 0
+          },
+          "winner": "p2",
+          "games": [
+            "p2"
+          ],
           "manual": null,
           "coinToss": false,
           "reorganized": false
@@ -4123,7 +4129,7 @@
             "id": "p_daniel-alocen-pinillos-a8390a",
             "name": "Daniel Alocen Pinillos",
             "chesscomUsername": "PerfectRiver",
-            "seed": 8,
+            "seed": 9,
             "record": {
               "win": 3,
               "loss": 3
@@ -4170,7 +4176,7 @@
             "id": "p_miguel-aragon-lazcano-29de38",
             "name": "Miguel Aragón Lazcano",
             "chesscomUsername": "MlllKlll",
-            "seed": 7,
+            "seed": 8,
             "record": {
               "win": 3,
               "loss": 2
@@ -4184,7 +4190,7 @@
             "id": "p_josep-oriol-elias-albajes-31219d",
             "name": "Josep Oriol Elias Albajes",
             "chesscomUsername": "iLostTheGame420",
-            "seed": 9,
+            "seed": 10,
             "record": {
               "win": 3,
               "loss": 2
@@ -4225,7 +4231,7 @@
             "id": "p_pedro-atares-rodriguez-44b837",
             "name": "Pedro Atarés Rodríguez",
             "chesscomUsername": "CharlesDegoulash",
-            "seed": 10,
+            "seed": 11,
             "record": {
               "win": 3,
               "loss": 2
@@ -4266,7 +4272,7 @@
             "id": "p_lucia-valles-escudero-f202a0",
             "name": "Lucía Valles Escudero",
             "chesscomUsername": "lvallese",
-            "seed": 20,
+            "seed": 22,
             "record": {
               "win": 2,
               "loss": 3
@@ -4334,7 +4340,7 @@
             "id": "p_raul-morchon-fuentes-3193bc",
             "name": "Raúl Morchón Fuentes",
             "chesscomUsername": "ichraxx",
-            "seed": 21,
+            "seed": 20,
             "record": {
               "win": 2,
               "loss": 3
@@ -4389,7 +4395,7 @@
             "id": "p_hector-rodriguez-vegue-bd3889",
             "name": "Héctor Rodríguez Vegue",
             "chesscomUsername": "Vegue82",
-            "seed": 22,
+            "seed": 21,
             "record": {
               "win": 2,
               "loss": 3
@@ -4518,7 +4524,7 @@
             "id": "p_adrian-alamo-castro-b9b27d",
             "name": "Adrián Álamo Castro",
             "chesscomUsername": "regis_occisor",
-            "seed": 32,
+            "seed": 30,
             "record": {
               "win": 0,
               "loss": 6
@@ -4565,7 +4571,7 @@
             "id": "p_oscar-marin-flores-a2cc66",
             "name": "Óscar Marín Flores",
             "chesscomUsername": "oscaarmfl",
-            "seed": 31,
+            "seed": 32,
             "record": {
               "win": 0,
               "loss": 6
@@ -4598,7 +4604,7 @@
             "id": "p_tania-duran-vicente-cc6c24",
             "name": "Tania Durán Vicente",
             "chesscomUsername": "eskimogrrrl77",
-            "seed": 30,
+            "seed": 31,
             "record": {
               "win": 0,
               "loss": 5
