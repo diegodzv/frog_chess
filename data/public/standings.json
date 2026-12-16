@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:01:44.747Z",
+  "updatedAt": "2026-12-16T11:15:28.079Z",
   "phase": "stage-one",
   "round": 6,
   "cutoff": 16,
@@ -43,7 +43,7 @@
       },
       "byes": 0,
       "resistance": 0.5444,
-      "opponentsResistance": 0.5611,
+      "opponentsResistance": 0.5678,
       "qualified": true,
       "dropped": false,
       "outcome": null
@@ -64,7 +64,7 @@
         "draw": 0
       },
       "byes": 0,
-      "resistance": 0.52,
+      "resistance": 0.56,
       "opponentsResistance": 0.5807,
       "qualified": true,
       "dropped": false,
@@ -87,7 +87,7 @@
       },
       "byes": 0,
       "resistance": 0.75,
-      "opponentsResistance": 0.5028,
+      "opponentsResistance": 0.5094,
       "qualified": true,
       "dropped": false,
       "outcome": null
@@ -131,7 +131,7 @@
       },
       "byes": 0,
       "resistance": 0.4722,
-      "opponentsResistance": 0.5248,
+      "opponentsResistance": 0.5304,
       "qualified": true,
       "dropped": false,
       "outcome": null
@@ -153,7 +153,7 @@
       },
       "byes": 0,
       "resistance": 0.4722,
-      "opponentsResistance": 0.5007,
+      "opponentsResistance": 0.5063,
       "qualified": true,
       "dropped": false,
       "outcome": null
@@ -197,7 +197,7 @@
       },
       "byes": 0,
       "resistance": 0.5933,
-      "opponentsResistance": 0.4591,
+      "opponentsResistance": 0.4738,
       "qualified": true,
       "dropped": false,
       "outcome": null
@@ -241,7 +241,7 @@
       },
       "byes": 0,
       "resistance": 0.3667,
-      "opponentsResistance": 0.5093,
+      "opponentsResistance": 0.516,
       "qualified": true,
       "dropped": false,
       "outcome": null
@@ -262,8 +262,8 @@
         "draw": 0
       },
       "byes": 0,
-      "resistance": 0.2133,
-      "opponentsResistance": 0.3964,
+      "resistance": 0.2533,
+      "opponentsResistance": 0.4031,
       "qualified": true,
       "dropped": false,
       "outcome": null
@@ -285,7 +285,7 @@
       },
       "byes": 0,
       "resistance": 0.6222,
-      "opponentsResistance": 0.432,
+      "opponentsResistance": 0.452,
       "qualified": true,
       "dropped": false,
       "outcome": null
@@ -373,7 +373,7 @@
       },
       "byes": 0,
       "resistance": 0.5667,
-      "opponentsResistance": 0.4704,
+      "opponentsResistance": 0.4784,
       "qualified": false,
       "dropped": false,
       "outcome": null
@@ -505,7 +505,7 @@
       },
       "byes": 0,
       "resistance": 0.4467,
-      "opponentsResistance": 0.4376,
+      "opponentsResistance": 0.4456,
       "qualified": false,
       "dropped": false,
       "outcome": null
@@ -526,7 +526,7 @@
         "draw": 0
       },
       "byes": 0,
-      "resistance": 0.3267,
+      "resistance": 0.3667,
       "opponentsResistance": 0.4644,
       "qualified": false,
       "dropped": false,
@@ -549,7 +549,7 @@
       },
       "byes": 0,
       "resistance": 0.3,
-      "opponentsResistance": 0.3353,
+      "opponentsResistance": 0.35,
       "qualified": false,
       "dropped": false,
       "outcome": null
@@ -571,7 +571,7 @@
       },
       "byes": 1,
       "resistance": 0.32,
-      "opponentsResistance": 0.4089,
+      "opponentsResistance": 0.4156,
       "qualified": false,
       "dropped": false,
       "outcome": null
@@ -593,13 +593,35 @@
       },
       "byes": 1,
       "resistance": 0.2933,
-      "opponentsResistance": 0.3193,
+      "opponentsResistance": 0.3273,
       "qualified": false,
       "dropped": false,
       "outcome": null
     },
     {
       "rank": 28,
+      "playerId": "p_tania-duran-vicente-cc6c24",
+      "name": "Tania Durán Vicente",
+      "chesscomUsername": "eskimogrrrl77",
+      "points": 1,
+      "record": {
+        "win": 1,
+        "loss": 4
+      },
+      "games": {
+        "win": 1,
+        "loss": 4,
+        "draw": 0
+      },
+      "byes": 0,
+      "resistance": 0.3933,
+      "opponentsResistance": 0.3838,
+      "qualified": false,
+      "dropped": false,
+      "outcome": null
+    },
+    {
+      "rank": 29,
       "playerId": "p_isabel-garcia-bergers-d56cf3",
       "name": "Isabel García Bergers",
       "chesscomUsername": "igarciab11",
@@ -615,13 +637,13 @@
       },
       "byes": 0,
       "resistance": 0.3833,
-      "opponentsResistance": 0.3776,
+      "opponentsResistance": 0.3831,
       "qualified": false,
       "dropped": false,
       "outcome": null
     },
     {
-      "rank": 29,
+      "rank": 30,
       "playerId": "p_emilio-garcia-quintana-935a82",
       "name": "Emilio García Quintana",
       "chesscomUsername": "emiliogq",
@@ -636,30 +658,8 @@
         "draw": 0
       },
       "byes": 0,
-      "resistance": 0.3389,
-      "opponentsResistance": 0.3972,
-      "qualified": false,
-      "dropped": false,
-      "outcome": null
-    },
-    {
-      "rank": 30,
-      "playerId": "p_tania-duran-vicente-cc6c24",
-      "name": "Tania Durán Vicente",
-      "chesscomUsername": "eskimogrrrl77",
-      "points": 0,
-      "record": {
-        "win": 0,
-        "loss": 5
-      },
-      "games": {
-        "win": 0,
-        "loss": 5,
-        "draw": 0
-      },
-      "byes": 0,
-      "resistance": 0.3933,
-      "opponentsResistance": 0.3464,
+      "resistance": 0.3722,
+      "opponentsResistance": 0.4039,
       "qualified": false,
       "dropped": false,
       "outcome": null
@@ -681,7 +681,7 @@
       },
       "byes": 0,
       "resistance": 0.2133,
-      "opponentsResistance": 0.3509,
+      "opponentsResistance": 0.3576,
       "qualified": false,
       "dropped": false,
       "outcome": null
@@ -702,7 +702,7 @@
         "draw": 0
       },
       "byes": 0,
-      "resistance": 0.3333,
+      "resistance": 0.3667,
       "opponentsResistance": 0.3443,
       "qualified": false,
       "dropped": false,
@@ -725,7 +725,7 @@
       },
       "byes": 0,
       "resistance": 0.3278,
-      "opponentsResistance": 0.3637,
+      "opponentsResistance": 0.3759,
       "qualified": false,
       "dropped": false,
       "outcome": null

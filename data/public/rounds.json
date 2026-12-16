@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:01:44.747Z",
+  "updatedAt": "2026-12-16T11:15:28.079Z",
   "phase": "stage-one",
   "currentRound": 6,
   "rounds": [
@@ -80,10 +80,10 @@
             "id": "p_tania-duran-vicente-cc6c24",
             "name": "Tania Durán Vicente",
             "chesscomUsername": "eskimogrrrl77",
-            "seed": 31,
+            "seed": 30,
             "record": {
-              "win": 0,
-              "loss": 5
+              "win": 1,
+              "loss": 4
             },
             "recordAtPairing": {
               "win": 0,
@@ -407,7 +407,7 @@
             "id": "p_adrian-alamo-castro-b9b27d",
             "name": "Adrián Álamo Castro",
             "chesscomUsername": "regis_occisor",
-            "seed": 30,
+            "seed": 31,
             "record": {
               "win": 0,
               "loss": 6
@@ -1278,10 +1278,10 @@
             "id": "p_tania-duran-vicente-cc6c24",
             "name": "Tania Durán Vicente",
             "chesscomUsername": "eskimogrrrl77",
-            "seed": 31,
+            "seed": 30,
             "record": {
-              "win": 0,
-              "loss": 5
+              "win": 1,
+              "loss": 4
             },
             "recordAtPairing": {
               "win": 0,
@@ -1417,7 +1417,7 @@
             "id": "p_adrian-alamo-castro-b9b27d",
             "name": "Adrián Álamo Castro",
             "chesscomUsername": "regis_occisor",
-            "seed": 30,
+            "seed": 31,
             "record": {
               "win": 0,
               "loss": 6
@@ -2263,7 +2263,7 @@
             "id": "p_adrian-alamo-castro-b9b27d",
             "name": "Adrián Álamo Castro",
             "chesscomUsername": "regis_occisor",
-            "seed": 30,
+            "seed": 31,
             "record": {
               "win": 0,
               "loss": 6
@@ -2296,10 +2296,10 @@
             "id": "p_tania-duran-vicente-cc6c24",
             "name": "Tania Durán Vicente",
             "chesscomUsername": "eskimogrrrl77",
-            "seed": 31,
+            "seed": 30,
             "record": {
-              "win": 0,
-              "loss": 5
+              "win": 1,
+              "loss": 4
             },
             "recordAtPairing": {
               "win": 0,
@@ -3053,10 +3053,10 @@
             "id": "p_tania-duran-vicente-cc6c24",
             "name": "Tania Durán Vicente",
             "chesscomUsername": "eskimogrrrl77",
-            "seed": 31,
+            "seed": 30,
             "record": {
-              "win": 0,
-              "loss": 5
+              "win": 1,
+              "loss": 4
             },
             "recordAtPairing": {
               "win": 0,
@@ -3098,7 +3098,7 @@
             "id": "p_adrian-alamo-castro-b9b27d",
             "name": "Adrián Álamo Castro",
             "chesscomUsername": "regis_occisor",
-            "seed": 30,
+            "seed": 31,
             "record": {
               "win": 0,
               "loss": 6
@@ -3818,7 +3818,7 @@
             "id": "p_adrian-alamo-castro-b9b27d",
             "name": "Adrián Álamo Castro",
             "chesscomUsername": "regis_occisor",
-            "seed": 30,
+            "seed": 31,
             "record": {
               "win": 0,
               "loss": 6
@@ -3832,10 +3832,10 @@
             "id": "p_tania-duran-vicente-cc6c24",
             "name": "Tania Durán Vicente",
             "chesscomUsername": "eskimogrrrl77",
-            "seed": 31,
+            "seed": 30,
             "record": {
-              "win": 0,
-              "loss": 5
+              "win": 1,
+              "loss": 4
             },
             "recordAtPairing": {
               "win": 0,
@@ -3847,12 +3847,14 @@
           "status": "complete",
           "score": {
             "p1": 0,
-            "p2": 0,
+            "p2": 1,
             "draws": 0
           },
-          "winner": null,
-          "games": null,
-          "manual": "double",
+          "winner": "p2",
+          "games": [
+            "p2"
+          ],
+          "manual": null,
           "coinToss": false,
           "reorganized": false
         },
@@ -4524,7 +4526,7 @@
             "id": "p_adrian-alamo-castro-b9b27d",
             "name": "Adrián Álamo Castro",
             "chesscomUsername": "regis_occisor",
-            "seed": 30,
+            "seed": 31,
             "record": {
               "win": 0,
               "loss": 6
@@ -4551,8 +4553,49 @@
           "reorganized": false
         },
         {
-          "matchId": "5e901068-3b1d-476a-8d12-be5663374688",
+          "matchId": "fecc40c7-653b-46a7-8d14-1cc3cc668ab8",
           "table": 15,
+          "player1": {
+            "id": "p_tania-duran-vicente-cc6c24",
+            "name": "Tania Durán Vicente",
+            "chesscomUsername": "eskimogrrrl77",
+            "seed": 30,
+            "record": {
+              "win": 1,
+              "loss": 4
+            },
+            "recordAtPairing": {
+              "win": 1,
+              "loss": 4
+            }
+          },
+          "player2": {
+            "id": "p_erik-nogues-lavin-8b1828",
+            "name": "Erik Nogués Lavín",
+            "chesscomUsername": "E-Kasiparov",
+            "seed": 33,
+            "record": {
+              "win": 0,
+              "loss": 5
+            },
+            "recordAtPairing": {
+              "win": 0,
+              "loss": 5
+            }
+          },
+          "bye": false,
+          "assigned": null,
+          "status": "pending",
+          "score": null,
+          "winner": null,
+          "games": null,
+          "manual": null,
+          "coinToss": false,
+          "reorganized": false
+        },
+        {
+          "matchId": "5e901068-3b1d-476a-8d12-be5663374688",
+          "table": 16,
           "player1": {
             "id": "p_emilio-garcia-quintana-935a82",
             "name": "Emilio García Quintana",
@@ -4593,47 +4636,6 @@
           "games": [
             "p1"
           ],
-          "manual": null,
-          "coinToss": false,
-          "reorganized": false
-        },
-        {
-          "matchId": "fecc40c7-653b-46a7-8d14-1cc3cc668ab8",
-          "table": 16,
-          "player1": {
-            "id": "p_tania-duran-vicente-cc6c24",
-            "name": "Tania Durán Vicente",
-            "chesscomUsername": "eskimogrrrl77",
-            "seed": 31,
-            "record": {
-              "win": 0,
-              "loss": 5
-            },
-            "recordAtPairing": {
-              "win": 0,
-              "loss": 5
-            }
-          },
-          "player2": {
-            "id": "p_erik-nogues-lavin-8b1828",
-            "name": "Erik Nogués Lavín",
-            "chesscomUsername": "E-Kasiparov",
-            "seed": 33,
-            "record": {
-              "win": 0,
-              "loss": 5
-            },
-            "recordAtPairing": {
-              "win": 0,
-              "loss": 5
-            }
-          },
-          "bye": false,
-          "assigned": null,
-          "status": "pending",
-          "score": null,
-          "winner": null,
-          "games": null,
           "manual": null,
           "coinToss": false,
           "reorganized": false
