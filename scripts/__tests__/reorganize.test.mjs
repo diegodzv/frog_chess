@@ -4,7 +4,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { startTournament, advance } from '../lib/tournamentFlow.mjs';
-import { getUnresolvedMatches, applyResult, applyDoubleForfeit, reorganizePairings, saveEngineTournament } from '../lib/tournamentEngine.mjs';
+import { getUnresolvedMatches, applyResult, applyDoubleForfeit, reorganizePairings, saveEngineTournament, correctSwissResult } from '../lib/tournamentEngine.mjs';
 import { derivePublicData } from '../build-public-data.mjs';
 
 const config = {
@@ -90,4 +90,22 @@ test('reorganizePairings refuses rematches, players outside the games and incomp
   assert.throws(() => reorganizePairings(engine, 2, [[a, c], [b, b]]), /solo puede aparecer/);
   // Nothing changed.
   assert.deepEqual([g1.player1.id, g1.player2.id, g2.player1.id, g2.player2.id], [a, b, c, d]);
+});
+
+test('correctSwissResult turns a closed double forfeit into a win and keeps later pairings', () => {
+  const { engine, tournament } = roundTwo();
+  const [g1] = getUnresolvedMatches(engine, 2);
+  applyDoubleForfeit(engine, g1);
+  for (const m of getUnresolvedMatches(engine, 2)) applyResult(engine, m.id, 'player1_win');
+  advance({ engine, tournament, overrides: { overrides: [] }, now: '2026-11-23T08:00:00.000Z' });
+  const round3 = engine.getMatches().filter((m) => m.round === 3).map((m) => [m.player1.id, m.player2.id]);
+
+  correctSwissResult(engine, g1.id, { p1Wins: 0, p2Wins: 1 }, { games: ['p2'], meta: { source: 'chesscom' } });
+  const match = engine.getMatches().find((m) => m.id === g1.id);
+  assert.equal(match.meta.forfeit, undefined);
+  assert.deepEqual([match.player1.win, match.player2.win], [0, 1]);
+  const won = engine.getPlayer(g1.player2.id).getMatches().find((m) => m.id === g1.id);
+  assert.deepEqual([won.win, won.loss], [1, 0]);
+  assert.deepEqual(engine.getMatches().filter((m) => m.round === 3).map((m) => [m.player1.id, m.player2.id]), round3);
+  assert.throws(() => correctSwissResult(engine, g1.id, { p1Wins: 1, p2Wins: 1 }), /no admite empate/);
 });

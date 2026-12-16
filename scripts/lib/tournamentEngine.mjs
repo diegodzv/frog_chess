@@ -245,6 +245,28 @@ export function applyDoubleForfeit(tournament, match, opts = {}) {
 }
 
 /**
+ * Replaces the result of a swiss pairing of a round already closed (e.g. a game played before the deadline that
+ * chess.com had not published yet when the round was closed). Written directly, as applyDoubleForfeit does, since
+ * the library only records results of active matches; the manual-result marks of the old result are dropped.
+ * Later rounds keep their pairings; points and resistance follow from the new record.
+ */
+export function correctSwissResult(tournament, matchId, { p1Wins, p2Wins }, { games, meta } = {}) {
+  const match = tournament.getMatch(matchId);
+  const { bestOf, phase } = getRoundInfo(tournament, match.round);
+  if (phase !== 'stage-one' || match.bye) throw new Error('Solo se pueden corregir partidas de la fase suiza.');
+  const need = winsNeeded(bestOf);
+  if (Math.max(p1Wins, p2Wins) !== need || p1Wins === p2Wins) {
+    throw new Error(`Una serie al mejor de ${bestOf} se gana con ${need} victorias y no admite empate (recibido ${p1Wins}-${p2Wins}).`);
+  }
+  const p1 = { win: p1Wins, loss: p2Wins, draw: 0 };
+  const p2 = { win: p2Wins, loss: p1Wins, draw: 0 };
+  for (const key of ['forfeit', 'source', 'outcome', 'reason', 'coinToss', 'games', 'chesscomGames']) delete match.meta[key];
+  match.set({ active: false, player1: p1, player2: p2, meta: { ...meta, ...(games ? { games } : {}), corrected: true } });
+  tournament.getPlayer(match.player1.id).updateMatch(match.id, p1);
+  tournament.getPlayer(match.player2.id).updateMatch(match.id, p2);
+}
+
+/**
  * Two players who join once the swiss stage has started catch up by playing each other once for every round
  * already opened (`rounds`, e.g. [1, 2]): the matches are added to those rounds, so their records and points
  * count as if they had played them, and from the next round they are paired normally (never against each other

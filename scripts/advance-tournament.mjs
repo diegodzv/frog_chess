@@ -1,10 +1,11 @@
 #!/usr/bin/env node
 // Run by .github/workflows/advance-round.yml, triggered manually by an
 // organizer via workflow_dispatch. Actions: check-players | start-tournament | apply-overrides | rebuild-public-data | set-cutoff |
-// set-series | set-username | manual-result | reorganize | next-round | force-next-round.
+// set-series | set-username | manual-result | reorganize | correct-result | next-round | force-next-round.
 // The tournament logic lives in lib/tournamentFlow.mjs; this script only does I/O.
 
-import { loadEngineTournament, saveEngineTournament, setPlayoffCutoff, setEliminationSeries, setPlayerUsername, reorganizePairings } from './lib/tournamentEngine.mjs';
+import { loadEngineTournament, saveEngineTournament, setPlayoffCutoff, setEliminationSeries, setPlayerUsername, reorganizePairings, correctSwissResult, getRoundInfo } from './lib/tournamentEngine.mjs';
+import { findSeriesForPairing } from './lib/resultMatcher.mjs';
 import { startTournament, advance, applyPendingOverrides } from './lib/tournamentFlow.mjs';
 import { readJson, writeJson } from './lib/repoData.mjs';
 import { commitAndPush } from './lib/commitAndPush.mjs';
@@ -253,6 +254,47 @@ async function reorganize() {
   console.log(`Ronda ${tournament.currentRound} reorganizada: ${names}.`);
 }
 
+/**
+ * correct-result: ROUND=<n> PLAYER_A=<user> PLAYER_B=<user> looks for the pair's game on chess.com within that swiss
+ * round's window and, if it decides the pairing, replaces the recorded result (e.g. a double forfeit entered when
+ * closing the round, before chess.com had published a game played just before the deadline). Later pairings stay.
+ */
+async function correctResult() {
+  const round = Number(getFlag('round') ?? process.env.ROUND);
+  const users = [process.env.PLAYER_A, process.env.PLAYER_B].map((u) => String(u ?? '').trim().replace(/^@/, '').toLowerCase());
+  if (!round || users.some((u) => !u)) throw new Error('Uso: ROUND=<n> PLAYER_A=<usuario> PLAYER_B=<usuario>');
+  const tournament = await readJson('tournament.json');
+  const roundInfo = tournament.rounds.find((r) => r.number === round);
+  if (!roundInfo) throw new Error(`No hay ninguna ronda ${round}.`);
+  const engine = loadEngineTournament(await readJson('engine-state.json'));
+  const username = (id) => engine.getPlayer(id).getMeta().chesscomUsername;
+  const match = engine.getMatches().find(
+    (m) => m.round === round && !m.bye && m.player2.id && [username(m.player1.id), username(m.player2.id)].map((u) => u.toLowerCase()).sort().join() === [...users].sort().join()
+  );
+  if (!match) throw new Error(`No hay ninguna partida de la ronda ${round} entre "${users[0]}" y "${users[1]}".`);
+  const usedUrls = new Set(engine.getMatches().filter((m) => m !== match).flatMap((m) => (m.meta?.chesscomGames ?? []).map((g) => g.url)));
+  const result = await findSeriesForPairing({
+    usernameA: username(match.player1.id),
+    usernameB: username(match.player2.id),
+    bestOf: getRoundInfo(engine, round).bestOf,
+    timeClass: tournament.timeClass,
+    timeControl: tournament.timeControl ? [tournament.timeControl, ...(roundInfo.extraTimeControls ?? [])] : null,
+    rules: tournament.rules,
+    requireRated: tournament.requireRated,
+    windowStart: roundInfo.startedAt,
+    windowEnd: roundInfo.endedAt,
+    excludeUrls: usedUrls
+  });
+  if (result.status !== 'complete') throw new Error(`chess.com no tiene una partida que decida ${users[0]} - ${users[1]} en la ventana de la ronda ${round} (${result.status}).`);
+  const sequence = result.games.map((g) => g.result);
+  correctSwissResult(engine, match.id, result.score, { games: sequence, meta: { source: 'chesscom', chesscomGames: result.games } });
+  await writeJson('engine-state.json', saveEngineTournament(engine));
+  await buildPublicData();
+  const winner = engine.getPlayer(result.score.p1Wins > result.score.p2Wins ? match.player1.id : match.player2.id).getName();
+  commitAndPush(`torneo: corregido un resultado de la ronda ${round} (gana ${winner}, partida de chess.com)`);
+  console.log(`Ronda ${round}: ${username(match.player1.id)} - ${username(match.player2.id)} ${result.score.p1Wins}-${result.score.p2Wins}, gana ${winner}.`);
+}
+
 async function next(force) {
   const engine = loadEngineTournament(await readJson('engine-state.json'));
   const result = advance({
@@ -285,9 +327,10 @@ async function main() {
   if (action === 'set-username') return setUsername();
   if (action === 'manual-result') return manualResult();
   if (action === 'reorganize') return reorganize();
+  if (action === 'correct-result') return correctResult();
   if (action === 'next-round') return next(false);
   if (action === 'force-next-round') return next(true);
-  throw new Error(`Acción desconocida: "${action}". Usa check-players | start-tournament | apply-overrides | rebuild-public-data | set-cutoff | set-series | set-username | manual-result | reorganize | next-round | force-next-round.`);
+  throw new Error(`Acción desconocida: "${action}". Usa check-players | start-tournament | apply-overrides | rebuild-public-data | set-cutoff | set-series | set-username | manual-result | reorganize | correct-result | next-round | force-next-round.`);
 }
 
 await main();
