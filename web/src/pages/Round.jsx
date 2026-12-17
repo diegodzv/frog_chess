@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Nav } from '../components/Nav.jsx';
 import { StatusBadge } from '../components/StatusBadge.jsx';
 import { useJson } from '../hooks/useJson.js';
+import { useUpdatedAt } from '../hooks/useUpdatedAt.js';
 import { dataUrl } from '../dataset.js';
 import { formatDate, formatDateTime, roundEndDate } from '../components/format.js';
 
@@ -86,6 +87,7 @@ function Pairing({ pairing }) {
 
 export function Round() {
   const { data, error } = useJson(dataUrl('rounds.json'));
+  const updatedAt = useUpdatedAt(data?.updatedAt);
   const [selected, setSelected] = useState(() => Number(new URLSearchParams(window.location.search).get('round')) || null);
 
   const rounds = data?.rounds ?? [];
@@ -101,7 +103,7 @@ export function Round() {
     <div className="page wide">
       <Nav current="round" />
       <h1>Rondas</h1>
-      {data?.updatedAt && <p className="meta-line">Actualizado a {formatDateTime(data.updatedAt)}</p>}
+      {updatedAt && <p className="meta-line">Actualizado a {formatDateTime(updatedAt)}</p>}
 
       {error && <p className="empty-state">No se pudieron cargar los datos.</p>}
       {data && rounds.length === 0 && <p className="empty-state">No hay una ronda activa todavía.</p>}

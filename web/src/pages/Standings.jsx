@@ -1,5 +1,6 @@
 import { Nav } from '../components/Nav.jsx';
 import { useJson } from '../hooks/useJson.js';
+import { useUpdatedAt } from '../hooks/useUpdatedAt.js';
 import { dataUrl } from '../dataset.js';
 import { PHASE_LABELS, formatDateTime, playerLink } from '../components/format.js';
 
@@ -77,6 +78,7 @@ function FinalStandings({ final }) {
 export function Standings() {
   const { data: standings, error } = useJson(dataUrl('standings.json'));
   const { data: meta } = useJson(dataUrl('meta.json'));
+  const updatedAt = useUpdatedAt(standings?.updatedAt);
 
   const rows = standings?.rows ?? [];
   const provisional = standings?.phase === 'stage-one';
@@ -91,7 +93,7 @@ export function Standings() {
         {meta
           ? `${PHASE_LABELS[meta.phase] ?? meta.phase}${meta.currentRoundLabel ? ` · ${meta.currentRoundLabel}` : ''}`
           : 'Cargando...'}
-        {standings?.updatedAt ? ` · Actualizado a ${formatDateTime(standings.updatedAt)}` : ''}
+        {updatedAt ? ` · Actualizado a ${formatDateTime(updatedAt)}` : ''}
       </p>
 
       {meta?.champion && (

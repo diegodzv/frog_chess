@@ -1,5 +1,6 @@
 import { Nav } from '../components/Nav.jsx';
 import { useJson } from '../hooks/useJson.js';
+import { useUpdatedAt } from '../hooks/useUpdatedAt.js';
 import { dataUrl } from '../dataset.js';
 import { formatDateTime, formatDuration } from '../components/format.js';
 
@@ -75,13 +76,14 @@ function StatCard({ card, rows = [] }) {
 
 export function Stats() {
   const { data, error } = useJson(dataUrl('stats.json'));
+  const updatedAt = useUpdatedAt(data?.updatedAt);
 
   return (
     <div className="page wide">
       <Nav current="stats" />
       <h1>Estadísticas</h1>
       <p className="meta-line">
-        {data ? (data.updatedAt ? `Actualizado a ${formatDateTime(data.updatedAt)}` : '') : 'Cargando...'}
+        {data ? (updatedAt ? `Actualizado a ${formatDateTime(updatedAt)}` : '') : 'Cargando...'}
       </p>
       {error && <p className="empty-state">No se pudieron cargar los datos.</p>}
       {data && (
