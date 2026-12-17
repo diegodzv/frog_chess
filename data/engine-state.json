@@ -4131,12 +4131,35 @@
       "round": 6
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "56f2f442-6d0d-416a-9add-287461175308",
       "loss": false,
       "match": 10,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-17T13:21:14.000Z",
+            "material": {
+              "black": 5,
+              "white": 24
+            },
+            "moves": 29,
+            "p1Color": "white",
+            "result": "p1",
+            "termination": "timeout",
+            "timeUsed": {
+              "black": 590,
+              "white": 411
+            },
+            "url": "https://www.chess.com/game/live/189927114292"
+          }
+        ],
+        "games": [
+          "p1"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -4145,12 +4168,12 @@
         "draw": 0,
         "id": "p_antonio-manuel-martin-garcia-c24f9d",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "player2": {
         "draw": 0,
         "id": "p_lucia-valles-escudero-f202a0",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 6
@@ -5745,7 +5768,7 @@
           "opponent": "p_lucia-valles-escudero-f202a0",
           "pairUpDown": true,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -6533,7 +6556,7 @@
           "bye": false,
           "draw": 0,
           "id": "56f2f442-6d0d-416a-9add-287461175308",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_antonio-manuel-martin-garcia-c24f9d",
           "pairUpDown": true,
           "seating": null,
