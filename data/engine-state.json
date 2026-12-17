@@ -4279,12 +4279,35 @@
       "round": 6
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "d456b71e-c0e9-4d0d-b857-0f64ffddaf3b",
       "loss": false,
       "match": 15,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-17T10:38:02.000Z",
+            "material": {
+              "black": 13,
+              "white": 2
+            },
+            "moves": 47,
+            "p1Color": "white",
+            "result": "p2",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 416,
+              "white": 461
+            },
+            "url": "https://www.chess.com/game/live/189914546018"
+          }
+        ],
+        "games": [
+          "p2"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -4292,14 +4315,14 @@
       "player1": {
         "draw": 0,
         "id": "p_jose-luis-gomez-anton-3f5575",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_pedro-atares-rodriguez-44b837",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "round": 6
     },
@@ -5574,7 +5597,7 @@
           "bye": false,
           "draw": 0,
           "id": "d456b71e-c0e9-4d0d-b857-0f64ffddaf3b",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_pedro-atares-rodriguez-44b837",
           "pairUpDown": false,
           "seating": null,
@@ -6082,7 +6105,7 @@
           "opponent": "p_jose-luis-gomez-anton-3f5575",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {

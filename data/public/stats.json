@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T14:39:40.147Z",
+  "updatedAt": "2026-12-17T10:44:05.754Z",
   "phase": "stage-one",
-  "gamesAnalyzed": 74,
+  "gamesAnalyzed": 75,
   "minMovesForRecords": 5,
   "fastestByMoves": [
     {
@@ -35,7 +35,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 6
+        "seed": 7
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -102,7 +102,7 @@
         "id": "p_daniel-alocen-pinillos-a8390a",
         "name": "Daniel Alocen Pinillos",
         "chesscomUsername": "PerfectRiver",
-        "seed": 9
+        "seed": 10
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -128,7 +128,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 6
+        "seed": 7
       },
       "round": 6,
       "roundLabel": "Ronda 6",
@@ -195,7 +195,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 6
+        "seed": 7
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -221,7 +221,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 6
+        "seed": 7
       },
       "round": 6,
       "roundLabel": "Ronda 6",
@@ -285,7 +285,7 @@
         "id": "p_josep-oriol-elias-albajes-31219d",
         "name": "Josep Oriol Elias Albajes",
         "chesscomUsername": "iLostTheGame420",
-        "seed": 10
+        "seed": 11
       },
       "checkmates": 3
     },
@@ -312,7 +312,7 @@
         "id": "p_miguel-aragon-lazcano-29de38",
         "name": "Miguel Aragón Lazcano",
         "chesscomUsername": "MlllKlll",
-        "seed": 8
+        "seed": 9
       },
       "checkmates": 3
     },
