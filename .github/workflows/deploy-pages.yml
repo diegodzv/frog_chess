@@ -23,7 +23,11 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      # The branch's latest commit, not the run's own github.sha: the bot dispatches this workflow right after
+      # pushing, and the dispatch can resolve main to the commit before that push, publishing stale data.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
 
       - uses: actions/setup-node@v4
         with:
