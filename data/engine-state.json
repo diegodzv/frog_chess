@@ -4257,7 +4257,11 @@
       "id": "3a1c44a5-f031-4073-a37d-c6d012fbcce3",
       "loss": false,
       "match": 13,
-      "meta": {},
+      "meta": {
+        "games": [
+          "draw"
+        ]
+      },
       "path": {
         "loss": null,
         "win": null

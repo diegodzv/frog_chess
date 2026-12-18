@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:30:30.830Z",
+  "updatedAt": "2026-12-18T12:53:59.803Z",
   "phase": "stage-one",
   "currentRound": 6,
   "rounds": [
@@ -4471,7 +4471,9 @@
           "status": "pending",
           "score": null,
           "winner": null,
-          "games": null,
+          "games": [
+            "draw"
+          ],
           "manual": null,
           "coinToss": false,
           "reorganized": false
