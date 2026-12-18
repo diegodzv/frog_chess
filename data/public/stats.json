@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T13:30:30.830Z",
+  "updatedAt": "2026-12-18T13:05:45.345Z",
   "phase": "stage-one",
-  "gamesAnalyzed": 76,
+  "gamesAnalyzed": 77,
   "minMovesForRecords": 5,
   "fastestByMoves": [
     {
@@ -48,7 +48,7 @@
         "id": "p_johan-stevens-bautista-parra-cd3247",
         "name": "Johan Stevens Bautista Parra",
         "chesscomUsername": "mrtewe",
-        "seed": 27
+        "seed": 26
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -74,7 +74,7 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
-        "seed": 13
+        "seed": 14
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -115,7 +115,7 @@
         "id": "p_albert-sanchez-fernandez-47fe38",
         "name": "Albert Sánchez Fernández",
         "chesscomUsername": "murakaii",
-        "seed": 14
+        "seed": 15
       },
       "round": 6,
       "roundLabel": "Ronda 6",
@@ -169,7 +169,7 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
-        "seed": 13
+        "seed": 14
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -192,6 +192,19 @@
     },
     {
       "player": {
+        "id": "p_lucas-llobet-cusi-354632",
+        "name": "Lucas Llobet Cusi",
+        "chesscomUsername": "Lucasllobet",
+        "seed": 13
+      },
+      "round": 6,
+      "roundLabel": "Ronda 6",
+      "moves": 35,
+      "timeSec": 289,
+      "material": 34
+    },
+    {
+      "player": {
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
@@ -208,7 +221,7 @@
         "id": "p_johan-stevens-bautista-parra-cd3247",
         "name": "Johan Stevens Bautista Parra",
         "chesscomUsername": "mrtewe",
-        "seed": 27
+        "seed": 26
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -276,6 +289,15 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
+        "seed": 14
+      },
+      "checkmates": 3
+    },
+    {
+      "player": {
+        "id": "p_lucas-llobet-cusi-354632",
+        "name": "Lucas Llobet Cusi",
+        "chesscomUsername": "Lucasllobet",
         "seed": 13
       },
       "checkmates": 3
@@ -294,7 +316,7 @@
         "id": "p_albert-sanchez-fernandez-47fe38",
         "name": "Albert Sánchez Fernández",
         "chesscomUsername": "murakaii",
-        "seed": 14
+        "seed": 15
       },
       "checkmates": 3
     },
@@ -321,7 +343,7 @@
         "id": "p_jose-luis-gomez-anton-3f5575",
         "name": "José Luis Gómez Antón",
         "chesscomUsername": "ToteBoss",
-        "seed": 17
+        "seed": 18
       },
       "checkmates": 3
     }

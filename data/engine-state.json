@@ -4252,30 +4252,66 @@
       "round": 6
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "3a1c44a5-f031-4073-a37d-c6d012fbcce3",
       "loss": false,
       "match": 13,
       "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-18T12:42:55.000Z",
+            "material": {
+              "black": 12,
+              "white": 8
+            },
+            "moves": 45,
+            "p1Color": "white",
+            "result": "draw",
+            "termination": "repetition",
+            "timeUsed": {
+              "black": 383,
+              "white": 448
+            },
+            "url": "https://www.chess.com/game/live/190028876548"
+          },
+          {
+            "endTime": "2026-12-18T13:01:57.000Z",
+            "material": {
+              "black": 34,
+              "white": 13
+            },
+            "moves": 35,
+            "p1Color": "black",
+            "result": "p1",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 289,
+              "white": 348
+            },
+            "url": "https://www.chess.com/game/live/190030784278"
+          }
+        ],
         "games": [
-          "draw"
-        ]
+          "draw",
+          "p1"
+        ],
+        "source": "chesscom"
       },
       "path": {
         "loss": null,
         "win": null
       },
       "player1": {
-        "draw": 0,
+        "draw": 1,
         "id": "p_lucas-llobet-cusi-354632",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "player2": {
-        "draw": 0,
+        "draw": 1,
         "id": "p_johan-stevens-bautista-parra-cd3247",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 6
@@ -4686,13 +4722,13 @@
         },
         {
           "bye": false,
-          "draw": 0,
+          "draw": 1,
           "id": "3a1c44a5-f031-4073-a37d-c6d012fbcce3",
           "loss": 0,
           "opponent": "p_johan-stevens-bautista-parra-cd3247",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -5694,9 +5730,9 @@
         },
         {
           "bye": false,
-          "draw": 0,
+          "draw": 1,
           "id": "3a1c44a5-f031-4073-a37d-c6d012fbcce3",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_lucas-llobet-cusi-354632",
           "pairUpDown": false,
           "seating": null,
