@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T15:52:28.765Z",
+  "updatedAt": "2026-12-18T20:39:55.213Z",
   "phase": "stage-one",
-  "gamesAnalyzed": 79,
+  "gamesAnalyzed": 80,
   "minMovesForRecords": 5,
   "fastestByMoves": [
     {
@@ -259,19 +259,19 @@
   "mostCheckmates": [
     {
       "player": {
-        "id": "p_sergio-bernardez-molina-7de06b",
-        "name": "Sergio Bernardez Molina",
-        "chesscomUsername": "sergiako_98",
-        "seed": 3
-      },
-      "checkmates": 4
-    },
-    {
-      "player": {
         "id": "p_david-del-blanco-taranilla-dc5ea2",
         "name": "David Del Blanco Taranilla",
         "chesscomUsername": "kronista",
         "seed": 1
+      },
+      "checkmates": 5
+    },
+    {
+      "player": {
+        "id": "p_sergio-bernardez-molina-7de06b",
+        "name": "Sergio Bernardez Molina",
+        "chesscomUsername": "sergiako_98",
+        "seed": 3
       },
       "checkmates": 4
     },

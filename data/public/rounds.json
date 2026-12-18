@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:52:28.765Z",
+  "updatedAt": "2026-12-18T20:39:55.213Z",
   "phase": "stage-one",
   "currentRound": 6,
   "rounds": [
@@ -69,7 +69,7 @@
             "seed": 5,
             "record": {
               "win": 4,
-              "loss": 1
+              "loss": 2
             },
             "recordAtPairing": {
               "win": 0,
@@ -162,7 +162,7 @@
             "chesscomUsername": "kronista",
             "seed": 1,
             "record": {
-              "win": 5,
+              "win": 6,
               "loss": 0
             },
             "recordAtPairing": {
@@ -919,7 +919,7 @@
             "seed": 5,
             "record": {
               "win": 4,
-              "loss": 1
+              "loss": 2
             },
             "recordAtPairing": {
               "win": 1,
@@ -1012,7 +1012,7 @@
             "chesscomUsername": "kronista",
             "seed": 1,
             "record": {
-              "win": 5,
+              "win": 6,
               "loss": 0
             },
             "recordAtPairing": {
@@ -1612,7 +1612,7 @@
             "seed": 5,
             "record": {
               "win": 4,
-              "loss": 1
+              "loss": 2
             },
             "recordAtPairing": {
               "win": 2,
@@ -1691,7 +1691,7 @@
             "chesscomUsername": "kronista",
             "seed": 1,
             "record": {
-              "win": 5,
+              "win": 6,
               "loss": 0
             },
             "recordAtPairing": {
@@ -2445,7 +2445,7 @@
             "chesscomUsername": "kronista",
             "seed": 1,
             "record": {
-              "win": 5,
+              "win": 6,
               "loss": 0
             },
             "recordAtPairing": {
@@ -2618,7 +2618,7 @@
             "seed": 5,
             "record": {
               "win": 4,
-              "loss": 1
+              "loss": 2
             },
             "recordAtPairing": {
               "win": 2,
@@ -3170,7 +3170,7 @@
             "chesscomUsername": "kronista",
             "seed": 1,
             "record": {
-              "win": 5,
+              "win": 6,
               "loss": 0
             },
             "recordAtPairing": {
@@ -3218,7 +3218,7 @@
             "seed": 5,
             "record": {
               "win": 4,
-              "loss": 1
+              "loss": 2
             },
             "recordAtPairing": {
               "win": 3,
@@ -3951,7 +3951,7 @@
             "chesscomUsername": "kronista",
             "seed": 1,
             "record": {
-              "win": 5,
+              "win": 6,
               "loss": 0
             },
             "recordAtPairing": {
@@ -3966,7 +3966,7 @@
             "seed": 5,
             "record": {
               "win": 4,
-              "loss": 1
+              "loss": 2
             },
             "recordAtPairing": {
               "win": 4,
@@ -3975,10 +3975,16 @@
           },
           "bye": false,
           "assigned": null,
-          "status": "pending",
-          "score": null,
-          "winner": null,
-          "games": null,
+          "status": "complete",
+          "score": {
+            "p1": 1,
+            "p2": 0,
+            "draws": 0
+          },
+          "winner": "p1",
+          "games": [
+            "p1"
+          ],
           "manual": null,
           "coinToss": false,
           "reorganized": false
