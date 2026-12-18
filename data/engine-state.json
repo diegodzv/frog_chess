@@ -4106,12 +4106,35 @@
       "round": 6
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "8a5a1abf-b57e-4ae3-9925-10539f2e8868",
       "loss": false,
       "match": 9,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-18T13:39:24.000Z",
+            "material": {
+              "black": 6,
+              "white": 25
+            },
+            "moves": 30,
+            "p1Color": "black",
+            "result": "p2",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 221,
+              "white": 334
+            },
+            "url": "https://www.chess.com/game/live/190034283066"
+          }
+        ],
+        "games": [
+          "p2"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -4119,14 +4142,14 @@
       "player1": {
         "draw": 0,
         "id": "p_alvaro-castro-sampedro-2685b6",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_hector-rodriguez-vegue-bd3889",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "round": 6
     },
@@ -5952,7 +5975,7 @@
           "opponent": "p_alvaro-castro-sampedro-2685b6",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -6020,7 +6043,7 @@
           "bye": false,
           "draw": 0,
           "id": "8a5a1abf-b57e-4ae3-9925-10539f2e8868",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_hector-rodriguez-vegue-bd3889",
           "pairUpDown": false,
           "seating": null,

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T13:05:45.345Z",
+  "updatedAt": "2026-12-18T14:46:31.722Z",
   "phase": "stage-one",
-  "gamesAnalyzed": 77,
+  "gamesAnalyzed": 78,
   "minMovesForRecords": 5,
   "fastestByMoves": [
     {
@@ -102,7 +102,7 @@
         "id": "p_daniel-alocen-pinillos-a8390a",
         "name": "Daniel Alocen Pinillos",
         "chesscomUsername": "PerfectRiver",
-        "seed": 11
+        "seed": 12
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -156,7 +156,7 @@
         "id": "p_angel-tena-jimenez-b2ec4e",
         "name": "Ángel Tena Jiménez",
         "chesscomUsername": "angeltena26",
-        "seed": 19
+        "seed": 20
       },
       "round": 1,
       "roundLabel": "Ronda 1",
@@ -304,10 +304,19 @@
     },
     {
       "player": {
+        "id": "p_hector-rodriguez-vegue-bd3889",
+        "name": "Héctor Rodríguez Vegue",
+        "chesscomUsername": "Vegue82",
+        "seed": 17
+      },
+      "checkmates": 3
+    },
+    {
+      "player": {
         "id": "p_josep-oriol-elias-albajes-31219d",
         "name": "Josep Oriol Elias Albajes",
         "chesscomUsername": "iLostTheGame420",
-        "seed": 12
+        "seed": 11
       },
       "checkmates": 3
     },
@@ -343,7 +352,7 @@
         "id": "p_jose-luis-gomez-anton-3f5575",
         "name": "José Luis Gómez Antón",
         "chesscomUsername": "ToteBoss",
-        "seed": 18
+        "seed": 19
       },
       "checkmates": 3
     }
