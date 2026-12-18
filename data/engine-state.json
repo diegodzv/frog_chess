@@ -4340,12 +4340,35 @@
       "round": 6
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "c69a3a22-5e9a-4a40-92a6-aa36425f5c05",
       "loss": false,
       "match": 14,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-18T15:19:38.000Z",
+            "material": {
+              "black": 14,
+              "white": 10
+            },
+            "moves": 49,
+            "p1Color": "black",
+            "result": "p1",
+            "termination": "timeout",
+            "timeUsed": {
+              "black": 572,
+              "white": 597
+            },
+            "url": "https://www.chess.com/game/live/190043189888"
+          }
+        ],
+        "games": [
+          "p1"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -4354,12 +4377,12 @@
         "draw": 0,
         "id": "p_miguel-aragon-lazcano-29de38",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "player2": {
         "draw": 0,
         "id": "p_josep-oriol-elias-albajes-31219d",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "round": 6
@@ -4967,7 +4990,7 @@
           "opponent": "p_josep-oriol-elias-albajes-31219d",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {
@@ -6259,7 +6282,7 @@
           "bye": false,
           "draw": 0,
           "id": "c69a3a22-5e9a-4a40-92a6-aa36425f5c05",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_miguel-aragon-lazcano-29de38",
           "pairUpDown": false,
           "seating": null,

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T14:46:31.722Z",
+  "updatedAt": "2026-12-18T15:52:28.765Z",
   "phase": "stage-one",
-  "gamesAnalyzed": 78,
+  "gamesAnalyzed": 79,
   "minMovesForRecords": 5,
   "fastestByMoves": [
     {
@@ -35,7 +35,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 7
+        "seed": 9
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -61,7 +61,7 @@
         "id": "p_alejandro-garcia-castillo-58ed7d",
         "name": "Alejandro García Castillo",
         "chesscomUsername": "AGarcia98",
-        "seed": 4
+        "seed": 5
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -89,7 +89,7 @@
         "id": "p_alejandro-garcia-castillo-58ed7d",
         "name": "Alejandro García Castillo",
         "chesscomUsername": "AGarcia98",
-        "seed": 4
+        "seed": 5
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -128,7 +128,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 7
+        "seed": 9
       },
       "round": 6,
       "roundLabel": "Ronda 6",
@@ -141,7 +141,7 @@
         "id": "p_miguel-mateo-garcia-dd90a3",
         "name": "Miguel Mateo García",
         "chesscomUsername": "ISacMyQueen",
-        "seed": 5
+        "seed": 6
       },
       "round": 6,
       "roundLabel": "Ronda 6",
@@ -182,7 +182,7 @@
         "id": "p_miguel-mateo-garcia-dd90a3",
         "name": "Miguel Mateo García",
         "chesscomUsername": "ISacMyQueen",
-        "seed": 5
+        "seed": 6
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -208,7 +208,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 7
+        "seed": 9
       },
       "round": 2,
       "roundLabel": "Ronda 2",
@@ -234,7 +234,7 @@
         "id": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
         "chesscomUsername": "luisGM1985",
-        "seed": 7
+        "seed": 9
       },
       "round": 6,
       "roundLabel": "Ronda 6",
@@ -280,7 +280,7 @@
         "id": "p_miguel-mateo-garcia-dd90a3",
         "name": "Miguel Mateo García",
         "chesscomUsername": "ISacMyQueen",
-        "seed": 5
+        "seed": 6
       },
       "checkmates": 4
     },
@@ -334,7 +334,7 @@
         "id": "p_alejandro-garcia-castillo-58ed7d",
         "name": "Alejandro García Castillo",
         "chesscomUsername": "AGarcia98",
-        "seed": 4
+        "seed": 5
       },
       "checkmates": 3
     },
@@ -343,7 +343,7 @@
         "id": "p_miguel-aragon-lazcano-29de38",
         "name": "Miguel Aragón Lazcano",
         "chesscomUsername": "MlllKlll",
-        "seed": 10
+        "seed": 4
       },
       "checkmates": 3
     },
