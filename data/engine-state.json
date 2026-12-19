@@ -3793,12 +3793,35 @@
       "round": 6
     },
     {
-      "active": true,
+      "active": false,
       "bye": false,
       "id": "1a6c6646-3ead-43bc-b1d4-2d9bf21f8d39",
       "loss": false,
       "match": 2,
-      "meta": {},
+      "meta": {
+        "chesscomGames": [
+          {
+            "endTime": "2026-12-19T10:37:28.000Z",
+            "material": {
+              "black": 1,
+              "white": 30
+            },
+            "moves": 36,
+            "p1Color": "black",
+            "result": "p2",
+            "termination": "checkmated",
+            "timeUsed": {
+              "black": 319,
+              "white": 284
+            },
+            "url": "https://www.chess.com/game/live/190121705274"
+          }
+        ],
+        "games": [
+          "p2"
+        ],
+        "source": "chesscom"
+      },
       "path": {
         "loss": null,
         "win": null
@@ -3806,14 +3829,14 @@
       "player1": {
         "draw": 0,
         "id": "p_raul-morchon-fuentes-3193bc",
-        "loss": 0,
+        "loss": 1,
         "win": 0
       },
       "player2": {
         "draw": 0,
         "id": "p_angel-tena-jimenez-b2ec4e",
         "loss": 0,
-        "win": 0
+        "win": 1
       },
       "round": 6
     },
@@ -4721,7 +4744,7 @@
           "bye": false,
           "draw": 0,
           "id": "1a6c6646-3ead-43bc-b1d4-2d9bf21f8d39",
-          "loss": 0,
+          "loss": 1,
           "opponent": "p_angel-tena-jimenez-b2ec4e",
           "pairUpDown": false,
           "seating": null,
@@ -5589,7 +5612,7 @@
           "opponent": "p_raul-morchon-fuentes-3193bc",
           "pairUpDown": false,
           "seating": null,
-          "win": 0
+          "win": 1
         }
       ],
       "meta": {

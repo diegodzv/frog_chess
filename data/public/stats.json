@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T20:39:55.213Z",
+  "updatedAt": "2026-12-19T13:25:53.666Z",
   "phase": "stage-one",
-  "gamesAnalyzed": 80,
+  "gamesAnalyzed": 81,
   "minMovesForRecords": 5,
   "fastestByMoves": [
     {
@@ -74,7 +74,7 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
-        "seed": 14
+        "seed": 15
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -115,7 +115,7 @@
         "id": "p_albert-sanchez-fernandez-47fe38",
         "name": "Albert Sánchez Fernández",
         "chesscomUsername": "murakaii",
-        "seed": 15
+        "seed": 17
       },
       "round": 6,
       "roundLabel": "Ronda 6",
@@ -156,7 +156,7 @@
         "id": "p_angel-tena-jimenez-b2ec4e",
         "name": "Ángel Tena Jiménez",
         "chesscomUsername": "angeltena26",
-        "seed": 20
+        "seed": 14
       },
       "round": 1,
       "roundLabel": "Ronda 1",
@@ -169,7 +169,7 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
-        "seed": 14
+        "seed": 15
       },
       "round": 4,
       "roundLabel": "Ronda 4",
@@ -289,7 +289,7 @@
         "id": "p_andres-chica-linares-885e0c",
         "name": "Andrés Chica Linares",
         "chesscomUsername": "sensuao",
-        "seed": 14
+        "seed": 15
       },
       "checkmates": 3
     },
@@ -307,7 +307,7 @@
         "id": "p_hector-rodriguez-vegue-bd3889",
         "name": "Héctor Rodríguez Vegue",
         "chesscomUsername": "Vegue82",
-        "seed": 17
+        "seed": 16
       },
       "checkmates": 3
     },
@@ -322,10 +322,19 @@
     },
     {
       "player": {
+        "id": "p_angel-tena-jimenez-b2ec4e",
+        "name": "Ángel Tena Jiménez",
+        "chesscomUsername": "angeltena26",
+        "seed": 14
+      },
+      "checkmates": 3
+    },
+    {
+      "player": {
         "id": "p_albert-sanchez-fernandez-47fe38",
         "name": "Albert Sánchez Fernández",
         "chesscomUsername": "murakaii",
-        "seed": 15
+        "seed": 17
       },
       "checkmates": 3
     },
@@ -352,7 +361,7 @@
         "id": "p_jose-luis-gomez-anton-3f5575",
         "name": "José Luis Gómez Antón",
         "chesscomUsername": "ToteBoss",
-        "seed": 19
+        "seed": 20
       },
       "checkmates": 3
     }
