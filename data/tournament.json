@@ -23,8 +23,8 @@
     "opponent match win percentage",
     "opponent opponent match win percentage"
   ],
-  "phase": "stage-one",
-  "currentRound": 6,
+  "phase": "stage-two",
+  "currentRound": 7,
   "rounds": [
     {
       "number": 1,
@@ -78,6 +78,14 @@
       "label": "Ronda 6",
       "bestOf": 1,
       "startedAt": "2026-12-14T08:00:00.000Z",
+      "endedAt": "2026-12-21T00:33:09.652Z"
+    },
+    {
+      "number": 7,
+      "phase": "stage-two",
+      "label": "Octavos de final",
+      "bestOf": 1,
+      "startedAt": "2026-12-21T00:33:09.652Z",
       "endedAt": null
     }
   ],

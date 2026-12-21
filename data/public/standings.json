@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T13:25:53.666Z",
-  "phase": "stage-one",
-  "round": 6,
+  "updatedAt": "2026-12-21T00:33:09.672Z",
+  "phase": "stage-two",
+  "round": 7,
   "cutoff": 16,
   "rows": [
     {
@@ -21,10 +21,10 @@
       },
       "byes": 0,
       "resistance": 0.6111,
-      "opponentsResistance": 0.6028,
+      "opponentsResistance": 0.6019,
       "qualified": true,
       "dropped": false,
-      "outcome": null
+      "outcome": "En juego"
     },
     {
       "rank": 2,
@@ -43,10 +43,10 @@
       },
       "byes": 0,
       "resistance": 0.5556,
-      "opponentsResistance": 0.5694,
+      "opponentsResistance": 0.5685,
       "qualified": true,
       "dropped": false,
-      "outcome": null
+      "outcome": "En juego"
     },
     {
       "rank": 3,
@@ -65,10 +65,10 @@
       },
       "byes": 0,
       "resistance": 0.75,
-      "opponentsResistance": 0.5241,
+      "opponentsResistance": 0.5231,
       "qualified": true,
       "dropped": false,
-      "outcome": null
+      "outcome": "En juego"
     },
     {
       "rank": 4,
@@ -90,7 +90,7 @@
       "opponentsResistance": 0.5185,
       "qualified": true,
       "dropped": false,
-      "outcome": null
+      "outcome": "En juego"
     },
     {
       "rank": 5,
@@ -108,11 +108,11 @@
         "draw": 0
       },
       "byes": 0,
-      "resistance": 0.6167,
-      "opponentsResistance": 0.5694,
+      "resistance": 0.6111,
+      "opponentsResistance": 0.5602,
       "qualified": true,
       "dropped": false,
-      "outcome": null
+      "outcome": "En juego"
     },
     {
       "rank": 6,
@@ -134,7 +134,7 @@
       "opponentsResistance": 0.5185,
       "qualified": true,
       "dropped": false,
-      "outcome": null
+      "outcome": "En juego"
     },
     {
       "rank": 7,
@@ -153,10 +153,10 @@
       },
       "byes": 0,
       "resistance": 0.5,
-      "opponentsResistance": 0.531,
+      "opponentsResistance": 0.5301,
       "qualified": true,
       "dropped": false,
-      "outcome": null
+      "outcome": "En juego"
     },
     {
       "rank": 8,
@@ -175,10 +175,10 @@
       },
       "byes": 0,
       "resistance": 0.5,
-      "opponentsResistance": 0.5241,
+      "opponentsResistance": 0.5231,
       "qualified": true,
       "dropped": false,
-      "outcome": null
+      "outcome": "En juego"
     },
     {
       "rank": 9,
@@ -197,10 +197,10 @@
       },
       "byes": 0,
       "resistance": 0.5,
-      "opponentsResistance": 0.4917,
+      "opponentsResistance": 0.4907,
       "qualified": true,
       "dropped": false,
-      "outcome": null
+      "outcome": "En juego"
     },
     {
       "rank": 10,
@@ -219,10 +219,10 @@
       },
       "byes": 0,
       "resistance": 0.3611,
-      "opponentsResistance": 0.5102,
+      "opponentsResistance": 0.5093,
       "qualified": true,
       "dropped": false,
-      "outcome": null
+      "outcome": "En juego"
     },
     {
       "rank": 11,
@@ -241,10 +241,10 @@
       },
       "byes": 0,
       "resistance": 0.5833,
-      "opponentsResistance": 0.5056,
+      "opponentsResistance": 0.5037,
       "qualified": true,
       "dropped": false,
-      "outcome": null
+      "outcome": "En juego"
     },
     {
       "rank": 12,
@@ -263,10 +263,10 @@
       },
       "byes": 0,
       "resistance": 0.5833,
-      "opponentsResistance": 0.475,
+      "opponentsResistance": 0.4722,
       "qualified": true,
       "dropped": false,
-      "outcome": null
+      "outcome": "En juego"
     },
     {
       "rank": 13,
@@ -285,10 +285,10 @@
       },
       "byes": 0,
       "resistance": 0.5278,
-      "opponentsResistance": 0.4667,
+      "opponentsResistance": 0.4657,
       "qualified": true,
       "dropped": false,
-      "outcome": null
+      "outcome": "En juego"
     },
     {
       "rank": 14,
@@ -310,7 +310,7 @@
       "opponentsResistance": 0.4787,
       "qualified": true,
       "dropped": false,
-      "outcome": null
+      "outcome": "En juego"
     },
     {
       "rank": 15,
@@ -332,7 +332,7 @@
       "opponentsResistance": 0.4667,
       "qualified": true,
       "dropped": false,
-      "outcome": null
+      "outcome": "En juego"
     },
     {
       "rank": 16,
@@ -351,10 +351,10 @@
       },
       "byes": 0,
       "resistance": 0.4722,
-      "opponentsResistance": 0.4472,
+      "opponentsResistance": 0.4444,
       "qualified": true,
       "dropped": false,
-      "outcome": null
+      "outcome": "En juego"
     },
     {
       "rank": 17,
@@ -376,7 +376,7 @@
       "opponentsResistance": 0.4264,
       "qualified": false,
       "dropped": false,
-      "outcome": null
+      "outcome": "Eliminado en fase suiza"
     },
     {
       "rank": 18,
@@ -398,7 +398,7 @@
       "opponentsResistance": 0.4792,
       "qualified": false,
       "dropped": false,
-      "outcome": null
+      "outcome": "Eliminado en fase suiza"
     },
     {
       "rank": 19,
@@ -420,7 +420,7 @@
       "opponentsResistance": 0.42,
       "qualified": false,
       "dropped": false,
-      "outcome": null
+      "outcome": "Eliminado en fase suiza"
     },
     {
       "rank": 20,
@@ -438,11 +438,11 @@
         "draw": 0
       },
       "byes": 0,
-      "resistance": 0.3111,
-      "opponentsResistance": 0.3944,
+      "resistance": 0.3056,
+      "opponentsResistance": 0.3843,
       "qualified": false,
       "dropped": false,
-      "outcome": null
+      "outcome": "Eliminado en fase suiza"
     },
     {
       "rank": 21,
@@ -464,7 +464,7 @@
       "opponentsResistance": 0.419,
       "qualified": false,
       "dropped": false,
-      "outcome": null
+      "outcome": "Eliminado en fase suiza"
     },
     {
       "rank": 22,
@@ -486,7 +486,7 @@
       "opponentsResistance": 0.4889,
       "qualified": false,
       "dropped": false,
-      "outcome": null
+      "outcome": "Eliminado en fase suiza"
     },
     {
       "rank": 23,
@@ -505,10 +505,10 @@
       },
       "byes": 0,
       "resistance": 0.4444,
-      "opponentsResistance": 0.4477,
+      "opponentsResistance": 0.4468,
       "qualified": false,
       "dropped": false,
-      "outcome": null
+      "outcome": "Eliminado en fase suiza"
     },
     {
       "rank": 24,
@@ -526,11 +526,11 @@
         "draw": 0
       },
       "byes": 0,
-      "resistance": 0.3944,
-      "opponentsResistance": 0.438,
+      "resistance": 0.3889,
+      "opponentsResistance": 0.4287,
       "qualified": false,
       "dropped": false,
-      "outcome": null
+      "outcome": "Eliminado en fase suiza"
     },
     {
       "rank": 25,
@@ -549,10 +549,10 @@
       },
       "byes": 1,
       "resistance": 0.3333,
-      "opponentsResistance": 0.4344,
+      "opponentsResistance": 0.4311,
       "qualified": false,
       "dropped": false,
-      "outcome": null
+      "outcome": "Eliminado en fase suiza"
     },
     {
       "rank": 26,
@@ -571,10 +571,10 @@
       },
       "byes": 0,
       "resistance": 0.3056,
-      "opponentsResistance": 0.3935,
+      "opponentsResistance": 0.3917,
       "qualified": false,
       "dropped": false,
-      "outcome": null
+      "outcome": "Eliminado en fase suiza"
     },
     {
       "rank": 27,
@@ -593,35 +593,13 @@
       },
       "byes": 1,
       "resistance": 0.2667,
-      "opponentsResistance": 0.3511,
+      "opponentsResistance": 0.3478,
       "qualified": false,
       "dropped": false,
-      "outcome": null
+      "outcome": "Eliminado en fase suiza"
     },
     {
       "rank": 28,
-      "playerId": "p_tania-duran-vicente-cc6c24",
-      "name": "Tania Durán Vicente",
-      "chesscomUsername": "eskimogrrrl77",
-      "points": 1,
-      "record": {
-        "win": 1,
-        "loss": 4
-      },
-      "games": {
-        "win": 1,
-        "loss": 4,
-        "draw": 0
-      },
-      "byes": 0,
-      "resistance": 0.3333,
-      "opponentsResistance": 0.4056,
-      "qualified": false,
-      "dropped": false,
-      "outcome": null
-    },
-    {
-      "rank": 29,
       "playerId": "p_isabel-garcia-bergers-d56cf3",
       "name": "Isabel García Bergers",
       "chesscomUsername": "igarciab11",
@@ -637,13 +615,13 @@
       },
       "byes": 0,
       "resistance": 0.3889,
-      "opponentsResistance": 0.3787,
+      "opponentsResistance": 0.3778,
       "qualified": false,
       "dropped": false,
-      "outcome": null
+      "outcome": "Eliminado en fase suiza"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "playerId": "p_emilio-garcia-quintana-935a82",
       "name": "Emilio García Quintana",
       "chesscomUsername": "emiliogq",
@@ -658,36 +636,36 @@
         "draw": 0
       },
       "byes": 0,
-      "resistance": 0.3389,
-      "opponentsResistance": 0.4037,
+      "resistance": 0.3333,
+      "opponentsResistance": 0.3935,
       "qualified": false,
       "dropped": false,
-      "outcome": null
+      "outcome": "Eliminado en fase suiza"
     },
     {
-      "rank": 31,
-      "playerId": "p_erik-nogues-lavin-8b1828",
-      "name": "Erik Nogués Lavín",
-      "chesscomUsername": "E-Kasiparov",
-      "points": 0,
+      "rank": 30,
+      "playerId": "p_tania-duran-vicente-cc6c24",
+      "name": "Tania Durán Vicente",
+      "chesscomUsername": "eskimogrrrl77",
+      "points": 1,
       "record": {
-        "win": 0,
+        "win": 1,
         "loss": 5
       },
       "games": {
-        "win": 0,
+        "win": 1,
         "loss": 5,
         "draw": 0
       },
       "byes": 0,
-      "resistance": 0.2333,
-      "opponentsResistance": 0.3489,
+      "resistance": 0.2778,
+      "opponentsResistance": 0.3704,
       "qualified": false,
       "dropped": false,
-      "outcome": null
+      "outcome": "Eliminado en fase suiza"
     },
     {
-      "rank": 32,
+      "rank": 31,
       "playerId": "p_adrian-alamo-castro-b9b27d",
       "name": "Adrián Álamo Castro",
       "chesscomUsername": "regis_occisor",
@@ -702,14 +680,14 @@
         "draw": 0
       },
       "byes": 0,
-      "resistance": 0.3667,
-      "opponentsResistance": 0.3444,
+      "resistance": 0.3611,
+      "opponentsResistance": 0.3333,
       "qualified": false,
       "dropped": false,
-      "outcome": null
+      "outcome": "Eliminado en fase suiza"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "playerId": "p_oscar-marin-flores-a2cc66",
       "name": "Óscar Marín Flores",
       "chesscomUsername": "oscaarmfl",
@@ -725,11 +703,532 @@
       },
       "byes": 0,
       "resistance": 0.3056,
-      "opponentsResistance": 0.3778,
+      "opponentsResistance": 0.3741,
       "qualified": false,
       "dropped": false,
-      "outcome": null
+      "outcome": "Eliminado en fase suiza"
+    },
+    {
+      "rank": 33,
+      "playerId": "p_erik-nogues-lavin-8b1828",
+      "name": "Erik Nogués Lavín",
+      "chesscomUsername": "E-Kasiparov",
+      "points": 0,
+      "record": {
+        "win": 0,
+        "loss": 6
+      },
+      "games": {
+        "win": 0,
+        "loss": 6,
+        "draw": 0
+      },
+      "byes": 0,
+      "resistance": 0.2222,
+      "opponentsResistance": 0.3361,
+      "qualified": false,
+      "dropped": false,
+      "outcome": "Eliminado en fase suiza"
     }
   ],
-  "final": null
+  "final": {
+    "provisional": true,
+    "rows": [
+      {
+        "rank": 1,
+        "playerId": "p_david-del-blanco-taranilla-dc5ea2",
+        "name": "David Del Blanco Taranilla",
+        "chesscomUsername": "kronista",
+        "seed": 1,
+        "points": 6,
+        "record": {
+          "win": 6,
+          "loss": 0
+        },
+        "resistance": 0.6111,
+        "opponentsResistance": 0.6019,
+        "outcome": "En juego"
+      },
+      {
+        "rank": 2,
+        "playerId": "p_alberto-ruiz-rancano-41fb08",
+        "name": "Alberto Ruiz Rancaño",
+        "chesscomUsername": "TheGambel99",
+        "seed": 2,
+        "points": 5,
+        "record": {
+          "win": 5,
+          "loss": 1
+        },
+        "resistance": 0.5556,
+        "opponentsResistance": 0.5685,
+        "outcome": "En juego"
+      },
+      {
+        "rank": 3,
+        "playerId": "p_sergio-bernardez-molina-7de06b",
+        "name": "Sergio Bernardez Molina",
+        "chesscomUsername": "sergiako_98",
+        "seed": 3,
+        "points": 4,
+        "record": {
+          "win": 4,
+          "loss": 2
+        },
+        "resistance": 0.75,
+        "opponentsResistance": 0.5231,
+        "outcome": "En juego"
+      },
+      {
+        "rank": 4,
+        "playerId": "p_miguel-aragon-lazcano-29de38",
+        "name": "Miguel Aragón Lazcano",
+        "chesscomUsername": "MlllKlll",
+        "seed": 4,
+        "points": 4,
+        "record": {
+          "win": 4,
+          "loss": 2
+        },
+        "resistance": 0.6389,
+        "opponentsResistance": 0.5185,
+        "outcome": "En juego"
+      },
+      {
+        "rank": 5,
+        "playerId": "p_alejandro-garcia-castillo-58ed7d",
+        "name": "Alejandro García Castillo",
+        "chesscomUsername": "AGarcia98",
+        "seed": 5,
+        "points": 4,
+        "record": {
+          "win": 4,
+          "loss": 2
+        },
+        "resistance": 0.6111,
+        "opponentsResistance": 0.5602,
+        "outcome": "En juego"
+      },
+      {
+        "rank": 6,
+        "playerId": "p_miguel-mateo-garcia-dd90a3",
+        "name": "Miguel Mateo García",
+        "chesscomUsername": "ISacMyQueen",
+        "seed": 6,
+        "points": 4,
+        "record": {
+          "win": 4,
+          "loss": 2
+        },
+        "resistance": 0.5278,
+        "opponentsResistance": 0.5185,
+        "outcome": "En juego"
+      },
+      {
+        "rank": 7,
+        "playerId": "p_pedro-atares-rodriguez-44b837",
+        "name": "Pedro Atarés Rodríguez",
+        "chesscomUsername": "CharlesDegoulash",
+        "seed": 7,
+        "points": 4,
+        "record": {
+          "win": 4,
+          "loss": 2
+        },
+        "resistance": 0.5,
+        "opponentsResistance": 0.5231,
+        "outcome": "En juego"
+      },
+      {
+        "rank": 8,
+        "playerId": "p_diego-morante-parra-32c467",
+        "name": "Diego Morante Parra",
+        "chesscomUsername": "diegommmmmmm",
+        "seed": 8,
+        "points": 4,
+        "record": {
+          "win": 4,
+          "loss": 2
+        },
+        "resistance": 0.5,
+        "opponentsResistance": 0.5301,
+        "outcome": "En juego"
+      },
+      {
+        "rank": 9,
+        "playerId": "p_luis-gontan-moreno-651b3b",
+        "name": "Luis Gontán Moreno",
+        "chesscomUsername": "luisGM1985",
+        "seed": 9,
+        "points": 4,
+        "record": {
+          "win": 4,
+          "loss": 2
+        },
+        "resistance": 0.5,
+        "opponentsResistance": 0.4907,
+        "outcome": "En juego"
+      },
+      {
+        "rank": 10,
+        "playerId": "p_antonio-manuel-martin-garcia-c24f9d",
+        "name": "Antonio Manuel Martín García",
+        "chesscomUsername": "PangWM",
+        "seed": 10,
+        "points": 4,
+        "record": {
+          "win": 4,
+          "loss": 2
+        },
+        "resistance": 0.3611,
+        "opponentsResistance": 0.5093,
+        "outcome": "En juego"
+      },
+      {
+        "rank": 11,
+        "playerId": "p_josep-oriol-elias-albajes-31219d",
+        "name": "Josep Oriol Elias Albajes",
+        "chesscomUsername": "iLostTheGame420",
+        "seed": 11,
+        "points": 3,
+        "record": {
+          "win": 3,
+          "loss": 3
+        },
+        "resistance": 0.5833,
+        "opponentsResistance": 0.5037,
+        "outcome": "En juego"
+      },
+      {
+        "rank": 12,
+        "playerId": "p_daniel-alocen-pinillos-a8390a",
+        "name": "Daniel Alocen Pinillos",
+        "chesscomUsername": "PerfectRiver",
+        "seed": 12,
+        "points": 3,
+        "record": {
+          "win": 3,
+          "loss": 3
+        },
+        "resistance": 0.5833,
+        "opponentsResistance": 0.4722,
+        "outcome": "En juego"
+      },
+      {
+        "rank": 13,
+        "playerId": "p_hector-rodriguez-vegue-bd3889",
+        "name": "Héctor Rodríguez Vegue",
+        "chesscomUsername": "Vegue82",
+        "seed": 16,
+        "points": 3,
+        "record": {
+          "win": 3,
+          "loss": 3
+        },
+        "resistance": 0.4722,
+        "opponentsResistance": 0.4444,
+        "outcome": "En juego"
+      },
+      {
+        "rank": 14,
+        "playerId": "p_andres-chica-linares-885e0c",
+        "name": "Andrés Chica Linares",
+        "chesscomUsername": "sensuao",
+        "seed": 15,
+        "points": 3,
+        "record": {
+          "win": 3,
+          "loss": 3
+        },
+        "resistance": 0.5,
+        "opponentsResistance": 0.4667,
+        "outcome": "En juego"
+      },
+      {
+        "rank": 15,
+        "playerId": "p_lucas-llobet-cusi-354632",
+        "name": "Lucas Llobet Cusi",
+        "chesscomUsername": "Lucasllobet",
+        "seed": 13,
+        "points": 3,
+        "record": {
+          "win": 3,
+          "loss": 3
+        },
+        "resistance": 0.5278,
+        "opponentsResistance": 0.4657,
+        "outcome": "En juego"
+      },
+      {
+        "rank": 16,
+        "playerId": "p_angel-tena-jimenez-b2ec4e",
+        "name": "Ángel Tena Jiménez",
+        "chesscomUsername": "angeltena26",
+        "seed": 14,
+        "points": 3,
+        "record": {
+          "win": 3,
+          "loss": 3
+        },
+        "resistance": 0.5,
+        "opponentsResistance": 0.4787,
+        "outcome": "En juego"
+      },
+      {
+        "rank": 17,
+        "playerId": "p_albert-sanchez-fernandez-47fe38",
+        "name": "Albert Sánchez Fernández",
+        "chesscomUsername": "murakaii",
+        "seed": 17,
+        "points": 3,
+        "record": {
+          "win": 3,
+          "loss": 3
+        },
+        "resistance": 0.4722,
+        "opponentsResistance": 0.4264,
+        "outcome": "Eliminado en fase suiza"
+      },
+      {
+        "rank": 18,
+        "playerId": "p_jorge-carlos-manzanares-martinez-b73b45",
+        "name": "Jorge Carlos Manzanares Martínez",
+        "chesscomUsername": "jmanzanares74",
+        "seed": 18,
+        "points": 3,
+        "record": {
+          "win": 3,
+          "loss": 3
+        },
+        "resistance": 0.4583,
+        "opponentsResistance": 0.4792,
+        "outcome": "Eliminado en fase suiza"
+      },
+      {
+        "rank": 19,
+        "playerId": "p_diego-diaz-vidal-4f1507",
+        "name": "Diego Díaz Vidal",
+        "chesscomUsername": "diegodzv",
+        "seed": 19,
+        "points": 3,
+        "record": {
+          "win": 3,
+          "loss": 3
+        },
+        "resistance": 0.4333,
+        "opponentsResistance": 0.42,
+        "outcome": "Eliminado en fase suiza"
+      },
+      {
+        "rank": 20,
+        "playerId": "p_jose-luis-gomez-anton-3f5575",
+        "name": "José Luis Gómez Antón",
+        "chesscomUsername": "ToteBoss",
+        "seed": 20,
+        "points": 3,
+        "record": {
+          "win": 3,
+          "loss": 3
+        },
+        "resistance": 0.3056,
+        "opponentsResistance": 0.3843,
+        "outcome": "Eliminado en fase suiza"
+      },
+      {
+        "rank": 21,
+        "playerId": "p_raul-morchon-fuentes-3193bc",
+        "name": "Raúl Morchón Fuentes",
+        "chesscomUsername": "ichraxx",
+        "seed": 21,
+        "points": 2,
+        "record": {
+          "win": 2,
+          "loss": 4
+        },
+        "resistance": 0.4667,
+        "opponentsResistance": 0.4889,
+        "outcome": "Eliminado en fase suiza"
+      },
+      {
+        "rank": 22,
+        "playerId": "p_lucia-valles-escudero-f202a0",
+        "name": "Lucía Valles Escudero",
+        "chesscomUsername": "lvallese",
+        "seed": 22,
+        "points": 2,
+        "record": {
+          "win": 2,
+          "loss": 4
+        },
+        "resistance": 0.5,
+        "opponentsResistance": 0.419,
+        "outcome": "Eliminado en fase suiza"
+      },
+      {
+        "rank": 23,
+        "playerId": "p_lara-visuna-perez-a74dc8",
+        "name": "Lara Visuña Pérez",
+        "chesscomUsername": "Laradona2",
+        "seed": 23,
+        "points": 2,
+        "record": {
+          "win": 2,
+          "loss": 4
+        },
+        "resistance": 0.4444,
+        "opponentsResistance": 0.4468,
+        "outcome": "Eliminado en fase suiza"
+      },
+      {
+        "rank": 24,
+        "playerId": "p_alvaro-castro-sampedro-2685b6",
+        "name": "Álvaro Castro Sampedro",
+        "chesscomUsername": "alvastro0055",
+        "seed": 24,
+        "points": 2,
+        "record": {
+          "win": 2,
+          "loss": 4
+        },
+        "resistance": 0.3889,
+        "opponentsResistance": 0.4287,
+        "outcome": "Eliminado en fase suiza"
+      },
+      {
+        "rank": 25,
+        "playerId": "p_victor-manuel-espada-rodriguez-dc0280",
+        "name": "Víctor Manuel Espada Rodríguez",
+        "chesscomUsername": "vittichenko",
+        "seed": 25,
+        "points": 2,
+        "record": {
+          "win": 2,
+          "loss": 4
+        },
+        "resistance": 0.3333,
+        "opponentsResistance": 0.4311,
+        "outcome": "Eliminado en fase suiza"
+      },
+      {
+        "rank": 26,
+        "playerId": "p_johan-stevens-bautista-parra-cd3247",
+        "name": "Johan Stevens Bautista Parra",
+        "chesscomUsername": "mrtewe",
+        "seed": 26,
+        "points": 2,
+        "record": {
+          "win": 2,
+          "loss": 4
+        },
+        "resistance": 0.3056,
+        "opponentsResistance": 0.3917,
+        "outcome": "Eliminado en fase suiza"
+      },
+      {
+        "rank": 27,
+        "playerId": "p_david-prats-vargas-ee9dca",
+        "name": "David Prats Vargas",
+        "chesscomUsername": "Devittot",
+        "seed": 27,
+        "points": 2,
+        "record": {
+          "win": 2,
+          "loss": 4
+        },
+        "resistance": 0.2667,
+        "opponentsResistance": 0.3478,
+        "outcome": "Eliminado en fase suiza"
+      },
+      {
+        "rank": 28,
+        "playerId": "p_isabel-garcia-bergers-d56cf3",
+        "name": "Isabel García Bergers",
+        "chesscomUsername": "igarciab11",
+        "seed": 28,
+        "points": 1,
+        "record": {
+          "win": 1,
+          "loss": 5
+        },
+        "resistance": 0.3889,
+        "opponentsResistance": 0.3778,
+        "outcome": "Eliminado en fase suiza"
+      },
+      {
+        "rank": 29,
+        "playerId": "p_emilio-garcia-quintana-935a82",
+        "name": "Emilio García Quintana",
+        "chesscomUsername": "emiliogq",
+        "seed": 29,
+        "points": 1,
+        "record": {
+          "win": 1,
+          "loss": 5
+        },
+        "resistance": 0.3333,
+        "opponentsResistance": 0.3935,
+        "outcome": "Eliminado en fase suiza"
+      },
+      {
+        "rank": 30,
+        "playerId": "p_tania-duran-vicente-cc6c24",
+        "name": "Tania Durán Vicente",
+        "chesscomUsername": "eskimogrrrl77",
+        "seed": 30,
+        "points": 1,
+        "record": {
+          "win": 1,
+          "loss": 5
+        },
+        "resistance": 0.2778,
+        "opponentsResistance": 0.3704,
+        "outcome": "Eliminado en fase suiza"
+      },
+      {
+        "rank": 31,
+        "playerId": "p_adrian-alamo-castro-b9b27d",
+        "name": "Adrián Álamo Castro",
+        "chesscomUsername": "regis_occisor",
+        "seed": 31,
+        "points": 0,
+        "record": {
+          "win": 0,
+          "loss": 6
+        },
+        "resistance": 0.3611,
+        "opponentsResistance": 0.3333,
+        "outcome": "Eliminado en fase suiza"
+      },
+      {
+        "rank": 32,
+        "playerId": "p_oscar-marin-flores-a2cc66",
+        "name": "Óscar Marín Flores",
+        "chesscomUsername": "oscaarmfl",
+        "seed": 32,
+        "points": 0,
+        "record": {
+          "win": 0,
+          "loss": 6
+        },
+        "resistance": 0.3056,
+        "opponentsResistance": 0.3741,
+        "outcome": "Eliminado en fase suiza"
+      },
+      {
+        "rank": 33,
+        "playerId": "p_erik-nogues-lavin-8b1828",
+        "name": "Erik Nogués Lavín",
+        "chesscomUsername": "E-Kasiparov",
+        "seed": 33,
+        "points": 0,
+        "record": {
+          "win": 0,
+          "loss": 6
+        },
+        "resistance": 0.2222,
+        "opponentsResistance": 0.3361,
+        "outcome": "Eliminado en fase suiza"
+      }
+    ]
+  }
 }

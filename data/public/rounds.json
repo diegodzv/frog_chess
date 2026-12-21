@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T13:25:53.666Z",
-  "phase": "stage-one",
-  "currentRound": 6,
+  "updatedAt": "2026-12-21T00:33:09.672Z",
+  "phase": "stage-two",
+  "currentRound": 7,
   "rounds": [
     {
       "number": 1,
@@ -83,7 +83,7 @@
             "seed": 30,
             "record": {
               "win": 1,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -363,7 +363,7 @@
             "seed": 33,
             "record": {
               "win": 0,
-              "loss": 5
+              "loss": 6
             },
             "recordAtPairing": {
               "win": 0,
@@ -1281,7 +1281,7 @@
             "seed": 30,
             "record": {
               "win": 1,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -1467,7 +1467,7 @@
             "seed": 33,
             "record": {
               "win": 0,
-              "loss": 5
+              "loss": 6
             },
             "recordAtPairing": {
               "win": 0,
@@ -2160,7 +2160,7 @@
             "seed": 33,
             "record": {
               "win": 0,
-              "loss": 5
+              "loss": 6
             },
             "recordAtPairing": {
               "win": 0,
@@ -2299,7 +2299,7 @@
             "seed": 30,
             "record": {
               "win": 1,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -3056,7 +3056,7 @@
             "seed": 30,
             "record": {
               "win": 1,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -3087,7 +3087,7 @@
             "seed": 33,
             "record": {
               "win": 0,
-              "loss": 5
+              "loss": 6
             },
             "recordAtPairing": {
               "win": 0,
@@ -3835,7 +3835,7 @@
             "seed": 30,
             "record": {
               "win": 1,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 0,
@@ -3868,7 +3868,7 @@
             "seed": 33,
             "record": {
               "win": 0,
-              "loss": 5
+              "loss": 6
             },
             "recordAtPairing": {
               "win": 0,
@@ -3939,8 +3939,8 @@
       "label": "Ronda 6",
       "bestOf": 1,
       "startedAt": "2026-12-14T08:00:00.000Z",
-      "endedAt": null,
-      "current": true,
+      "endedAt": "2026-12-21T00:33:09.652Z",
+      "current": false,
       "pairings": [
         {
           "matchId": "11a000fc-7816-442d-b289-36453177ada7",
@@ -4611,7 +4611,7 @@
             "seed": 30,
             "record": {
               "win": 1,
-              "loss": 4
+              "loss": 5
             },
             "recordAtPairing": {
               "win": 1,
@@ -4625,7 +4625,7 @@
             "seed": 33,
             "record": {
               "win": 0,
-              "loss": 5
+              "loss": 6
             },
             "recordAtPairing": {
               "win": 0,
@@ -4634,11 +4634,15 @@
           },
           "bye": false,
           "assigned": null,
-          "status": "pending",
-          "score": null,
+          "status": "complete",
+          "score": {
+            "p1": 0,
+            "p2": 0,
+            "draws": 0
+          },
           "winner": null,
           "games": null,
-          "manual": null,
+          "manual": "double",
           "coinToss": false,
           "reorganized": false
         },
@@ -4712,6 +4716,345 @@
           "status": "bye",
           "score": null,
           "winner": "p1",
+          "games": null,
+          "manual": null,
+          "coinToss": false,
+          "reorganized": false
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "phase": "stage-two",
+      "label": "Octavos de final",
+      "bestOf": 1,
+      "startedAt": "2026-12-21T00:33:09.652Z",
+      "endedAt": null,
+      "current": true,
+      "pairings": [
+        {
+          "matchId": "67d88a25-fa1a-409b-ba58-048a3b0dfa61",
+          "table": 1,
+          "player1": {
+            "id": "p_david-del-blanco-taranilla-dc5ea2",
+            "name": "David Del Blanco Taranilla",
+            "chesscomUsername": "kronista",
+            "seed": 1,
+            "record": {
+              "win": 6,
+              "loss": 0
+            },
+            "recordAtPairing": {
+              "win": 6,
+              "loss": 0
+            }
+          },
+          "player2": {
+            "id": "p_hector-rodriguez-vegue-bd3889",
+            "name": "Héctor Rodríguez Vegue",
+            "chesscomUsername": "Vegue82",
+            "seed": 16,
+            "record": {
+              "win": 3,
+              "loss": 3
+            },
+            "recordAtPairing": {
+              "win": 3,
+              "loss": 3
+            }
+          },
+          "bye": false,
+          "assigned": null,
+          "status": "pending",
+          "score": null,
+          "winner": null,
+          "games": null,
+          "manual": null,
+          "coinToss": false,
+          "reorganized": false
+        },
+        {
+          "matchId": "53977646-aa6c-4db4-802e-ae537b19fe45",
+          "table": 2,
+          "player1": {
+            "id": "p_diego-morante-parra-32c467",
+            "name": "Diego Morante Parra",
+            "chesscomUsername": "diegommmmmmm",
+            "seed": 8,
+            "record": {
+              "win": 4,
+              "loss": 2
+            },
+            "recordAtPairing": {
+              "win": 4,
+              "loss": 2
+            }
+          },
+          "player2": {
+            "id": "p_luis-gontan-moreno-651b3b",
+            "name": "Luis Gontán Moreno",
+            "chesscomUsername": "luisGM1985",
+            "seed": 9,
+            "record": {
+              "win": 4,
+              "loss": 2
+            },
+            "recordAtPairing": {
+              "win": 4,
+              "loss": 2
+            }
+          },
+          "bye": false,
+          "assigned": null,
+          "status": "pending",
+          "score": null,
+          "winner": null,
+          "games": null,
+          "manual": null,
+          "coinToss": false,
+          "reorganized": false
+        },
+        {
+          "matchId": "1cb84908-d344-4390-91f5-019ac0c211f1",
+          "table": 3,
+          "player1": {
+            "id": "p_miguel-aragon-lazcano-29de38",
+            "name": "Miguel Aragón Lazcano",
+            "chesscomUsername": "MlllKlll",
+            "seed": 4,
+            "record": {
+              "win": 4,
+              "loss": 2
+            },
+            "recordAtPairing": {
+              "win": 4,
+              "loss": 2
+            }
+          },
+          "player2": {
+            "id": "p_lucas-llobet-cusi-354632",
+            "name": "Lucas Llobet Cusi",
+            "chesscomUsername": "Lucasllobet",
+            "seed": 13,
+            "record": {
+              "win": 3,
+              "loss": 3
+            },
+            "recordAtPairing": {
+              "win": 3,
+              "loss": 3
+            }
+          },
+          "bye": false,
+          "assigned": null,
+          "status": "pending",
+          "score": null,
+          "winner": null,
+          "games": null,
+          "manual": null,
+          "coinToss": false,
+          "reorganized": false
+        },
+        {
+          "matchId": "58baa66c-84bc-4ac0-9e84-3313d2b3b75c",
+          "table": 4,
+          "player1": {
+            "id": "p_alejandro-garcia-castillo-58ed7d",
+            "name": "Alejandro García Castillo",
+            "chesscomUsername": "AGarcia98",
+            "seed": 5,
+            "record": {
+              "win": 4,
+              "loss": 2
+            },
+            "recordAtPairing": {
+              "win": 4,
+              "loss": 2
+            }
+          },
+          "player2": {
+            "id": "p_daniel-alocen-pinillos-a8390a",
+            "name": "Daniel Alocen Pinillos",
+            "chesscomUsername": "PerfectRiver",
+            "seed": 12,
+            "record": {
+              "win": 3,
+              "loss": 3
+            },
+            "recordAtPairing": {
+              "win": 3,
+              "loss": 3
+            }
+          },
+          "bye": false,
+          "assigned": null,
+          "status": "pending",
+          "score": null,
+          "winner": null,
+          "games": null,
+          "manual": null,
+          "coinToss": false,
+          "reorganized": false
+        },
+        {
+          "matchId": "2f68cc43-ce49-47cb-ac98-99f634f63160",
+          "table": 5,
+          "player1": {
+            "id": "p_alberto-ruiz-rancano-41fb08",
+            "name": "Alberto Ruiz Rancaño",
+            "chesscomUsername": "TheGambel99",
+            "seed": 2,
+            "record": {
+              "win": 5,
+              "loss": 1
+            },
+            "recordAtPairing": {
+              "win": 5,
+              "loss": 1
+            }
+          },
+          "player2": {
+            "id": "p_andres-chica-linares-885e0c",
+            "name": "Andrés Chica Linares",
+            "chesscomUsername": "sensuao",
+            "seed": 15,
+            "record": {
+              "win": 3,
+              "loss": 3
+            },
+            "recordAtPairing": {
+              "win": 3,
+              "loss": 3
+            }
+          },
+          "bye": false,
+          "assigned": null,
+          "status": "pending",
+          "score": null,
+          "winner": null,
+          "games": null,
+          "manual": null,
+          "coinToss": false,
+          "reorganized": false
+        },
+        {
+          "matchId": "791b92a5-d0b4-4d45-937b-26eb8a429502",
+          "table": 6,
+          "player1": {
+            "id": "p_pedro-atares-rodriguez-44b837",
+            "name": "Pedro Atarés Rodríguez",
+            "chesscomUsername": "CharlesDegoulash",
+            "seed": 7,
+            "record": {
+              "win": 4,
+              "loss": 2
+            },
+            "recordAtPairing": {
+              "win": 4,
+              "loss": 2
+            }
+          },
+          "player2": {
+            "id": "p_antonio-manuel-martin-garcia-c24f9d",
+            "name": "Antonio Manuel Martín García",
+            "chesscomUsername": "PangWM",
+            "seed": 10,
+            "record": {
+              "win": 4,
+              "loss": 2
+            },
+            "recordAtPairing": {
+              "win": 4,
+              "loss": 2
+            }
+          },
+          "bye": false,
+          "assigned": null,
+          "status": "pending",
+          "score": null,
+          "winner": null,
+          "games": null,
+          "manual": null,
+          "coinToss": false,
+          "reorganized": false
+        },
+        {
+          "matchId": "755489c0-dd00-4d6c-861e-db122ee76424",
+          "table": 7,
+          "player1": {
+            "id": "p_sergio-bernardez-molina-7de06b",
+            "name": "Sergio Bernardez Molina",
+            "chesscomUsername": "sergiako_98",
+            "seed": 3,
+            "record": {
+              "win": 4,
+              "loss": 2
+            },
+            "recordAtPairing": {
+              "win": 4,
+              "loss": 2
+            }
+          },
+          "player2": {
+            "id": "p_angel-tena-jimenez-b2ec4e",
+            "name": "Ángel Tena Jiménez",
+            "chesscomUsername": "angeltena26",
+            "seed": 14,
+            "record": {
+              "win": 3,
+              "loss": 3
+            },
+            "recordAtPairing": {
+              "win": 3,
+              "loss": 3
+            }
+          },
+          "bye": false,
+          "assigned": null,
+          "status": "pending",
+          "score": null,
+          "winner": null,
+          "games": null,
+          "manual": null,
+          "coinToss": false,
+          "reorganized": false
+        },
+        {
+          "matchId": "ad7f3b79-b9a5-462f-bb53-dcd9091faf6a",
+          "table": 8,
+          "player1": {
+            "id": "p_miguel-mateo-garcia-dd90a3",
+            "name": "Miguel Mateo García",
+            "chesscomUsername": "ISacMyQueen",
+            "seed": 6,
+            "record": {
+              "win": 4,
+              "loss": 2
+            },
+            "recordAtPairing": {
+              "win": 4,
+              "loss": 2
+            }
+          },
+          "player2": {
+            "id": "p_josep-oriol-elias-albajes-31219d",
+            "name": "Josep Oriol Elias Albajes",
+            "chesscomUsername": "iLostTheGame420",
+            "seed": 11,
+            "record": {
+              "win": 3,
+              "loss": 3
+            },
+            "recordAtPairing": {
+              "win": 3,
+              "loss": 3
+            }
+          },
+          "bye": false,
+          "assigned": null,
+          "status": "pending",
+          "score": null,
+          "winner": null,
           "games": null,
           "manual": null,
           "coinToss": false,

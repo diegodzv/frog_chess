@@ -123,6 +123,15 @@
       "loser": "Lucasllobet",
       "reason": "rival no responde",
       "applied": true
+    },
+    {
+      "players": [
+        "eskimogrrrl77",
+        "E-Kasiparov"
+      ],
+      "outcome": "double_forfeit",
+      "reason": "partida no jugada",
+      "applied": true
     }
   ]
 }

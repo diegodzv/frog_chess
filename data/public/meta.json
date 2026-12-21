@@ -1,8 +1,8 @@
 {
   "name": "Frog Chess",
-  "phase": "stage-one",
-  "currentRound": 6,
-  "currentRoundLabel": "Ronda 6",
+  "phase": "stage-two",
+  "currentRound": 7,
+  "currentRoundLabel": "Octavos de final",
   "swissRounds": 6,
   "playoffCutoff": 16,
   "series": {
@@ -18,5 +18,5 @@
     "max": 200
   },
   "champion": null,
-  "updatedAt": "2026-12-14T08:21:07.387Z"
+  "updatedAt": "2026-12-21T00:33:09.672Z"
 }
