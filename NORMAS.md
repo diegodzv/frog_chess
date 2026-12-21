@@ -72,7 +72,12 @@ Cómo se calcula exactamente:
 - **Resistencia** = suma del porcentaje de victorias de tus rivales ÷ número de rivales.
 - **Resistencia de los rivales** = suma de la resistencia de tus rivales ÷ número de rivales.
 - Son **rivales** todos aquellos con quienes tienes un encuentro con resultado, también si no se jugó y se dio por perdido. El bye no es un rival, y la partida de la semana no cuenta hasta que tiene resultado.
-- Se usa el récord **actual** de tus rivales, así que tu resistencia cambia cada semana según les vaya a ellos, aunque tú no juegues.
+- Durante la fase suiza se usa el récord **actual** de tus rivales, así que tu resistencia cambia cada semana según les vaya a ellos, aunque tú no juegues.
+
+Al terminar la fase suiza hay dos clasificaciones:
+
+- **Clasificación tras la fase suiza.** Queda congelada tal como acabó la última ronda suiza. Es la que decide quién pasa a las eliminatorias, y lo que pase en el cuadro no la cambia.
+- **Clasificación final.** Primero van quienes juegan las eliminatorias, según la ronda a la que llega cada uno (campeón, finalista, semifinalistas…); dentro de cada grupo se ordena por puntos y resistencia de todo el torneo, contando también las eliminatorias. Después va el resto, en el mismo orden y con la misma resistencia con que acabaron la fase suiza: los resultados de las eliminatorias no cambian ni el puesto ni la resistencia de quien no se clasificó.
 
 ## Eliminatorias
 

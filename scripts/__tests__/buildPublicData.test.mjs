@@ -158,7 +158,7 @@ test('every pairing has a winner, except a double forfeit which counts as a loss
   }
 });
 
-test('overall standings: only once the bracket exists; champion first, then by elimination round, then the rest by points and resistance', () => {
+test('overall standings: only once the bracket exists; champion first, then by elimination round, then the rest frozen as the swiss stage ended', () => {
   const swissOnly = derive(simulateTournament({ config, playerCount: 20, seed: 2, stopAt: { round: 3, resolvedShare: 0.5 } }));
   assert.equal(swissOnly['standings.json'].final, null);
 
@@ -171,12 +171,15 @@ test('overall standings: only once the bracket exists; champion first, then by e
   assert.deepEqual(final.rows.slice(2, 4).map((r) => r.outcome), ['Eliminado en semifinales', 'Eliminado en semifinales']);
   assert.ok(final.rows.slice(cutoff).every((r) => r.outcome === 'Eliminado en fase suiza'));
 
-  // Inside a group: more points first, then more resistance (both over the whole tournament).
+  // Those who did not qualify stay exactly as the swiss stage ended: same order, points and resistance (bracket
+  // games played by their former opponents don't move them).
   const rest = final.rows.slice(cutoff);
-  for (let i = 1; i < rest.length; i++) {
-    const [a, b] = [rest[i - 1], rest[i]];
-    assert.ok(a.points > b.points || (a.points === b.points && a.resistance >= b.resistance), `${a.name} antes que ${b.name}`);
-  }
+  const swissRest = files['standings.json'].rows.filter((r) => !r.qualified);
+  assert.deepEqual(
+    rest.map((r) => [r.playerId, r.points, r.resistance, r.opponentsResistance]),
+    swissRest.map((r) => [r.playerId, r.points, r.resistance, r.opponentsResistance])
+  );
+  assert.deepEqual(rest.map((r) => r.rank), swissRest.map((_, i) => cutoff + i + 1));
   // Records include the bracket: the champion won every bracket round on top of the swiss ones.
   const swissRow = files['standings.json'].rows.find((r) => r.playerId === final.rows[0].playerId);
   assert.equal(final.rows[0].record.win, swissRow.record.win + Math.log2(cutoff));

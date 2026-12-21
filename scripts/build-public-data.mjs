@@ -214,19 +214,47 @@ function buildStandings({ tournament, engine, seeds, now }) {
     for (const row of rows) Object.assign(row, { rank: 1, qualified: false });
   }
 
-  return { ...emptyResult, rows, final: bracketStarted ? buildFinalStandings(engine, seeds, outcomes, tournament.phase) : null };
+  return {
+    ...emptyResult,
+    rows,
+    final: bracketStarted ? buildFinalStandings(engine, seeds, outcomes, tournament.phase, { inBracket, swissRows: rows }) : null
+  };
 }
 
 /**
- * Overall standings once the bracket exists (the library's own ranking, as in Play! Pokémon): players still
- * alive, then the eliminated ones by the round they fell in, then the rest. Inside each group: points over the
- * whole tournament, then resistance over the whole tournament.
+ * Overall standings once the bracket exists: first the bracket players, by how far they got (the furthest round
+ * reached, and in it still alive or the winner above the one who lost there), then points, resistance and the
+ * opponents' resistance over the whole tournament (finished games only, as shown); then everybody else exactly as
+ * the swiss stage ended (as in Play! Pokémon): their order and resistance are frozen, so bracket games they did not
+ * play never move them.
  */
-function buildFinalStandings(engine, seeds, outcomes, phase) {
+function buildFinalStandings(engine, seeds, outcomes, phase, { inBracket, swissRows }) {
   const records = seriesRecords(engine, Infinity);
-  const scores = engine.getStandings();
-  const resistance = resistanceOf(engine, scores, Infinity);
-  const rows = scores.map((s, i) => {
+  const all = engine.getStandings();
+  const resistance = resistanceOf(engine, all, Infinity);
+  const lastSwiss = getLastSwissRound(engine);
+  // 2 × furthest bracket round reached, +1 unless they lost there (still to play, or won it).
+  const reached = new Map();
+  for (const m of engine.getMatches().filter((x) => x.round > lastSwiss)) {
+    for (const [id, side] of [[m.player1.id, 'p1'], [m.player2.id, 'p2']]) {
+      if (!id) continue;
+      const lost = isResolved(m) && pairingWinner(m) !== side;
+      reached.set(id, Math.max(reached.get(id) ?? 0, 2 * m.round + (lost ? 0 : 1)));
+    }
+  }
+  const scores = all
+    .filter((s) => inBracket.has(s.player.getId()))
+    .map((s, order) => ({ s, order, id: s.player.getId() }))
+    .sort(
+      (a, b) =>
+        (reached.get(b.id) ?? 0) - (reached.get(a.id) ?? 0) ||
+        b.s.matchPoints - a.s.matchPoints ||
+        resistance(b.id).resistance - resistance(a.id).resistance ||
+        resistance(b.id).opponentsResistance - resistance(a.id).opponentsResistance ||
+        a.order - b.order
+    )
+    .map((x) => x.s);
+  const bracketRows = scores.map((s, i) => {
     const id = s.player.getId();
     const r = records.get(id) ?? { win: 0, loss: 0 };
     return {
@@ -239,11 +267,24 @@ function buildFinalStandings(engine, seeds, outcomes, phase) {
       record: { win: r.win, loss: r.loss },
       resistance: round4(resistance(id).resistance),
       opponentsResistance: round4(resistance(id).opponentsResistance),
-      outcome: s.player.getMeta().dropped
-        ? 'Retirado'
-        : (outcomes.get(id) ?? (s.player.isActive() ? 'En juego' : 'Eliminado en fase suiza'))
+      outcome: s.player.getMeta().dropped ? 'Retirado' : (outcomes.get(id) ?? 'En juego')
     };
   });
+  const swissOnly = swissRows
+    .filter((r) => !inBracket.has(r.playerId))
+    .map((r, i) => ({
+      rank: bracketRows.length + i + 1,
+      playerId: r.playerId,
+      name: r.name,
+      chesscomUsername: r.chesscomUsername,
+      seed: seeds.get(r.playerId) ?? null,
+      points: r.points,
+      record: r.record,
+      resistance: r.resistance,
+      opponentsResistance: r.opponentsResistance,
+      outcome: r.dropped ? 'Retirado' : 'Eliminado en fase suiza'
+    }));
+  const rows = [...bracketRows, ...swissOnly];
   return { provisional: phase !== 'complete', rows };
 }
 
