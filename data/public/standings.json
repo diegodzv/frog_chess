@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:33:09.672Z",
+  "updatedAt": "2026-12-21T00:37:53.404Z",
   "phase": "stage-two",
   "round": 7,
   "cutoff": 16,
@@ -24,7 +24,7 @@
       "opponentsResistance": 0.6019,
       "qualified": true,
       "dropped": false,
-      "outcome": "En juego"
+      "outcome": "Clasificado"
     },
     {
       "rank": 2,
@@ -46,7 +46,7 @@
       "opponentsResistance": 0.5685,
       "qualified": true,
       "dropped": false,
-      "outcome": "En juego"
+      "outcome": "Clasificado"
     },
     {
       "rank": 3,
@@ -68,7 +68,7 @@
       "opponentsResistance": 0.5231,
       "qualified": true,
       "dropped": false,
-      "outcome": "En juego"
+      "outcome": "Clasificado"
     },
     {
       "rank": 4,
@@ -90,7 +90,7 @@
       "opponentsResistance": 0.5185,
       "qualified": true,
       "dropped": false,
-      "outcome": "En juego"
+      "outcome": "Clasificado"
     },
     {
       "rank": 5,
@@ -112,7 +112,7 @@
       "opponentsResistance": 0.5602,
       "qualified": true,
       "dropped": false,
-      "outcome": "En juego"
+      "outcome": "Clasificado"
     },
     {
       "rank": 6,
@@ -134,7 +134,7 @@
       "opponentsResistance": 0.5185,
       "qualified": true,
       "dropped": false,
-      "outcome": "En juego"
+      "outcome": "Clasificado"
     },
     {
       "rank": 7,
@@ -156,7 +156,7 @@
       "opponentsResistance": 0.5301,
       "qualified": true,
       "dropped": false,
-      "outcome": "En juego"
+      "outcome": "Clasificado"
     },
     {
       "rank": 8,
@@ -178,7 +178,7 @@
       "opponentsResistance": 0.5231,
       "qualified": true,
       "dropped": false,
-      "outcome": "En juego"
+      "outcome": "Clasificado"
     },
     {
       "rank": 9,
@@ -200,7 +200,7 @@
       "opponentsResistance": 0.4907,
       "qualified": true,
       "dropped": false,
-      "outcome": "En juego"
+      "outcome": "Clasificado"
     },
     {
       "rank": 10,
@@ -222,7 +222,7 @@
       "opponentsResistance": 0.5093,
       "qualified": true,
       "dropped": false,
-      "outcome": "En juego"
+      "outcome": "Clasificado"
     },
     {
       "rank": 11,
@@ -244,7 +244,7 @@
       "opponentsResistance": 0.5037,
       "qualified": true,
       "dropped": false,
-      "outcome": "En juego"
+      "outcome": "Clasificado"
     },
     {
       "rank": 12,
@@ -266,7 +266,7 @@
       "opponentsResistance": 0.4722,
       "qualified": true,
       "dropped": false,
-      "outcome": "En juego"
+      "outcome": "Clasificado"
     },
     {
       "rank": 13,
@@ -288,7 +288,7 @@
       "opponentsResistance": 0.4657,
       "qualified": true,
       "dropped": false,
-      "outcome": "En juego"
+      "outcome": "Clasificado"
     },
     {
       "rank": 14,
@@ -310,7 +310,7 @@
       "opponentsResistance": 0.4787,
       "qualified": true,
       "dropped": false,
-      "outcome": "En juego"
+      "outcome": "Clasificado"
     },
     {
       "rank": 15,
@@ -332,7 +332,7 @@
       "opponentsResistance": 0.4667,
       "qualified": true,
       "dropped": false,
-      "outcome": "En juego"
+      "outcome": "Clasificado"
     },
     {
       "rank": 16,
@@ -354,7 +354,7 @@
       "opponentsResistance": 0.4444,
       "qualified": true,
       "dropped": false,
-      "outcome": "En juego"
+      "outcome": "Clasificado"
     },
     {
       "rank": 17,

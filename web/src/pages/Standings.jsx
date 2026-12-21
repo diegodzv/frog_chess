@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Nav } from '../components/Nav.jsx';
 import { useJson } from '../hooks/useJson.js';
 import { useUpdatedAt } from '../hooks/useUpdatedAt.js';
@@ -14,7 +15,9 @@ function OutcomeCell({ row, provisional }) {
         ? 'outcome-champion'
         : row.outcome === 'Finalista' || row.outcome === 'En juego'
           ? 'outcome-final'
-          : 'outcome-out';
+          : row.outcome === 'Clasificado'
+            ? 'outcome-qualified'
+            : 'outcome-out';
     return <span className={cls}>{row.outcome}</span>;
   }
   if (row.qualified) {
@@ -37,7 +40,7 @@ function PlayerCell({ row }) {
 function FinalStandings({ final }) {
   return (
     <>
-      <h2>Clasificación general{final.provisional ? ' (provisional)' : ''}</h2>
+      <h2>Clasificación final{final.provisional ? ' (provisional)' : ''}</h2>
       <div className="table-wrap">
         <table className="standings">
           <thead>
@@ -70,7 +73,6 @@ function FinalStandings({ final }) {
           </tbody>
         </table>
       </div>
-      <h2>Fase suiza</h2>
     </>
   );
 }
@@ -84,6 +86,18 @@ export function Standings() {
   const provisional = standings?.phase === 'stage-one';
   const started = rows.length > 0;
   const lastQualifiedRank = Math.max(0, ...rows.filter((r) => r.qualified).map((r) => r.rank));
+  // Once the bracket exists there are two tables, one at a time: the final standings and the swiss standings as
+  // they ended. ?vista=final|suiza picks one (a link can point straight at it); by default the swiss one until
+  // there is a champion.
+  const [view, setView] = useState(() => new URLSearchParams(window.location.search).get('vista'));
+  const final = standings?.final ?? null;
+  const shown = !final ? 'suiza' : view === 'final' || view === 'suiza' ? view : standings.phase === 'complete' ? 'final' : 'suiza';
+  const choose = (v) => {
+    setView(v);
+    const url = new URL(window.location.href);
+    url.searchParams.set('vista', v);
+    window.history.replaceState(null, '', url);
+  };
 
   return (
     <div className="page wide">
@@ -113,42 +127,59 @@ export function Standings() {
 
       {started && (
         <>
-          {standings.final && <FinalStandings final={standings.final} />}
-          <div className="table-wrap">
-            <table className="standings">
-              <thead>
-                <tr>
-                  <th>#</th>
-                  <th>Jugador</th>
-                  <th title="Puntos: 1 por cada encuentro ganado (el bye cuenta como victoria)">Pts</th>
-                  <th title="Encuentros (series): ganados-perdidos">V-D</th>
-                  <th title="Resistencia: porcentaje de victorias medio de tus rivales">Resist.</th>
-                  <th title="Resistencia media de tus rivales">Resist. rivales</th>
-                  <th>Estado</th>
-                </tr>
-              </thead>
-              <tbody>
-                {rows.map((row) => (
-                  <tr
-                    key={row.playerId}
-                    className={`${row.qualified ? 'qualified' : ''} ${row.rank === lastQualifiedRank ? 'cutoff-line' : ''}`}
-                  >
-                    <td className="num">{row.rank}</td>
-                    <td>
-                      <PlayerCell row={row} />
-                    </td>
-                    <td className="num strong">{row.points}</td>
-                    <td className="num">{vd(row.record)}</td>
-                    <td className="num">{pct(row.resistance)}</td>
-                    <td className="num">{pct(row.opponentsResistance)}</td>
-                    <td>
-                      <OutcomeCell row={row} provisional={provisional} />
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          {final && (
+            <div className="round-tabs" role="tablist">
+              {[
+                ['final', 'Final'],
+                ['suiza', 'Fase suiza']
+              ].map(([v, label]) => (
+                <button key={v} role="tab" aria-selected={shown === v} className={shown === v ? 'active' : ''} onClick={() => choose(v)}>
+                  {label}
+                </button>
+              ))}
+            </div>
+          )}
+          {shown === 'final' && <FinalStandings final={final} />}
+          {shown === 'suiza' && (
+            <>
+              {final && <h2>Clasificación tras la fase suiza</h2>}
+              <div className="table-wrap">
+                <table className="standings">
+                  <thead>
+                    <tr>
+                      <th>#</th>
+                      <th>Jugador</th>
+                      <th title="Puntos: 1 por cada encuentro ganado (el bye cuenta como victoria)">Pts</th>
+                      <th title="Encuentros (series): ganados-perdidos">V-D</th>
+                      <th title="Resistencia: porcentaje de victorias medio de tus rivales">Resist.</th>
+                      <th title="Resistencia media de tus rivales">Resist. rivales</th>
+                      <th>Estado</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {rows.map((row) => (
+                      <tr
+                        key={row.playerId}
+                        className={`${row.qualified ? 'qualified' : ''} ${row.rank === lastQualifiedRank ? 'cutoff-line' : ''}`}
+                      >
+                        <td className="num">{row.rank}</td>
+                        <td>
+                          <PlayerCell row={row} />
+                        </td>
+                        <td className="num strong">{row.points}</td>
+                        <td className="num">{vd(row.record)}</td>
+                        <td className="num">{pct(row.resistance)}</td>
+                        <td className="num">{pct(row.opponentsResistance)}</td>
+                        <td>
+                          <OutcomeCell row={row} provisional={provisional} />
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </>
+          )}
         </>
       )}
     </div>

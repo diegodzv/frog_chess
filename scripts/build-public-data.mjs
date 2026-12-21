@@ -184,6 +184,8 @@ function buildStandings({ tournament, engine, seeds, now }) {
     const id = s.player.getId();
     const r = records.get(id) ?? { win: 0, loss: 0, gameWin: 0, gameLoss: 0, gameDraw: 0, byes: 0 };
     const dropped = Boolean(s.player.getMeta().dropped);
+    // Once the bracket exists this table is the swiss standings as they ended: a later drop doesn't change it.
+    const droppedInSwiss = dropped && !(bracketStarted && s.player.getMeta().dropped.round > lastSwiss);
     const qualified = bracketStarted ? inBracket.has(id) : cutoff != null && !dropped && placesTaken++ < cutoff;
     return {
       rank: i + 1,
@@ -198,13 +200,10 @@ function buildStandings({ tournament, engine, seeds, now }) {
       resistance: round4(res),
       opponentsResistance: round4(oppRes),
       qualified,
-      dropped,
-      // Once the bracket exists: how far they got. Before that, `qualified` is only provisional.
-      outcome: dropped
-        ? 'Retirado'
-        : bracketStarted
-          ? (outcomes.get(id) ?? (qualified ? 'En juego' : 'Eliminado en fase suiza'))
-          : null
+      dropped: droppedInSwiss,
+      // Once the bracket exists: frozen at the end of the swiss stage (how far each one got in the bracket is in
+      // `final`). Before that, `qualified` is only provisional.
+      outcome: droppedInSwiss ? 'Retirado' : bracketStarted ? (qualified ? 'Clasificado' : 'Eliminado en fase suiza') : null
     };
   });
 

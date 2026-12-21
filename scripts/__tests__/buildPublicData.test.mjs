@@ -60,9 +60,12 @@ test('finished 20-player tournament: standings, rounds, bracket and champion are
   const { champion } = files['bracket.json'];
   assert.ok(champion);
   assert.equal(files['meta.json'].champion.id, champion.id);
-  assert.equal(rows.find((r) => r.playerId === champion.id).outcome, 'Campeón');
-  assert.equal(rows.filter((r) => r.outcome === 'Finalista').length, 1);
+  // The swiss table stays as the swiss stage ended; how far each player got is in the final standings.
+  assert.equal(rows.filter((r) => r.outcome === 'Clasificado').length, 8);
   assert.equal(rows.filter((r) => r.outcome === 'Eliminado en fase suiza').length, 12);
+  const final = files['standings.json'].final.rows;
+  assert.equal(final.find((r) => r.playerId === champion.id).outcome, 'Campeón');
+  assert.equal(final.filter((r) => r.outcome === 'Finalista').length, 1);
 
   const labels = files['bracket.json'].rounds.map((r) => [r.label, r.bestOf, r.matches.length]);
   assert.deepEqual(labels, [['Cuartos de final', 3, 4], ['Semifinales', 5, 2], ['Final', 5, 1]]);
