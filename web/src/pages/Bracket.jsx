@@ -87,7 +87,12 @@ export function Bracket() {
                 </h3>
                 <div className="bracket-matches">
                   {round.matches.map((match) => (
-                    <BracketMatch key={match.matchId} match={match} />
+                    // Each match gets an equal share of the column, so it sits level with the middle of its two
+                    // feeders; the lines and arrows between rounds are drawn in CSS from these cells.
+                    <div className="bcell" key={match.matchId}>
+                      <span className="barrow" aria-hidden="true" />
+                      <BracketMatch match={match} />
+                    </div>
                   ))}
                 </div>
               </div>
