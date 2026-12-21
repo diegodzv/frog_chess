@@ -490,6 +490,12 @@ table.standings tr.cutoff-line td {
   color: var(--muted);
 }
 
+.bname {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
 .bscore {
   text-align: right;
   font-variant-numeric: tabular-nums;

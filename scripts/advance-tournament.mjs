@@ -222,7 +222,7 @@ async function manualResult() {
       console.log(`::warning::${a} - ${b}: la partida ya tiene resultado (de chess.com); se ignora el resultado manual.`);
       return;
     }
-    throw new Error(`No hay ninguna partida pendiente de la ronda ${tournament.currentRound} entre "${a}" y "${b}". Revisa los usuarios (en la web, pestaña Rondas) o si esa partida ya tiene resultado.`);
+    throw new Error(`No hay ninguna partida pendiente de la ronda ${tournament.currentRound} entre "${a}" y "${b}". Revisa los usuarios (en la web, pestañas Fase suiza y Fase final) o si esa partida ya tiene resultado.`);
   }
   await writeJson('overrides.json', withEntry);
   console.log(kind === 'double_forfeit' ? `Resultado: ${a} y ${b} pierden los dos.` : `Resultado: gana ${a} a ${b}${kind === 'coin_toss' ? ' (sorteo)' : ''}.`);

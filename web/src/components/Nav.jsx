@@ -3,7 +3,7 @@ import { datasetKey, withDataset } from '../dataset.js';
 
 const LINKS = [
   { href: 'index.html', label: 'Clasificación', key: 'standings' },
-  { href: 'round.html', label: 'Rondas', key: 'round' },
+  { href: 'round.html', label: 'Fase suiza', key: 'round' },
   { href: 'bracket.html', label: 'Fase final', key: 'bracket' },
   { href: 'stats.html', label: 'Estadísticas', key: 'stats' },
   { href: 'normas.html', label: 'Normas', key: 'normas' }

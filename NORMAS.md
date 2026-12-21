@@ -29,7 +29,7 @@ Cada ronda suiza, y también los octavos y los cuartos de final, dura una semana
 ## Cómo retar a tu rival en chess.com
 
 1. **Crear la cuenta** (si no la tienes): entra en [chess.com](https://www.chess.com), pulsa **Regístrate** y elige un nombre de usuario. Es gratis; no hace falta ninguna suscripción.
-2. **Encontrar a tu rival**: en la pestaña **Rondas** de la web del torneo, junto a su nombre está su usuario de chess.com (@usuario), con un enlace a su perfil.
+2. **Encontrar a tu rival**: en la pestaña **Fase suiza** de la web del torneo (**Fase final** en las eliminatorias), junto a su nombre está su usuario de chess.com (@usuario), con un enlace a su perfil.
 3. **Retarle**: en chess.com, **Jugar → Jugar online → Desafío personalizado** (o el botón **Desafiar** de su perfil). Escribe su usuario y ajusta:
    - **Ritmo**: 10 minutos cada persona (viene por defecto, no hace falta tocar nada).
    - **Puntuable**: desactivado. Son partidas amistosas.

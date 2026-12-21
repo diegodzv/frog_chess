@@ -4,11 +4,21 @@ import { dataUrl } from '../dataset.js';
 
 function Slot({ player, score, won, lost }) {
   return (
-    <div
-      className={`bslot ${won ? 'won' : ''} ${lost ? 'lost' : ''}`}
-      title={player?.chesscomUsername ? `chess.com: @${player.chesscomUsername}` : undefined}
-    >
-      <span className="bname">{player?.name ?? 'Por determinar'}</span>
+    <div className={`bslot ${won ? 'won' : ''} ${lost ? 'lost' : ''}`}>
+      <span className="bname">
+        <span>{player?.name ?? 'Por determinar'}</span>
+        {player?.chesscomUsername && (
+          <a
+            className="cc-user"
+            href={`https://www.chess.com/member/${player.chesscomUsername}`}
+            target="_blank"
+            rel="noreferrer"
+            title="Abrir el perfil en chess.com para retarle"
+          >
+            @{player.chesscomUsername}
+          </a>
+        )}
+      </span>
       <span className="bscore">{score ?? ''}</span>
     </div>
   );

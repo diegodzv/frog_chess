@@ -90,7 +90,8 @@ export function Round() {
   const updatedAt = useUpdatedAt(data?.updatedAt);
   const [selected, setSelected] = useState(() => Number(new URLSearchParams(window.location.search).get('round')) || null);
 
-  const rounds = data?.rounds ?? [];
+  // Swiss rounds only: the bracket rounds are in the Fase final tab.
+  const rounds = (data?.rounds ?? []).filter((r) => r.phase !== 'stage-two');
   const current = rounds.find((r) => r.current) ?? rounds[rounds.length - 1];
   const active = rounds.find((r) => r.number === selected) ?? current;
 
@@ -102,7 +103,7 @@ export function Round() {
   return (
     <div className="page wide">
       <Nav current="round" />
-      <h1>Rondas</h1>
+      <h1>Fase suiza</h1>
       {updatedAt && <p className="meta-line">Actualizado a {formatDateTime(updatedAt)}</p>}
 
       {error && <p className="empty-state">No se pudieron cargar los datos.</p>}
