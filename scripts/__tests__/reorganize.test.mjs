@@ -4,7 +4,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { startTournament, advance } from '../lib/tournamentFlow.mjs';
-import { getUnresolvedMatches, applyResult, applyDoubleForfeit, reorganizePairings, saveEngineTournament, correctSwissResult } from '../lib/tournamentEngine.mjs';
+import { getUnresolvedMatches, applyResult, applyDoubleForfeit, reorganizePairings, saveEngineTournament, correctSwissResult, getSwissStandings } from '../lib/tournamentEngine.mjs';
 import { derivePublicData } from '../build-public-data.mjs';
 
 const config = {
@@ -108,4 +108,34 @@ test('correctSwissResult turns a closed double forfeit into a win and keeps late
   assert.deepEqual([won.win, won.loss], [1, 0]);
   assert.deepEqual(engine.getMatches().filter((m) => m.round === 3).map((m) => [m.player1.id, m.player2.id]), round3);
   assert.throws(() => correctSwissResult(engine, g1.id, { p1Wins: 1, p2Wins: 1 }), /no admite empate/);
+});
+
+test('resistance on the site counts an opponent met twice only once, exactly as the library (which seeds the bracket)', () => {
+  const { engine, tournament } = roundTwo();
+  // Round 2: two games swap opponents so that one pair meets again (a rematch, allowed for a reorganized game).
+  const games = getUnresolvedMatches(engine, 2);
+  const metIn1 = (x, y) => engine.getMatches().some((m) => m.round === 1 && [m.player1.id, m.player2.id].includes(x) && [m.player1.id, m.player2.id].includes(y));
+  let swap = null;
+  for (const x of games) {
+    for (const y of games) {
+      if (x === y) continue;
+      const again = [y.player1.id, y.player2.id].find((id) => metIn1(x.player1.id, id));
+      if (!again) continue;
+      const other = again === y.player1.id ? y.player2.id : y.player1.id;
+      swap = [[x.player1.id, again], [other, x.player2.id]];
+    }
+  }
+  assert.ok(swap, 'hay una pareja de la ronda 1 en dos mesas distintas de la ronda 2');
+  reorganizePairings(engine, 2, swap, { allowRematch: true });
+  for (const m of getUnresolvedMatches(engine, 2)) applyResult(engine, m.id, 'player1_win');
+  // A third round, so the repeated opponent is not everyone's only opponent; compared once it is over, with no game
+  // pending (as when the bracket is built): mid-round the library also counts opponents still to play.
+  const next = advance({ engine, tournament, overrides: { overrides: [] }, now: '2026-11-23T08:00:00.000Z' });
+  for (const m of getUnresolvedMatches(engine, 3)) applyResult(engine, m.id, 'player2_win');
+  const rows = derivePublicData({ tournament: next.tournament, roster, engineState: JSON.parse(saveEngineTournament(engine)), now: '2026-11-23T08:00:00.000Z' })['standings.json'].rows;
+  const lib = new Map(getSwissStandings(engine).map((s) => [s.player.getId(), s.tiebreaks]));
+  for (const r of rows) {
+    assert.ok(Math.abs(r.resistance - lib.get(r.playerId).oppMatchWinPct) < 1e-4, `${r.name}: resistencia`);
+    assert.ok(Math.abs(r.opponentsResistance - lib.get(r.playerId).oppOppMatchWinPct) < 1e-4, `${r.name}: resistencia de los rivales`);
+  }
 });

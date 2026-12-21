@@ -131,8 +131,9 @@ function bracketOutcomes(engine, finalRound, lastSwiss) {
  * Resistance counted over FINISHED games only. The library lists as opponents everyone met up to the current
  * round, including the opponent of a game still to be played, so mid-round two players with the same record
  * got different values (and the ranking moved with unplayed games). Same formula otherwise: the average match
- * win % of the opponents, then the average resistance of the opponents. With no game pending it gives exactly
- * the library's values (which is what the bracket is seeded from, at the end of the swiss stage).
+ * win % of the opponents, then the average resistance of the opponents, each opponent counted ONCE even if met
+ * twice (catch-up games of late joiners, a reorganized pairing), as the library does and as NORMAS.md defines
+ * it. With no game pending it gives exactly the library's values (which is what the bracket is seeded from).
  */
 function resistanceOf(engine, scores, maxRound) {
   const winPct = new Map(scores.map((s) => [s.player.getId(), s.tiebreaks.matchWinPct]));
@@ -142,6 +143,7 @@ function resistanceOf(engine, scores, maxRound) {
     opponents.get(m.player1.id)?.push(m.player2.id);
     opponents.get(m.player2.id)?.push(m.player1.id);
   }
+  for (const [id, opp] of opponents) opponents.set(id, [...new Set(opp)]);
   const mean = (xs) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
   const resistance = new Map([...opponents].map(([id, opp]) => [id, mean(opp.map((o) => winPct.get(o) ?? 0))]));
   const opponentsResistance = new Map([...opponents].map(([id, opp]) => [id, mean(opp.map((o) => resistance.get(o) ?? 0))]));

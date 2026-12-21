@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:49:29.721Z",
+  "updatedAt": "2026-12-21T11:08:21.756Z",
   "phase": "stage-two",
   "round": 7,
   "cutoff": 16,
@@ -21,7 +21,7 @@
       },
       "byes": 0,
       "resistance": 0.6111,
-      "opponentsResistance": 0.6019,
+      "opponentsResistance": 0.6083,
       "qualified": true,
       "dropped": false,
       "outcome": "Clasificado"
@@ -65,7 +65,7 @@
       },
       "byes": 0,
       "resistance": 0.75,
-      "opponentsResistance": 0.5231,
+      "opponentsResistance": 0.5287,
       "qualified": true,
       "dropped": false,
       "outcome": "Clasificado"
@@ -130,14 +130,36 @@
         "draw": 0
       },
       "byes": 0,
-      "resistance": 0.5278,
-      "opponentsResistance": 0.5185,
+      "resistance": 0.5667,
+      "opponentsResistance": 0.5244,
       "qualified": true,
       "dropped": false,
       "outcome": "Clasificado"
     },
     {
       "rank": 7,
+      "playerId": "p_pedro-atares-rodriguez-44b837",
+      "name": "Pedro Atarés Rodríguez",
+      "chesscomUsername": "CharlesDegoulash",
+      "points": 4,
+      "record": {
+        "win": 4,
+        "loss": 2
+      },
+      "games": {
+        "win": 4,
+        "loss": 2,
+        "draw": 0
+      },
+      "byes": 0,
+      "resistance": 0.5333,
+      "opponentsResistance": 0.5211,
+      "qualified": true,
+      "dropped": false,
+      "outcome": "Clasificado"
+    },
+    {
+      "rank": 8,
       "playerId": "p_diego-morante-parra-32c467",
       "name": "Diego Morante Parra",
       "chesscomUsername": "diegommmmmmm",
@@ -159,28 +181,6 @@
       "outcome": "Clasificado"
     },
     {
-      "rank": 8,
-      "playerId": "p_pedro-atares-rodriguez-44b837",
-      "name": "Pedro Atarés Rodríguez",
-      "chesscomUsername": "CharlesDegoulash",
-      "points": 4,
-      "record": {
-        "win": 4,
-        "loss": 2
-      },
-      "games": {
-        "win": 4,
-        "loss": 2,
-        "draw": 0
-      },
-      "byes": 0,
-      "resistance": 0.5,
-      "opponentsResistance": 0.5231,
-      "qualified": true,
-      "dropped": false,
-      "outcome": "Clasificado"
-    },
-    {
       "rank": 9,
       "playerId": "p_luis-gontan-moreno-651b3b",
       "name": "Luis Gontán Moreno",
@@ -197,7 +197,7 @@
       },
       "byes": 0,
       "resistance": 0.5,
-      "opponentsResistance": 0.4907,
+      "opponentsResistance": 0.4963,
       "qualified": true,
       "dropped": false,
       "outcome": "Clasificado"
@@ -219,7 +219,7 @@
       },
       "byes": 0,
       "resistance": 0.3611,
-      "opponentsResistance": 0.5093,
+      "opponentsResistance": 0.5037,
       "qualified": true,
       "dropped": false,
       "outcome": "Clasificado"
@@ -263,7 +263,7 @@
       },
       "byes": 0,
       "resistance": 0.5833,
-      "opponentsResistance": 0.4722,
+      "opponentsResistance": 0.4843,
       "qualified": true,
       "dropped": false,
       "outcome": "Clasificado"
@@ -285,7 +285,7 @@
       },
       "byes": 0,
       "resistance": 0.5278,
-      "opponentsResistance": 0.4657,
+      "opponentsResistance": 0.4722,
       "qualified": true,
       "dropped": false,
       "outcome": "Clasificado"
@@ -329,7 +329,7 @@
       },
       "byes": 0,
       "resistance": 0.5,
-      "opponentsResistance": 0.4667,
+      "opponentsResistance": 0.4731,
       "qualified": true,
       "dropped": false,
       "outcome": "Clasificado"
@@ -373,7 +373,7 @@
       },
       "byes": 0,
       "resistance": 0.4722,
-      "opponentsResistance": 0.4264,
+      "opponentsResistance": 0.419,
       "qualified": false,
       "dropped": false,
       "outcome": "Eliminado en fase suiza"
@@ -395,7 +395,7 @@
       },
       "byes": 0,
       "resistance": 0.4583,
-      "opponentsResistance": 0.4792,
+      "opponentsResistance": 0.4597,
       "qualified": false,
       "dropped": false,
       "outcome": "Eliminado en fase suiza"
@@ -439,35 +439,13 @@
       },
       "byes": 0,
       "resistance": 0.3056,
-      "opponentsResistance": 0.3843,
+      "opponentsResistance": 0.3898,
       "qualified": false,
       "dropped": false,
       "outcome": "Eliminado en fase suiza"
     },
     {
       "rank": 21,
-      "playerId": "p_lucia-valles-escudero-f202a0",
-      "name": "Lucía Valles Escudero",
-      "chesscomUsername": "lvallese",
-      "points": 2,
-      "record": {
-        "win": 2,
-        "loss": 4
-      },
-      "games": {
-        "win": 2,
-        "loss": 4,
-        "draw": 0
-      },
-      "byes": 0,
-      "resistance": 0.5,
-      "opponentsResistance": 0.419,
-      "qualified": false,
-      "dropped": false,
-      "outcome": "Eliminado en fase suiza"
-    },
-    {
-      "rank": 22,
       "playerId": "p_raul-morchon-fuentes-3193bc",
       "name": "Raúl Morchón Fuentes",
       "chesscomUsername": "ichraxx",
@@ -489,6 +467,28 @@
       "outcome": "Eliminado en fase suiza"
     },
     {
+      "rank": 22,
+      "playerId": "p_lucia-valles-escudero-f202a0",
+      "name": "Lucía Valles Escudero",
+      "chesscomUsername": "lvallese",
+      "points": 2,
+      "record": {
+        "win": 2,
+        "loss": 4
+      },
+      "games": {
+        "win": 2,
+        "loss": 4,
+        "draw": 0
+      },
+      "byes": 0,
+      "resistance": 0.4667,
+      "opponentsResistance": 0.4094,
+      "qualified": false,
+      "dropped": false,
+      "outcome": "Eliminado en fase suiza"
+    },
+    {
       "rank": 23,
       "playerId": "p_lara-visuna-perez-a74dc8",
       "name": "Lara Visuña Pérez",
@@ -504,8 +504,8 @@
         "draw": 0
       },
       "byes": 0,
-      "resistance": 0.4444,
-      "opponentsResistance": 0.4468,
+      "resistance": 0.4,
+      "opponentsResistance": 0.4383,
       "qualified": false,
       "dropped": false,
       "outcome": "Eliminado en fase suiza"
@@ -527,7 +527,7 @@
       },
       "byes": 0,
       "resistance": 0.3889,
-      "opponentsResistance": 0.4287,
+      "opponentsResistance": 0.4213,
       "qualified": false,
       "dropped": false,
       "outcome": "Eliminado en fase suiza"
@@ -571,7 +571,7 @@
       },
       "byes": 0,
       "resistance": 0.3056,
-      "opponentsResistance": 0.3917,
+      "opponentsResistance": 0.3861,
       "qualified": false,
       "dropped": false,
       "outcome": "Eliminado en fase suiza"
@@ -615,7 +615,7 @@
       },
       "byes": 0,
       "resistance": 0.3889,
-      "opponentsResistance": 0.3778,
+      "opponentsResistance": 0.3722,
       "qualified": false,
       "dropped": false,
       "outcome": "Eliminado en fase suiza"
@@ -703,7 +703,7 @@
       },
       "byes": 0,
       "resistance": 0.3056,
-      "opponentsResistance": 0.3741,
+      "opponentsResistance": 0.3667,
       "qualified": false,
       "dropped": false,
       "outcome": "Eliminado en fase suiza"
@@ -746,7 +746,7 @@
           "loss": 0
         },
         "resistance": 0.6111,
-        "opponentsResistance": 0.6019,
+        "opponentsResistance": 0.6083,
         "outcome": "En juego"
       },
       {
@@ -776,7 +776,7 @@
           "loss": 2
         },
         "resistance": 0.75,
-        "opponentsResistance": 0.5231,
+        "opponentsResistance": 0.5287,
         "outcome": "En juego"
       },
       {
@@ -820,12 +820,27 @@
           "win": 4,
           "loss": 2
         },
-        "resistance": 0.5278,
-        "opponentsResistance": 0.5185,
+        "resistance": 0.5667,
+        "opponentsResistance": 0.5244,
         "outcome": "En juego"
       },
       {
         "rank": 7,
+        "playerId": "p_pedro-atares-rodriguez-44b837",
+        "name": "Pedro Atarés Rodríguez",
+        "chesscomUsername": "CharlesDegoulash",
+        "seed": 7,
+        "points": 4,
+        "record": {
+          "win": 4,
+          "loss": 2
+        },
+        "resistance": 0.5333,
+        "opponentsResistance": 0.5211,
+        "outcome": "En juego"
+      },
+      {
+        "rank": 8,
         "playerId": "p_diego-morante-parra-32c467",
         "name": "Diego Morante Parra",
         "chesscomUsername": "diegommmmmmm",
@@ -840,21 +855,6 @@
         "outcome": "En juego"
       },
       {
-        "rank": 8,
-        "playerId": "p_pedro-atares-rodriguez-44b837",
-        "name": "Pedro Atarés Rodríguez",
-        "chesscomUsername": "CharlesDegoulash",
-        "seed": 7,
-        "points": 4,
-        "record": {
-          "win": 4,
-          "loss": 2
-        },
-        "resistance": 0.5,
-        "opponentsResistance": 0.5231,
-        "outcome": "En juego"
-      },
-      {
         "rank": 9,
         "playerId": "p_luis-gontan-moreno-651b3b",
         "name": "Luis Gontán Moreno",
@@ -866,7 +866,7 @@
           "loss": 2
         },
         "resistance": 0.5,
-        "opponentsResistance": 0.4907,
+        "opponentsResistance": 0.4963,
         "outcome": "En juego"
       },
       {
@@ -881,7 +881,7 @@
           "loss": 2
         },
         "resistance": 0.3611,
-        "opponentsResistance": 0.5093,
+        "opponentsResistance": 0.5037,
         "outcome": "En juego"
       },
       {
@@ -911,7 +911,7 @@
           "loss": 3
         },
         "resistance": 0.5833,
-        "opponentsResistance": 0.4722,
+        "opponentsResistance": 0.4843,
         "outcome": "En juego"
       },
       {
@@ -926,7 +926,7 @@
           "loss": 3
         },
         "resistance": 0.5278,
-        "opponentsResistance": 0.4657,
+        "opponentsResistance": 0.4722,
         "outcome": "En juego"
       },
       {
@@ -956,7 +956,7 @@
           "loss": 3
         },
         "resistance": 0.5,
-        "opponentsResistance": 0.4667,
+        "opponentsResistance": 0.4731,
         "outcome": "En juego"
       },
       {
@@ -986,7 +986,7 @@
           "loss": 3
         },
         "resistance": 0.4722,
-        "opponentsResistance": 0.4264,
+        "opponentsResistance": 0.419,
         "outcome": "Eliminado en fase suiza"
       },
       {
@@ -1001,7 +1001,7 @@
           "loss": 3
         },
         "resistance": 0.4583,
-        "opponentsResistance": 0.4792,
+        "opponentsResistance": 0.4597,
         "outcome": "Eliminado en fase suiza"
       },
       {
@@ -1031,26 +1031,11 @@
           "loss": 3
         },
         "resistance": 0.3056,
-        "opponentsResistance": 0.3843,
+        "opponentsResistance": 0.3898,
         "outcome": "Eliminado en fase suiza"
       },
       {
         "rank": 21,
-        "playerId": "p_lucia-valles-escudero-f202a0",
-        "name": "Lucía Valles Escudero",
-        "chesscomUsername": "lvallese",
-        "seed": 22,
-        "points": 2,
-        "record": {
-          "win": 2,
-          "loss": 4
-        },
-        "resistance": 0.5,
-        "opponentsResistance": 0.419,
-        "outcome": "Eliminado en fase suiza"
-      },
-      {
-        "rank": 22,
         "playerId": "p_raul-morchon-fuentes-3193bc",
         "name": "Raúl Morchón Fuentes",
         "chesscomUsername": "ichraxx",
@@ -1065,6 +1050,21 @@
         "outcome": "Eliminado en fase suiza"
       },
       {
+        "rank": 22,
+        "playerId": "p_lucia-valles-escudero-f202a0",
+        "name": "Lucía Valles Escudero",
+        "chesscomUsername": "lvallese",
+        "seed": 22,
+        "points": 2,
+        "record": {
+          "win": 2,
+          "loss": 4
+        },
+        "resistance": 0.4667,
+        "opponentsResistance": 0.4094,
+        "outcome": "Eliminado en fase suiza"
+      },
+      {
         "rank": 23,
         "playerId": "p_lara-visuna-perez-a74dc8",
         "name": "Lara Visuña Pérez",
@@ -1075,8 +1075,8 @@
           "win": 2,
           "loss": 4
         },
-        "resistance": 0.4444,
-        "opponentsResistance": 0.4468,
+        "resistance": 0.4,
+        "opponentsResistance": 0.4383,
         "outcome": "Eliminado en fase suiza"
       },
       {
@@ -1091,7 +1091,7 @@
           "loss": 4
         },
         "resistance": 0.3889,
-        "opponentsResistance": 0.4287,
+        "opponentsResistance": 0.4213,
         "outcome": "Eliminado en fase suiza"
       },
       {
@@ -1121,7 +1121,7 @@
           "loss": 4
         },
         "resistance": 0.3056,
-        "opponentsResistance": 0.3917,
+        "opponentsResistance": 0.3861,
         "outcome": "Eliminado en fase suiza"
       },
       {
@@ -1151,7 +1151,7 @@
           "loss": 5
         },
         "resistance": 0.3889,
-        "opponentsResistance": 0.3778,
+        "opponentsResistance": 0.3722,
         "outcome": "Eliminado en fase suiza"
       },
       {
@@ -1211,7 +1211,7 @@
           "loss": 6
         },
         "resistance": 0.3056,
-        "opponentsResistance": 0.3741,
+        "opponentsResistance": 0.3667,
         "outcome": "Eliminado en fase suiza"
       },
       {

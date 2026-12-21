@@ -71,7 +71,7 @@ Cómo se calcula exactamente:
 - **Porcentaje de victorias** de un jugador = victorias ÷ encuentros con resultado. El bye cuenta como victoria; una partida no jugada, como derrota.
 - **Resistencia** = suma del porcentaje de victorias de tus rivales ÷ número de rivales.
 - **Resistencia de los rivales** = suma de la resistencia de tus rivales ÷ número de rivales.
-- Son **rivales** todos aquellos con quienes tienes un encuentro con resultado, también si no se jugó y se dio por perdido. El bye no es un rival, y la partida de la semana no cuenta hasta que tiene resultado.
+- Son **rivales** todos aquellos con quienes tienes un encuentro con resultado, también si no se jugó y se dio por perdido. Cada rival cuenta una sola vez, aunque te hayas enfrentado a él dos veces. El bye no es un rival, y la partida de la semana no cuenta hasta que tiene resultado.
 - Durante la fase suiza se usa el récord **actual** de tus rivales, así que tu resistencia cambia cada semana según les vaya a ellos, aunque tú no juegues.
 
 Al terminar la fase suiza hay dos clasificaciones:
