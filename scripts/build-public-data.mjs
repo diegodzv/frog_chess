@@ -306,6 +306,9 @@ function buildBracket({ tournament, engine, seeds, now }) {
         number,
         label: info.label,
         bestOf: info.bestOf,
+        // Calendar from tournament.json (bracketSchedule, by round label, as in NORMAS.md): { from, to } dates
+        // ('YYYY-MM-DD') or { note } for rounds without a fixed date.
+        schedule: tournament.bracketSchedule?.[info.label] ?? null,
         current: number === tournament.currentRound && tournament.phase !== 'complete',
         matches: matches
           .sort((a, b) => a.match - b.match)

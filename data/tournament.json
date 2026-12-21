@@ -19,6 +19,12 @@
     "semifinal": 3,
     "swiss": 1
   },
+  "bracketSchedule": {
+    "Octavos de final": { "from": "2027-01-18", "to": "2027-01-24" },
+    "Cuartos de final": { "from": "2027-01-25", "to": "2027-01-31" },
+    "Semifinales": { "note": "Fecha por acordar" },
+    "Final": { "note": "Fecha por acordar" }
+  },
   "tiebreaks": [
     "opponent match win percentage",
     "opponent opponent match win percentage"

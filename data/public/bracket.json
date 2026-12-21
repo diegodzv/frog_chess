@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:33:09.672Z",
+  "updatedAt": "2026-12-21T00:43:22.995Z",
   "phase": "stage-two",
   "size": 16,
   "champion": null,
@@ -9,6 +9,10 @@
       "number": 7,
       "label": "Octavos de final",
       "bestOf": 1,
+      "schedule": {
+        "from": "2027-01-18",
+        "to": "2027-01-24"
+      },
       "current": true,
       "matches": [
         {
@@ -346,6 +350,10 @@
       "number": 8,
       "label": "Cuartos de final",
       "bestOf": 1,
+      "schedule": {
+        "from": "2027-01-25",
+        "to": "2027-01-31"
+      },
       "current": false,
       "matches": [
         {
@@ -415,6 +423,9 @@
       "number": 9,
       "label": "Semifinales",
       "bestOf": 3,
+      "schedule": {
+        "note": "Fecha por acordar"
+      },
       "current": false,
       "matches": [
         {
@@ -454,6 +465,9 @@
       "number": 10,
       "label": "Final",
       "bestOf": 3,
+      "schedule": {
+        "note": "Fecha por acordar"
+      },
       "current": false,
       "matches": [
         {

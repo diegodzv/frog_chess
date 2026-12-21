@@ -1,6 +1,11 @@
 import { Nav } from '../components/Nav.jsx';
 import { useJson } from '../hooks/useJson.js';
 import { dataUrl } from '../dataset.js';
+import { formatDate } from '../components/format.js';
+
+// '2027-01-18' read as noon UTC, so the day is the same in any time zone.
+const day = (d) => formatDate(`${d}T12:00:00Z`);
+const scheduleText = (s) => (s?.from ? `${day(s.from)} – ${day(s.to)}` : (s?.note ?? null));
 
 function Slot({ player, score, won, lost }) {
   return (
@@ -77,6 +82,7 @@ export function Bracket() {
               <div className={`bracket-round ${round.current ? 'current' : ''}`} key={round.number}>
                 <h3>
                   {round.label}
+                  {scheduleText(round.schedule) && <span className="bo">{scheduleText(round.schedule)}</span>}
                   <span className="bo">al mejor de {round.bestOf}</span>
                 </h3>
                 <div className="bracket-matches">
